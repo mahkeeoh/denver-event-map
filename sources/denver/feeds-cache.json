@@ -3,11 +3,7 @@
 
 },
 "feeds": {
-"gtfo": {"updated": "2026-12-27T20:44", "events": [
-{"venue": "globe", "cat": "music", "title": "Luna Jade", "times": ["2026-12-27T17:00"], "note": "With Sierra Mae, Jun Raine", "url": "https://denver.gtfo.baby/shows/25913"},
-{"venue": "lostlake", "cat": "music", "title": "Bryan Tadlock", "times": ["2026-12-27T17:00"], "note": "With Fiona Liv, Tony Medina", "url": "https://denver.gtfo.baby/shows/20212"},
-{"venue": "larimer", "cat": "music", "title": "Hole Milk", "times": ["2026-12-27T17:00"], "note": "With Elijah Lopez, Safekeep", "url": "https://denver.gtfo.baby/shows/20214"},
-{"venue": "oriental", "cat": "music", "title": "Motähead Colörado", "times": ["2026-12-27T19:00"], "price": "$27.27–177.44", "note": "With Cönaxx as Rat Salad, Cryptic Writings. Metal, rock. All ages", "url": "https://denver.gtfo.baby/shows/15100"},
+"gtfo": {"updated": "2026-12-28T16:27", "events": [
 {"venue": "paramount", "cat": "music", "title": "Magic Ultimates", "times": ["2026-12-28T20:00"], "url": "https://denver.gtfo.baby/shows/25407"},
 {"venue": "hidive", "cat": "music", "title": "Frankie & The Witch Fingers", "times": ["2026-12-29T20:00"], "price": "$36.62", "note": "With Cherry Spit. Indie rock, punk, rock. 21+. Sold out", "url": "https://denver.gtfo.baby/shows/12180"},
 {"venue": "paramount", "cat": "music", "title": "Magic Ultimates", "times": ["2026-12-29T20:00"], "url": "https://denver.gtfo.baby/shows/25408"},
@@ -28,7 +24,7 @@
 {"venue": "cerv", "cat": "music", "title": "Neal Francis", "times": ["2026-12-31T20:00"], "note": "With Gold Leader, San Leandro. Blues, R&B, rock", "url": "https://denver.gtfo.baby/shows/12866"},
 {"venue": "bouldert", "cat": "music", "title": "The Infamous Stringdusters", "times": ["2026-12-31T20:00"], "note": "With Broken Compass Bluegrass. Americana, country, folk", "url": "https://denver.gtfo.baby/shows/15039"},
 {"venue": "lostlake", "cat": "music", "title": "The Dirty Turkeys", "times": ["2026-12-31T20:00"], "note": "With John F. Ketamine, Idle Freaks. Punk, rock", "url": "https://denver.gtfo.baby/shows/17245"},
-{"venue": "oriental", "cat": "music", "title": "Face To Face", "times": ["2026-12-31T20:30"], "price": "$72.21–689.27", "note": "With Unwritten Law, Sack, Record Thieves. Punk, rock. All ages", "url": "https://denver.gtfo.baby/shows/12278"},
+{"venue": "oriental", "cat": "music", "title": "Face To Face", "times": ["2026-12-31T20:30"], "price": "$72.21–689.27", "note": "With Unwritten Law, Sack, Record Thieves. Punk, rock. All ages. Sold out", "url": "https://denver.gtfo.baby/shows/12278"},
 {"venue": "hq", "cat": "music", "title": "Ritmo Cascabel", "times": ["2026-12-31T21:00"], "price": "$27.25", "note": "With Jesus Christ Taxi Driver, LEGS. The Band, The Band. Folk, world. 18+", "url": "https://denver.gtfo.baby/shows/12252"},
 {"venue": "ophelias", "cat": "music", "title": "Bearracuda - New Year's Eve", "times": ["2026-12-31T21:00"], "url": "https://denver.gtfo.baby/shows/17690"},
 {"venue": "cerv", "cat": "music", "title": "DeadPhish Orchestra", "times": ["2026-12-31T21:00"], "note": "With Flash Mountain Flood. Rock", "url": "https://denver.gtfo.baby/shows/23493"},
@@ -40,10 +36,14 @@
 {"venue": "oriental", "cat": "music", "title": "Unholy Matrimony", "times": ["2027-01-01T19:00"], "price": "$27.27", "note": "With Draghoria, Condemned to Burn, Widdlywah, Awake In Ashes +1 more. Metal. All ages", "url": "https://denver.gtfo.baby/shows/12279"},
 {"venue": "lostlake", "cat": "music", "title": "The Dirty Turkeys", "times": ["2027-01-01T20:00"], "note": "With Crooked Rugs. Punk, rock", "url": "https://denver.gtfo.baby/shows/17246"},
 {"venue": "hq", "cat": "music", "title": "Anti Omega", "times": ["2027-01-01T20:00"], "price": "$14.50", "note": "With Night Terrors, Mood Swinger. Electronic, experimental. 18+", "url": "https://denver.gtfo.baby/shows/19421"},
-{"venue": "larimer", "cat": "music", "title": "Housewife", "times": ["2027-01-01T21:00"], "note": "With james grebb, outlier. 21+", "url": "https://denver.gtfo.baby/shows/19806"},
+{"venue": "larimer", "cat": "music", "title": "Housewife", "times": ["2027-01-01T21:00"], "note": "With james grebb, outlier. Indie rock, rock. 21+", "url": "https://denver.gtfo.baby/shows/19806"},
 {"venue": "mission", "cat": "music", "title": "Pretty Lights", "times": ["2027-01-02T20:00"], "note": "Electronic, hip-hop", "url": "https://denver.gtfo.baby/shows/10862"},
 {"venue": "globe", "cat": "music", "title": "Waiting For Dani", "times": ["2027-01-02T20:00"], "note": "With Jake Black Band, Spit Shine, Soundsystem. Pop, punk, rock", "url": "https://denver.gtfo.baby/shows/12744"},
-{"venue": "marquis", "cat": "music", "title": "Bruha", "times": ["2027-01-02T19:00"], "note": "With Los Emptys, Surprise Soup. Hip-hop", "url": "https://denver.gtfo.baby/shows/13717"},
+{"venue": "globe", "cat": "music", "title": "The 165", "times": ["2027-01-03T17:00"], "note": "With The Valleymen, Honey & The Hive Mind, Ripcords. Indie rock, rock", "url": "https://denver.gtfo.baby/shows/18794"},
+{"venue": "lostlake", "cat": "music", "title": "The Hope That Kills", "times": ["2027-01-03T17:00"], "note": "With The Black Gloves, Pet Traits, All My Senses. Metal, punk, rock", "url": "https://denver.gtfo.baby/shows/18151"},
+{"venue": "fox", "cat": "music", "title": "Born N Raised", "times": ["2027-01-06T20:00"], "note": "With Where There's Smoke, Big Ol’ Pig", "url": "https://denver.gtfo.baby/shows/22617"},
+{"venue": "ogden", "cat": "music", "title": "The Disco Biscuits", "times": ["2027-01-07T20:00"], "note": "With Break Signals. Electronic, experimental, rock", "url": "https://denver.gtfo.baby/shows/10810"},
+{"venue": "globe", "cat": "music", "title": "New House", "times": ["2027-01-07T20:00"], "note": "With The Flowermancer", "url": "https://denver.gtfo.baby/shows/23487"},
 {"venue": "paramount", "cat": "music", "title": "Magic Ultimates", "times": ["2027-01-02T14:00"], "url": "https://denver.gtfo.baby/shows/24272"},
 {"venue": "oriental", "cat": "music", "title": "Rush Archives", "times": ["2027-01-02T19:00"], "price": "$27.27–149.94", "note": "With Arriving Nowhere. Rock. All ages", "url": "https://denver.gtfo.baby/shows/12280"},
 {"venue": "lostlake", "cat": "music", "title": "Emily Kooi", "times": ["2027-01-02T20:00"], "note": "With The Peasantry, Sebastian Skaw, Lauren Podjun. Folk, pop", "url": "https://denver.gtfo.baby/shows/12779"},
@@ -51,13 +51,11 @@
 {"venue": "hq", "cat": "music", "title": "The Great Regression", "times": ["2027-01-02T20:00"], "price": "$14.50", "note": "With Elk Hunter, Roäc. 18+", "url": "https://denver.gtfo.baby/shows/20166"},
 {"venue": "cerv", "cat": "music", "title": "itchy-O", "times": ["2027-01-02T21:00"], "note": "With LEGS. The Band. Electronic, experimental, rock", "url": "https://denver.gtfo.baby/shows/12868"},
 {"venue": "larimer", "cat": "music", "title": "DJ Scarecrow", "times": ["2027-01-02T21:00"], "note": "With Play Action, Air Andrew. 21+", "url": "https://denver.gtfo.baby/shows/20793"},
-{"venue": "globe", "cat": "music", "title": "The 165", "times": ["2027-01-03T17:00"], "note": "With The Valleymen, Honey & The Hive Mind, Ripcords. Indie rock, rock", "url": "https://denver.gtfo.baby/shows/18794"},
-{"venue": "lostlake", "cat": "music", "title": "The Hope That Kills", "times": ["2027-01-03T17:00"], "note": "With The Black Gloves, Pet Traits, All My Senses. Metal, punk, rock", "url": "https://denver.gtfo.baby/shows/18151"},
-{"venue": "larimer", "cat": "music", "title": "Jack’s Cabin", "times": ["2027-01-03T17:00"], "note": "With The Chenangos, Rayonnant", "url": "https://denver.gtfo.baby/shows/23168"},
-{"venue": "fox", "cat": "music", "title": "Born N Raised", "times": ["2027-01-06T20:00"], "note": "With Where There's Smoke, Big Ol’ Pig", "url": "https://denver.gtfo.baby/shows/22617"}
+{"venue": "cerv", "cat": "music", "title": "SHIFT", "times": ["2027-01-07T20:00"], "note": "With barnacle boi, Von Storm, WRCKTNGL, Hoodiemane +1 more. Rock", "url": "https://denver.gtfo.baby/shows/12869"},
+{"venue": "fox", "cat": "music", "title": "Jackson Cloud", "times": ["2027-01-07T20:00"], "note": "With Precocious Neophyte, Infinite Cousins. Americana, folk, indie rock", "url": "https://denver.gtfo.baby/shows/15077"},
+{"venue": "lostlake", "cat": "music", "title": "Jade Price", "times": ["2027-01-07T20:00"], "note": "With McKey, Genevieve Libien. Pop, R&B", "url": "https://denver.gtfo.baby/shows/17247"}
 ]},
-"espn": {"updated": "2026-12-27T20:44", "events": [
-{"venue": "ball", "cat": "sports", "title": "Denver Nuggets vs. Indiana Pacers", "times": ["2026-12-27T18:00"], "url": "https://www.espn.com/nba/game/_/gameId/401910203/pacers-nuggets"},
+"espn": {"updated": "2026-12-28T16:27", "events": [
 {"venue": "ball", "cat": "sports", "title": "Denver Nuggets vs. Minnesota Timberwolves", "times": ["2026-12-28T20:30"], "url": "https://www.espn.com/nba/game/_/gameId/401910210/timberwolves-nuggets"},
 {"venue": "ball", "cat": "sports", "title": "Denver Nuggets vs. New York Knicks", "times": ["2027-01-02T15:00"], "url": "https://www.espn.com/nba/game/_/gameId/401910242/knicks-nuggets"},
 {"venue": "ball", "cat": "sports", "title": "Denver Nuggets vs. Detroit Pistons", "times": ["2027-01-03T15:00"], "url": "https://www.espn.com/nba/game/_/gameId/401910251/pistons-nuggets"},
@@ -69,13 +67,7 @@
 {"venue": "cuevents", "cat": "sports", "title": "Colorado Buffaloes vs. Denver Pioneers", "times": ["2026-12-29T18:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909770/denver-colorado"},
 {"venue": "cuevents", "cat": "sports", "title": "Colorado Buffaloes vs. Iowa State Cyclones", "times": ["2027-01-05T21:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922779/iowa-state-colorado"}
 ]},
-"tribe": {"updated": "2026-12-27T20:44", "events": [
-{"venue": "dairy", "cat": "stage", "title": "The Fair Maid of the West", "times": ["2026-12-27T14:00"], "price": "$17.25–$48.30", "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-27/"},
-{"venue": "dairy", "cat": "stage", "title": "The Last Dive", "times": ["2026-12-27T14:00"], "price": "$7–$14", "url": "https://thedairy.org/event/the-last-dive-dec-23-28/2026-12-27/"},
-{"venue": "dairy", "cat": "stage", "title": "New York International Children’s Film Festival Shorts: Little Kid Flicks", "times": ["2026-12-27T16:00"], "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-little-kid-flicks-dec-23-28/2026-12-27/"},
-{"venue": "dairy", "cat": "stage", "title": "New York International Children’s Film Festival Shorts: Big Kid Flicks", "times": ["2026-12-27T17:30"], "price": "$7–$14", "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-big-kid-flicks-dec-23-28/2026-12-27/"},
-{"venue": "dairy", "cat": "stage", "title": "The Last Dive", "times": ["2026-12-27T19:00"], "price": "$7–$14", "url": "https://thedairy.org/event/the-last-dive-dec-23-28-2/2026-12-27/"},
-{"venue": "dairy", "cat": "stage", "title": "Almost Maine: A Staged Reading", "times": ["2026-12-27T19:30"], "price": "$23", "url": "https://thedairy.org/event/almost-maine-a-staged-reading/"},
+"tribe": {"updated": "2026-12-28T16:27", "events": [
 {"venue": "dairy", "cat": "stage", "title": "New York International Children’s Film Festival Shorts: Little Kid Flicks", "times": ["2026-12-28T16:00"], "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-little-kid-flicks-dec-23-28/2026-12-28/"},
 {"venue": "dairy", "cat": "stage", "title": "New York International Children’s Film Festival Shorts: Big Kid Flicks", "times": ["2026-12-28T17:30"], "price": "$7–$14", "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-big-kid-flicks-dec-23-28/2026-12-28/"},
 {"venue": "dairy", "cat": "stage", "title": "The Last Dive", "times": ["2026-12-28T19:00"], "price": "$7–$14", "url": "https://thedairy.org/event/the-last-dive-dec-23-28/2026-12-28/"},
@@ -97,7 +89,9 @@
 {"venue": "dairy", "cat": "stage", "title": "On a String", "times": ["2027-01-03T14:00"], "price": "$7–$14", "url": "https://thedairy.org/event/on-a-string-dec-29-jan-3/2027-01-03/"},
 {"venue": "dairy", "cat": "stage", "title": "Nova ’78", "times": ["2027-01-03T16:00"], "price": "$7–$14", "url": "https://thedairy.org/event/nova-78-dec-29-jan-3/2027-01-03/"},
 {"venue": "dairy", "cat": "stage", "title": "Minotaur", "times": ["2027-01-06T16:00"], "price": "$7–$14", "url": "https://thedairy.org/event/minotaur/2027-01-06/"},
-{"venue": "dairy", "cat": "stage", "title": "Nuisance Bear", "times": ["2027-01-06T19:00"], "price": "$7–$14", "url": "https://thedairy.org/event/nuisance-bear/2027-01-06/"}
+{"venue": "dairy", "cat": "stage", "title": "Nuisance Bear", "times": ["2027-01-06T19:00"], "price": "$7–$14", "url": "https://thedairy.org/event/nuisance-bear/2027-01-06/"},
+{"venue": "dairy", "cat": "stage", "title": "Nuisance Bear", "times": ["2027-01-07T16:30"], "price": "$7–$14", "url": "https://thedairy.org/event/nuisance-bear/2027-01-07/"},
+{"venue": "dairy", "cat": "stage", "title": "Minotaur", "times": ["2027-01-07T19:00"], "price": "$7–$14", "url": "https://thedairy.org/event/minotaur/2027-01-07/"}
 ]}
 }
 }

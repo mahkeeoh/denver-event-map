@@ -17,14 +17,16 @@ button{cursor:pointer;touch-action:manipulation}
 h1{margin:0;font:800 34px/1 var(--head)}
 #share{flex:none;background:var(--raise);border:0;border-radius:8px;padding:8px 14px;font-weight:600}
 #share:hover{background:var(--line)}
-#homeLine{margin:4px 0 12px;color:var(--soft);font-size:15px;overflow:hidden;text-overflow:ellipsis}
+#homeLine{display:flex;align-items:center;gap:6px;margin:6px 0 12px;color:var(--soft);font-size:15px;white-space:nowrap}
+#homeText{overflow:hidden;text-overflow:ellipsis}
+#homeLine select,#changeHome{flex:none}
+#city{background:var(--raise);color:var(--ink);border:0;border-radius:8px;padding:5px 6px;font-weight:600}
 #days{display:grid;grid-template-columns:repeat(9,1fr);gap:4px}
 #days button{background:none;border:0;border-radius:8px;padding:6px 0;line-height:1.1;font-size:13px;color:var(--soft)}
 #days b{display:block;font:700 21px/1.1 var(--head);color:var(--ink)}
-#days button:hover:not(:disabled){background:var(--raise)}
+#days button:hover{background:var(--raise)}
 #days button[aria-pressed=true]{background:var(--pink);color:#2a0618}
 #days button[aria-pressed=true] b{color:#2a0618}
-#days button:disabled{opacity:.35;cursor:default}
 #cats{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
 #cats button{display:flex;align-items:center;gap:6px;background:var(--raise);border:0;border-radius:99px;padding:4px 11px 4px 4px;font-size:14px}
 #cats button[aria-pressed=false]{background:none;color:var(--soft);box-shadow:inset 0 0 0 1px var(--line)}
@@ -73,7 +75,7 @@ h1{margin:0;font:800 34px/1 var(--head)}
 .home::before{content:"";position:absolute;left:17px;top:40px;width:4px;height:22px;background:var(--pink)}
 .home::after{content:"";position:absolute;left:7px;bottom:-12px;width:24px;height:24px;border-radius:50%;border:3px solid var(--pink);animation:ping 2.4s ease-out infinite}
 @keyframes ping{to{transform:scale(2.3);opacity:0}}
-.at-start .maplibregl-marker,.at-start #panel,.at-start .maplibregl-control-container{visibility:hidden}
+.at-start .maplibregl-marker,.at-home .maplibregl-marker,.at-start #panel,.at-start .maplibregl-control-container{visibility:hidden}
 .maplibregl-ctrl-group{background:var(--panel)!important}
 .maplibregl-ctrl-group button{width:40px!important;height:40px!important}
 .maplibregl-ctrl-group button+button{border-top-color:var(--line)!important}
@@ -82,21 +84,25 @@ h1{margin:0;font:800 34px/1 var(--head)}
 .maplibregl-ctrl-attrib a{color:var(--soft)!important}
 .maplibregl-ctrl-attrib-button{filter:invert(1)}
 
-/* Start screen */
-#start{position:fixed;inset:0;z-index:10;display:none;place-items:center;padding:20px;overflow:auto;background:linear-gradient(#1b0f3340,#ff4f9a40 60%,#ffb45c66)}
-.at-start #start{display:grid}
-#homeForm{width:min(440px,100%);padding:28px;border-radius:16px;background:var(--panel);box-shadow:0 20px 70px #0b041a}
-#homeForm h2{margin:0;font:800 54px/.95 var(--head)}
-#homeForm p{margin:8px 0 18px;color:var(--soft)}
-#homeForm label{display:block;margin-bottom:6px;font-weight:600}
+/* City and address screens */
+.screen{position:fixed;inset:0;z-index:10;display:none;place-items:center;padding:20px;overflow:auto;background:linear-gradient(#1b0f3340,#ff4f9a40 60%,#ffb45c66)}
+.at-start #start,.at-home #homeScreen{display:grid}
+.box{width:min(440px,100%);padding:28px;border-radius:16px;background:var(--panel);box-shadow:0 20px 70px #0b041a}
+.box h2{margin:0;font:800 54px/.95 var(--head)}
+#homeForm h2{font-size:42px}
+.box p{margin:8px 0 18px;color:var(--soft)}
+.box label{display:block;margin-bottom:6px;font-weight:600}
 #address{width:100%;padding:13px 14px;font-size:17px;background:var(--night);border:2px solid var(--line);border-radius:9px}
 #address::placeholder{color:#9c89bb}
-#homeForm button{width:100%;margin-top:8px;padding:12px;border:0;border-radius:9px;background:var(--raise);font-weight:600}
-#homeForm #go{background:var(--pink);color:#2a0618;font:800 23px/1.2 var(--head)}
+.box button{width:100%;margin-top:8px;padding:12px;border:0;border-radius:9px;background:var(--raise);font-weight:600}
+.box .go,#cityList button{background:var(--pink);color:#2a0618;font:800 23px/1.2 var(--head)}
+#cityList button{padding:16px;font-size:30px}
+.box button:hover{filter:brightness(1.12)}
 #go:disabled{opacity:.6}
-#homeForm #startMsg{margin:8px 0;min-height:23px;color:var(--sun)}
-#homeForm #choices button{text-align:left;font-weight:500}
-#homeForm .fine{margin:16px 0 0;font-size:14px}
+.box .msg{margin:8px 0;color:var(--sun)}
+.box .msg:empty{display:none}
+#choices button{text-align:left;font-weight:500}
+.box .fine{margin:16px 0 0;font-size:14px}
 #toast{position:fixed;z-index:20;left:50%;bottom:30px;transform:translateX(-50%);max-width:90vw;padding:11px 18px;border-radius:9px;background:#fff;color:#1b0f33;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s}
 #toast.on{opacity:1}
 
@@ -107,7 +113,7 @@ h1{margin:0;font:800 34px/1 var(--head)}
   #grip::before{content:"";display:inline-block;width:34px;height:4px;margin-right:10px;border-radius:3px;background:var(--line);vertical-align:3px}
   #panelHead{padding:0 14px 8px}
   h1{font-size:27px}
-  #homeLine{margin:0 0 4px;font-size:14px;white-space:nowrap}
+  #homeLine{margin:0 0 4px;font-size:14px}
   #cats{flex-wrap:nowrap;overflow-x:auto;margin:6px -14px;padding:2px 14px;scrollbar-width:none}
   #cats button{flex:none;min-height:36px}
   #days button{min-height:42px}

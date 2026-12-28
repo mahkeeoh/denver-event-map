@@ -1,0 +1,18 @@
+{
+  "denver": {
+    "gtfo": "denver",
+    "espn": [
+      ["basketball/nba", "den"], ["hockey/nhl", "col"], ["football/nfl", "den"], ["baseball/mlb", "col"],
+      ["soccer/usa.1", "184"], ["soccer/usa.nwsl", "131563"], ["basketball/mens-college-basketball", "2172"], ["basketball/mens-college-basketball", "38"]
+    ],
+    "tribe": [{"site": "thedairy.org", "venue": "dairy", "cat": "stage"}]
+  },
+  "sandiego": {
+    "gtfo": "sandiego",
+    "espn": [
+      ["baseball/mlb", "sd"], ["soccer/usa.1", "22529"], ["soccer/usa.nwsl", "21423"],
+      ["basketball/mens-college-basketball", "21"], ["basketball/mens-college-basketball", "301"], ["basketball/mens-college-basketball", "28"]
+    ],
+    "tribe": [{"site": "balboapark.org", "cat": "family"}]
+  }
+}

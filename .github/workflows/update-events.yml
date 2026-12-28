@@ -1,0 +1,40 @@
+name: Update events
+on:
+  schedule:
+    - cron: '30 13 * * *' # early morning in both cities, after GTFO's 6 AM Central refresh
+    - cron: '30 1 * * *'  # early evening, after its 6 PM refresh
+  push:
+    branches: [main]
+    paths: ['sources/**', 'scripts/**', 'data/cities.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: update-events
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch feeds and rebuild
+        id: build
+        continue-on-error: true
+        run: python3 scripts/update.py
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data sources
+          git diff --cached --quiet && exit 0
+          git commit -m "Update events"
+          git pull --rebase --quiet
+          git push
+          # A push made by a workflow does not rebuild Pages by itself.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      - name: Report feed problems
+        if: steps.build.outcome == 'failure'
+        run: echo "::error::A feed failed or a hand-picked entry is invalid. See the build step."; exit 1

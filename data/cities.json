@@ -1,0 +1,14 @@
+{
+  "denver": {
+    "name": "Denver", "state": "CO", "area": "Denver area", "tz": "America/Denver",
+    "center": [-104.9903, 39.7475],
+    "box": {"w": -105.75, "s": 39.2, "e": -104.3, "n": 40.35},
+    "example": "1701 Wynkoop St, Denver"
+  },
+  "sandiego": {
+    "name": "San Diego", "state": "CA", "area": "San Diego area", "tz": "America/Los_Angeles",
+    "center": [-117.1611, 32.7157],
+    "box": {"w": -117.65, "s": 32.5, "e": -116.6, "n": 33.52},
+    "example": "1600 Pacific Hwy, San Diego"
+  }
+}

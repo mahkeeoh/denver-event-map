@@ -1,5 +1,5 @@
 'use strict';
-const { CITY, VENUES, EVENTS } = window;
+let CITIES, CITY, VENUES = {}, EVENTS = []; // filled in by loadCity()
 const $ = id => document.getElementById(id);
 
 const svg = d => `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${d}</svg>`;
@@ -17,17 +17,16 @@ const CATS = {
 const HOUSE = svg('<path d="M12 2.500 1.500 12H5v9h5v-6h4v6h5v-9h3.500z"/>');
 
 /* ---------- Time ---------- */
-// Everything is compared as Denver wall-clock strings, so a visitor's own time zone never matters.
+// Everything is compared as wall-clock strings in the city's time zone, so a visitor's own time zone never matters.
 const stamp = ms => new Date(ms).toLocaleString('sv-SE', { timeZone: CITY.tz }).replace(' ', 'T').slice(0, 16);
 const testNow = new URLSearchParams(location.search).get('now'); // e.g. ?now=2026-12-31T12:00
 const nowStr = () => testNow || stamp(Date.now());
 const today = () => nowStr().slice(0, 10);
 const asDate = d => new Date(d + 'T12:00:00Z');
 const fmtDay = (d, o) => asDate(d).toLocaleDateString('en-US', { timeZone: 'UTC', ...o });
-const DAYS = [];
-for (let t = asDate(CITY.start); t <= asDate(CITY.end); t = new Date(+t + 864e5)) DAYS.push(t.toISOString().slice(0, 10));
-const over = today() > CITY.end;
-const dayPassed = d => !over && d < today();
+const addDays = (d, n) => new Date(+asDate(d) + n * 864e5).toISOString().slice(0, 10);
+let DAYS = []; // today and the next seven days
+const stale = () => addDays(CITY.updated.slice(0, 10), 3) < today();
 function clock(t) {
   if (!t.includes('T')) return 'Time TBA';
   const [h, m] = t.slice(11).split(':').map(Number);
@@ -35,7 +34,6 @@ function clock(t) {
 }
 // A one-off event drops off the map three hours after it starts.
 function finished(t) {
-  if (over) return false;
   if (!t.includes('T')) return t < today();
   const plus3 = new Date(Date.parse(t + ':00Z') + 3 * 36e5).toISOString().slice(0, 16);
   return plus3 < nowStr();
@@ -49,13 +47,15 @@ const store = {
 const saved = store.get();
 const linked = new URLSearchParams(location.hash.slice(1));
 const state = {
-  home: saved.home || null,
-  day: DAYS.includes(linked.get('day')) ? linked.get('day') : DAYS.includes(today()) ? today() : 'week',
+  home: null,   // the visitor's address, if they gave one for this city
+  day: 'week',
   cats: new Set(Object.keys(CATS)),
-  radius: saved.radius ?? 10,
+  radius: saved.radius ?? 25,
   free: false,
   open: null, // venue ids shown in the detail view
 };
+// Distances start from home, or from the city centre until an address is added.
+const origin = () => state.home || { lat: CITY.center[1], lng: CITY.center[0], label: 'downtown', short: 'downtown' };
 
 /* ---------- Helpers ---------- */
 function el(tag, props = {}, ...kids) {
@@ -82,13 +82,13 @@ function miles(a, b) {
   const h = Math.sin(dy / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(dx / 2) ** 2;
   return 7917.6 * Math.asin(Math.sqrt(h));
 }
-const dist = id => state.home ? miles(state.home, VENUES[id]) : 0;
+const dist = id => miles(origin(), VENUES[id]);
 const fmtMi = d => d < 0.1 ? 'Next door' : `${d.toFixed(1)} mi`;
 
 /* ---------- Filtering ---------- */
 // One entry per event per day it can be seen.
 function showings(ignoreRadius) {
-  const days = state.day === 'week' ? DAYS.filter(d => !dayPassed(d)) : [state.day];
+  const days = state.day === 'week' ? DAYS : [state.day];
   const out = [];
   for (const e of EVENTS) {
     if (!state.cats.has(e.cat) || (state.free && e.price !== 'Free')) continue;
@@ -110,7 +110,7 @@ function showings(ignoreRadius) {
 function drawControls() {
   $('days').replaceChildren(
     ...DAYS.map(d => {
-      const b = el('button', { type: 'button', disabled: dayPassed(d), ariaPressed: String(state.day === d), title: fmtDay(d, { weekday: 'long', month: 'long', day: 'numeric' }) },
+      const b = el('button', { type: 'button', ariaPressed: String(state.day === d), title: fmtDay(d, { weekday: 'long', month: 'long', day: 'numeric' }) },
         fmtDay(d, { weekday: 'short' }), el('b', {}, String(+d.slice(8))));
       b.onclick = () => setState({ day: d, open: null });
       return b;
@@ -135,7 +135,9 @@ function drawControls() {
   $('cats').scrollLeft = left;
   $('radius').value = String(state.radius);
   $('freeOnly').checked = state.free;
-  $('homeText').textContent = state.home ? `From ${state.home.label}` : '';
+  $('city').value = CITY.id;
+  $('homeText').textContent = `from ${origin().label}`;
+  $('changeHome').textContent = state.home ? 'Change' : 'Add address';
 }
 
 const priceTag = e => el('small', { className: 'price' + (e.price === 'Free' ? ' free' : '') }, e.price || '');
@@ -161,8 +163,8 @@ function drawList(all) {
     const here = showings(true);
     for (const id of state.open) {
       const v = VENUES[id];
-      kids.push(el('div', { className: 'venue' }, el('h2', {}, v.name), el('p', {}, `${v.addr}. ${fmtMi(dist(id))} from ${state.home?.short || 'home'}.`),
-        el('a', { className: 'btn alt', target: '_blank', rel: 'noopener', href: 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(`${v.name}, ${v.addr}, CO`) }, 'Directions')));
+      kids.push(el('div', { className: 'venue' }, el('h2', {}, v.name), el('p', {}, `${v.addr}. ${fmtMi(dist(id))} from ${origin().short || 'home'}.`),
+        el('a', { className: 'btn alt', target: '_blank', rel: 'noopener', href: 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(`${v.name}, ${v.addr}, ${CITY.state}`) }, 'Directions')));
       const mine = here.filter(s => s.e.venue === id);
       if (!mine.length) kids.push(el('p', { className: 'empty' }, 'Nothing here matches this day and these filters.'));
       for (const s of mine) kids.push(el('article', { className: 'card' },
@@ -172,7 +174,8 @@ function drawList(all) {
         s.e.url ? el('a', { className: 'btn', href: s.e.url, target: '_blank', rel: 'noopener' }, 'Details and tickets') : ''));
     }
   } else {
-    if (over) kids.push(el('p', { className: 'empty' }, `These listings covered ${fmtDay(CITY.start, { month: 'long', day: 'numeric' })} to ${fmtDay(CITY.end, { month: 'long', day: 'numeric' })}, so they are out of date.`));
+    const on = d => fmtDay(d.slice(0, 10), { month: 'long', day: 'numeric' });
+    if (stale()) kids.push(el('p', { className: 'empty' }, `These listings were last updated ${on(CITY.updated)}, so some events may be missing.`));
     let last;
     for (const s of all) {
       if (s.day !== last) {
@@ -182,7 +185,7 @@ function drawList(all) {
       kids.push(row(s));
     }
     if (!all.length) kids.push(el('p', { className: 'empty' }, 'Nothing matches. Try a wider distance or more categories.'));
-    kids.push(el('p', { className: 'source' }, `Listings checked ${fmtDay(CITY.checked, { month: 'long', day: 'numeric' })}. Times and prices change, so confirm with the venue before you go.`));
+    kids.push(el('p', { className: 'source' }, `Concerts and games updated ${on(CITY.updated)}, other picks checked ${on(CITY.checked)}. Times and prices change, so confirm with the venue before you go.`));
   }
   box.replaceChildren(...kids);
   box.scrollTop = 0;
@@ -230,7 +233,7 @@ async function initMap() {
     const res = await fetch('https://tiles.openfreemap.org/styles/dark');
     if (!res.ok) throw new Error('style ' + res.status);
     const style = restyle(await res.json());
-    map = new maplibregl.Map({ container: 'map', style, center: CITY.center, zoom: 10.2, pitch: 40, bearing: -12, maxPitch: 65, minZoom: 7, attributionControl: { compact: true } });
+    map = new maplibregl.Map({ container: 'map', style, center: (CITY || CITIES.denver).center, zoom: CITY ? 14 : 11.5, pitch: 45, bearing: -12, maxPitch: 65, minZoom: 7, attributionControl: { compact: true } });
   } catch (err) {
     console.error(err);
     $('map').replaceChildren(el('p', { className: 'empty' }, 'The map could not load. The event list still works.'));
@@ -262,19 +265,21 @@ const feature = coordinates => ({ type: 'Feature', properties: {}, geometry: { t
 const none = { type: 'FeatureCollection', features: [] };
 
 function drawOverlays() {
-  if (!mapReady || !state.home) return;
-  map.getSource('ring').setData(state.radius ? feature(circle(state.home, state.radius)) : none);
+  if (!mapReady || !CITY) return;
+  const o = origin();
+  map.getSource('ring').setData(state.radius ? feature(circle(o, state.radius)) : none);
   const v = state.open && VENUES[state.open[0]];
-  map.getSource('route').setData(v ? feature([[state.home.lng, state.home.lat], [v.lng, v.lat]]) : none);
-  homeMarker ??= new maplibregl.Marker({ anchor: 'bottom', element: el('div', { className: 'home', innerHTML: `<span>${HOUSE}</span>` }) }).setLngLat([0, 0]).addTo(map);
-  homeMarker.setLngLat([state.home.lng, state.home.lat]);
+  map.getSource('route').setData(v ? feature([[o.lng, o.lat], [v.lng, v.lat]]) : none);
+  homeMarker?.remove();
+  homeMarker = null;
+  if (state.home) homeMarker = new maplibregl.Marker({ anchor: 'bottom', element: el('div', { className: 'home', innerHTML: `<span>${HOUSE}</span>` }) }).setLngLat([o.lng, o.lat]).addTo(map);
 }
 
 // Venues that would overlap on screen merge into one numbered blip.
 function drawBlips() {
   blips.forEach(m => m.remove());
   blips = [];
-  if (!mapReady || !state.home) return;
+  if (!mapReady || !CITY) return;
   const byVenue = new Map();
   for (const s of showings()) {
     if (!byVenue.has(s.e.venue)) byVenue.set(s.e.venue, new Set());
@@ -330,9 +335,15 @@ function zoomTo(ids) {
   if (map.getZoom() > 16.5 || spread < 0.02) return openVenues(ids);
   fit(vs.map(v => [v.lng, v.lat]), { maxZoom: 17.2, pitch: 35, duration: 900 });
 }
-function showArea(intro) {
-  if (!mapReady || !state.home) return;
-  fit(circle(state.home, state.radius || 25), { pitch: 20, duration: intro ? 3200 : 900 });
+// Start close in, at street level, and let people zoom out from there.
+const offset = () => isPhone() ? [0, -innerHeight * 0.23] : [200, 0];
+function startView(jump) {
+  if (!mapReady || !CITY) return;
+  const o = origin();
+  map.flyTo({ center: [o.lng, o.lat], zoom: isPhone() ? 13.4 : 14, pitch: 45, bearing: -12, offset: offset(), duration: 1600, ...(jump ? { duration: 0 } : move) });
+}
+function showRing() {
+  if (mapReady && CITY) fit(circle(origin(), state.radius || 25), { pitch: 20, duration: 900 });
 }
 
 function openVenues(ids) {
@@ -341,19 +352,18 @@ function openVenues(ids) {
   if (isPhone()) setSheet(false);
   if (!mapReady) return;
   const v = VENUES[ids[0]];
-  const offset = isPhone() ? [0, -innerHeight * 0.23] : [200, 0];
-  map.flyTo({ center: [v.lng, v.lat], zoom: Math.max(map.getZoom(), 14.6), pitch: 50, offset, duration: 1500, ...move });
+  map.flyTo({ center: [v.lng, v.lat], zoom: Math.max(map.getZoom(), 14.6), pitch: 50, offset: offset(), duration: 1500, ...move });
 }
 
 /* ---------- Render ---------- */
 function render() {
-  if (!state.home) return;
+  if (!CITY) return;
   $('panel').classList.toggle('detail', !!state.open);
   drawControls();
   drawList(showings());
   drawOverlays();
   drawBlips();
-  const q = new URLSearchParams({ day: state.day });
+  const q = new URLSearchParams({ city: CITY.id, day: state.day });
   if (state.open) q.set('venue', state.open[0]);
   history.replaceState(null, '', location.pathname + location.search + '#' + q);
 }
@@ -365,23 +375,23 @@ function setSheet(full) {
   $('gripText').textContent = full ? 'Show map' : 'Show more';
 }
 $('grip').onclick = () => setSheet(!$('panel').classList.contains('full'));
-$('radius').onchange = e => { store.set({ radius: +e.target.value }); setState({ radius: +e.target.value, open: null }); showArea(); };
+$('radius').onchange = e => { store.set({ radius: +e.target.value }); setState({ radius: +e.target.value, open: null }); showRing(); };
 $('freeOnly').onchange = e => setState({ free: e.target.checked, open: null });
 $('share').onclick = async () => {
-  // The link carries the day and venue only, never the home address.
-  const url = location.href, title = state.open ? `${VENUES[state.open[0]].name} on Blips` : 'What’s on in Denver this week';
+  // The link carries the city, day and venue only, never the home address.
+  const url = location.href, title = state.open ? `${VENUES[state.open[0]].name} on Blips` : `What’s on in ${CITY.name} this week`;
   try {
     if (navigator.share && isPhone()) await navigator.share({ title, url });
-    else { await navigator.clipboard.writeText(url); toast('Link copied. Your address is not in it.'); }
+    else { await navigator.clipboard.writeText(url); toast(state.home ? 'Link copied. Your address is not in it.' : 'Link copied.'); }
   } catch (err) { if (err.name !== 'AbortError') toast('Could not copy. Use the link in the address bar.'); }
 };
 
 /* ---------- Home address ---------- */
-const BOX = { w: -105.75, s: 39.2, e: -104.3, n: 40.35 };
-const inBox = p => p.lng > BOX.w && p.lng < BOX.e && p.lat > BOX.s && p.lat < BOX.n;
+const inBox = (p, BOX = CITY.box) => p.lng > BOX.w && p.lng < BOX.e && p.lat > BOX.s && p.lat < BOX.n;
 const quick = () => ({ signal: AbortSignal.timeout(9000) });
 
 async function geocode(q) {
+  const BOX = CITY.box;
   try {
     const u = new URL('https://nominatim.openstreetmap.org/search');
     u.search = new URLSearchParams({ q, format: 'jsonv2', limit: 4, countrycodes: 'us', addressdetails: 1, viewbox: `${BOX.w},${BOX.n},${BOX.e},${BOX.s}`, bounded: 1 });
@@ -405,18 +415,28 @@ async function geocode(q) {
   }));
 }
 
+// Address is optional: null goes back to measuring from the city centre.
 function setHome(h) {
-  state.home = { lat: h.lat, lng: h.lng, label: h.label, short: h.short };
-  store.set({ home: state.home });
-  document.body.classList.remove('at-start');
+  state.home = h && { lat: h.lat, lng: h.lng, label: h.label, short: h.short };
+  store.set({ homes: { ...store.get().homes, [CITY.id]: state.home } });
+  closeAddress();
+  setState({ open: null });
+  setSheet(false);
+  startView();
+}
+function openAddress() {
+  document.body.classList.add('at-home');
+  $('homeTitle').textContent = `Where’s home in ${CITY.name}?`;
+  $('address').placeholder = CITY.example;
+  $('address').value = '';
   $('startMsg').textContent = '';
   $('choices').replaceChildren();
-  render();
-  setSheet(false);
-  const v = linked.get('venue');
-  linked.delete('venue');
-  if (v && VENUES[v]) openVenues([v]);
-  else showArea(true);
+  $('removeHome').hidden = !state.home;
+  $('address').focus();
+}
+function closeAddress() {
+  document.body.classList.remove('at-home');
+  $('changeHome').focus({ preventScroll: true });
 }
 
 $('homeForm').onsubmit = async e => {
@@ -430,7 +450,7 @@ $('homeForm').onsubmit = async e => {
     const seen = new Set();
     const hits = (await geocode(q)).filter(h => inBox(h) && !seen.has(h.label) && seen.add(h.label));
     const typed = q.match(/^\d+/)?.[0];
-    if (!hits.length) $('startMsg').textContent = 'No match around Denver. Check the spelling, or add the city or ZIP.';
+    if (!hits.length) $('startMsg').textContent = `No match in the ${CITY.area}. Check the spelling, or add the town or ZIP.`;
     else if (hits[0].number === typed && typed) setHome(hits[0]);
     else {
       $('startMsg').textContent = typed ? 'No exact match. Is it one of these?' : 'Which one?';
@@ -442,27 +462,83 @@ $('homeForm').onsubmit = async e => {
     }
   } catch (err) {
     console.error(err);
-    $('startMsg').textContent = 'Address search is not responding. Try again, or start from downtown.';
+    $('startMsg').textContent = 'Address search is not responding. Try again in a moment.';
   } finally { $('go').disabled = false; }
 };
-$('downtown').onclick = () => setHome({ lat: CITY.center[1], lng: CITY.center[0], label: 'downtown Denver', short: 'downtown' });
+$('removeHome').onclick = () => setHome(null);
+$('skipHome').onclick = closeAddress;
 $('locate').onclick = () => {
   $('startMsg').textContent = 'Finding you…';
   if (!navigator.geolocation) { $('startMsg').textContent = 'This browser cannot share a location.'; return; }
   navigator.geolocation.getCurrentPosition(
     ({ coords: c }) => {
       const p = { lat: c.latitude, lng: c.longitude, label: 'your location', short: 'you' };
-      inBox(p) ? setHome(p) : ($('startMsg').textContent = 'You seem to be outside the Denver area. Try an address instead.');
+      inBox(p) ? setHome(p) : ($('startMsg').textContent = `You seem to be outside the ${CITY.area}. Try an address instead.`);
     },
     () => { $('startMsg').textContent = 'Location was not shared. Type an address instead.'; }, { timeout: 10000 });
 };
-$('changeHome').onclick = () => { document.body.classList.add('at-start'); $('address').focus(); };
+$('changeHome').onclick = openAddress;
 addEventListener('keydown', e => {
-  if (e.key !== 'Escape') return;
-  if (document.body.classList.contains('at-start') && state.home) document.body.classList.remove('at-start');
+  if (e.key !== 'Escape' || !CITY) return;
+  if (document.body.classList.contains('at-home')) closeAddress();
   else if (state.open) setState({ open: null });
 });
 
+/* ---------- City ---------- */
+async function loadCity(id, { day, venue } = {}) {
+  const ask = loadCity.last = {};
+  let data;
+  try {
+    const res = await fetch(`data/${id}.json`, { cache: 'no-cache' });
+    if (!res.ok) throw new Error('events ' + res.status);
+    data = await res.json();
+  } catch (err) {
+    console.error(err);
+    $('cityMsg').textContent = `Could not load ${CITIES[id].name}. Check your connection and try again.`;
+    if (CITY) { $('city').value = CITY.id; toast(`Could not load ${CITIES[id].name}.`); }
+    return;
+  }
+  if (ask !== loadCity.last) return; // a newer choice won
+  CITY = { id, ...CITIES[id], updated: data.updated, checked: data.checked };
+  VENUES = data.venues;
+  EVENTS = data.events;
+  DAYS = Array.from({ length: 8 }, (_, i) => addDays(today(), i));
+  store.set({ city: id });
+  Object.assign(state, { home: store.get().homes?.[id] || null, open: null, day: day === 'week' || DAYS.includes(day) ? day : DAYS[0] });
+  document.title = `Blips: ${CITY.name} this week`;
+  document.body.classList.remove('at-start');
+  setSheet(false);
+  render();
+  startView(true);
+  if (venue && VENUES[venue]) openVenues([venue]);
+}
+$('city').onchange = e => loadCity(e.target.value, { day: state.day });
+
 /* ---------- Go ---------- */
-if (state.home) { document.body.classList.remove('at-start'); render(); }
-initMap().then(() => { if (state.home) setHome(state.home); });
+(async () => {
+  try {
+    const res = await fetch('data/cities.json', { cache: 'no-cache' });
+    if (!res.ok) throw new Error('cities ' + res.status);
+    CITIES = await res.json();
+  } catch (err) {
+    console.error(err);
+    $('cityMsg').textContent = 'Could not load the cities. Check your connection and reload.';
+    return;
+  }
+  // The first version was Denver only, with one saved address and links that named no city.
+  if (saved.home) {
+    const typed = saved.home.short !== 'downtown' && inBox(saved.home, CITIES.denver.box);
+    store.set({ home: undefined, homes: typed ? { denver: saved.home } : {}, city: 'denver' });
+  }
+  for (const [id, c] of Object.entries(CITIES)) {
+    $('city').append(el('option', { value: id }, c.name));
+    const b = el('button', { type: 'button' }, c.name);
+    b.onclick = () => loadCity(id);
+    $('cityList').append(b);
+  }
+  const old = linked.has('venue') || linked.has('day') ? 'denver' : null;
+  const first = [linked.get('city'), old, store.get().city].find(id => Object.hasOwn(CITIES, id ?? ''));
+  if (first) await loadCity(first, { day: linked.get('day'), venue: linked.get('venue') });
+  await initMap();
+  if (CITY) { render(); state.open ? openVenues(state.open) : startView(true); }
+})();

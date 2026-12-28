@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Blips: Denver this week</title>
+<meta name="description" content="Everything happening around you in Denver this week, on one map.">
+<meta name="theme-color" content="#1b0f33">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23ff4f9a'/><path d='M7 17 16 8l9 9h-3v7H10v-7z' fill='white'/></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.0/dist/maplibre-gl.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="at-start">
+<main id="map" aria-label="Event map"></main>
+
+<section id="panel" aria-label="Events">
+  <button id="grip" type="button" aria-expanded="false"><span id="gripText">Show list</span></button>
+  <header id="panelHead">
+    <div class="titleRow">
+      <h1 id="heading"></h1>
+      <button id="share" type="button">Share</button>
+    </div>
+    <p id="homeLine"><span id="homeText"></span> <button id="changeHome" type="button" class="link">Change</button></p>
+    <div id="days" role="group" aria-label="Day"></div>
+    <div id="cats" role="group" aria-label="Categories"></div>
+    <div id="opts">
+      <label for="radius">Within <select id="radius">
+        <option value="2">2 miles</option><option value="5">5 miles</option><option value="10">10 miles</option>
+        <option value="25">25 miles</option><option value="0">any distance</option></select></label>
+      <label><input id="freeOnly" type="checkbox"> Free only</label>
+    </div>
+  </header>
+  <div id="list" tabindex="-1"></div>
+</section>
+
+<section id="start" role="dialog" aria-modal="true" aria-labelledby="startTitle">
+  <form id="homeForm">
+    <h2 id="startTitle">Where’s home?</h2>
+    <p>See what’s on around you in Denver this week.</p>
+    <label for="address">Home address</label>
+    <input id="address" name="address" type="text" autocomplete="street-address" placeholder="1701 Wynkoop St, Denver">
+    <p id="startMsg" role="status"></p>
+    <div id="choices"></div>
+    <button id="go" type="submit">Show my map</button>
+    <button id="locate" type="button" class="second">Use my location</button>
+    <button id="downtown" type="button" class="second">Start from downtown</button>
+    <p class="fine">Your address is saved only in this browser. It’s only sent to a free OpenStreetMap address search, to find it on the map.</p>
+  </form>
+</section>
+
+<div id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.0/dist/maplibre-gl.js"></script>
+<script src="data/events.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

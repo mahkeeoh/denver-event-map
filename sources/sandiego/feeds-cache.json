@@ -7,7 +7,7 @@
 "fleet-science-center": {"name": "Fleet Science Center", "addr": "1875 El Prado, San Diego", "lat": 32.73097, "lng": -117.14741}
 },
 "feeds": {
-"gtfo": {"updated": "2026-12-27T19:40", "events": [
+"gtfo": {"updated": "2026-12-27T19:42", "events": [
 {"venue": "bellyup", "cat": "music", "title": "Easy Wind", "times": ["2026-12-27T20:00"], "price": "$20–23", "note": "Blues, rock. 21+", "url": "https://sandiego.gtfo.baby/shows/11261"},
 {"venue": "casbah", "cat": "music", "title": "The Little Richards", "times": ["2026-12-27T16:00"], "price": "$15", "note": "With REHAB, SEB!. Rock. 21+", "url": "https://sandiego.gtfo.baby/shows/18991"},
 {"venue": "soda-bar", "cat": "music", "title": "The Erasers", "times": ["2026-12-27T19:00"], "price": "$12.88", "note": "With The Big MT. Indie rock, punk, rock. 21+", "url": "https://sandiego.gtfo.baby/shows/18675"},
@@ -34,10 +34,10 @@
 {"venue": "music-box", "cat": "music", "title": "Seapoodle", "times": ["2027-01-06T19:30"], "price": "$15–17", "note": "With Sandollar, Pocket Change. Electronic, indie rock, pop. 21+", "url": "https://sandiego.gtfo.baby/shows/11270"},
 {"venue": "soda-bar", "cat": "music", "title": "DoomFolk Starter Kit", "times": ["2027-01-06T19:00"], "price": "$12.88", "note": "With Samer Bakri, Katie Tucker, Windsprints. 21+", "url": "https://sandiego.gtfo.baby/shows/23892"}
 ]},
-"espn": {"updated": "2026-12-27T19:40", "events": [
+"espn": {"updated": "2026-12-27T19:42", "events": [
 {"venue": "viejas", "cat": "sports", "title": "San Diego State Aztecs vs. Life Pacific Warriors", "times": ["2026-12-31T14:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401929147/life-pacific-san-diego-st"}
 ]},
-"tribe": {"updated": "2026-12-27T19:40", "events": [
+"tribe": {"updated": "2026-12-27T19:42", "events": [
 {"venue": "museumofus", "cat": "family", "title": "A Space for All of Us", "times": ["2026-12-27T10:00"], "url": "https://balboapark.org/event/a-space-for-all-of-us-2/2026-12-27/"},
 {"venue": "organ", "cat": "music", "title": "Organ Concert", "times": ["2026-12-27T14:00"], "price": "Free", "url": "https://balboapark.org/event/organ-concert/2026-12-27/"},
 {"venue": "botanical-building", "cat": "lights", "title": "Botanical Wonderland", "times": ["2026-12-27T17:30"], "price": "Free", "url": "https://balboapark.org/event/botanical-wonderland/2026-12-27/"},

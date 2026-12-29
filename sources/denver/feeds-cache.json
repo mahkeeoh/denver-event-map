@@ -3,8 +3,7 @@
 
 },
 "feeds": {
-"gtfo": {"updated": "2026-12-28T16:27", "events": [
-{"venue": "paramount", "cat": "music", "title": "Magic Ultimates", "times": ["2026-12-28T20:00"], "url": "https://denver.gtfo.baby/shows/25407"},
+"gtfo": {"updated": "2026-12-29T01:35", "events": [
 {"venue": "hidive", "cat": "music", "title": "Frankie & The Witch Fingers", "times": ["2026-12-29T20:00"], "price": "$36.62", "note": "With Cherry Spit. Indie rock, punk, rock. 21+. Sold out", "url": "https://denver.gtfo.baby/shows/12180"},
 {"venue": "paramount", "cat": "music", "title": "Magic Ultimates", "times": ["2026-12-29T20:00"], "url": "https://denver.gtfo.baby/shows/25408"},
 {"venue": "ogden", "cat": "music", "title": "Umphrey's McGee", "times": ["2026-12-30T19:15"], "note": "With Chris Karns. Experimental, jazz, rock", "url": "https://denver.gtfo.baby/shows/10807"},
@@ -44,33 +43,43 @@
 {"venue": "fox", "cat": "music", "title": "Born N Raised", "times": ["2027-01-06T20:00"], "note": "With Where There's Smoke, Big Ol’ Pig", "url": "https://denver.gtfo.baby/shows/22617"},
 {"venue": "ogden", "cat": "music", "title": "The Disco Biscuits", "times": ["2027-01-07T20:00"], "note": "With Break Signals. Electronic, experimental, rock", "url": "https://denver.gtfo.baby/shows/10810"},
 {"venue": "globe", "cat": "music", "title": "New House", "times": ["2027-01-07T20:00"], "note": "With The Flowermancer", "url": "https://denver.gtfo.baby/shows/23487"},
+{"venue": "ogden", "cat": "music", "title": "The Disco Biscuits", "times": ["2027-01-08T20:00"], "note": "With Taper's Choice. Electronic, experimental, rock", "url": "https://denver.gtfo.baby/shows/10811"},
+{"venue": "bluebird", "cat": "music", "title": "Patema", "times": ["2027-01-08T20:00"], "note": "With Flahoola, Lightstory. Indie rock, pop", "url": "https://denver.gtfo.baby/shows/10960"},
 {"venue": "paramount", "cat": "music", "title": "Magic Ultimates", "times": ["2027-01-02T14:00"], "url": "https://denver.gtfo.baby/shows/24272"},
 {"venue": "oriental", "cat": "music", "title": "Rush Archives", "times": ["2027-01-02T19:00"], "price": "$27.27–149.94", "note": "With Arriving Nowhere. Rock. All ages", "url": "https://denver.gtfo.baby/shows/12280"},
 {"venue": "lostlake", "cat": "music", "title": "Emily Kooi", "times": ["2027-01-02T20:00"], "note": "With The Peasantry, Sebastian Skaw, Lauren Podjun. Folk, pop", "url": "https://denver.gtfo.baby/shows/12779"},
 {"venue": "fox", "cat": "music", "title": "Pickin on the Dead", "times": ["2027-01-02T20:00"], "note": "With Andy Reiner & Bill McKay, Bouldergrass", "url": "https://denver.gtfo.baby/shows/15076"},
-{"venue": "hq", "cat": "music", "title": "The Great Regression", "times": ["2027-01-02T20:00"], "price": "$14.50", "note": "With Elk Hunter, Roäc. 18+", "url": "https://denver.gtfo.baby/shows/20166"},
+{"venue": "hq", "cat": "music", "title": "The Great Regression", "times": ["2027-01-02T20:00"], "price": "$14.50", "note": "With Elk Hunter, Roäc. Experimental, metal, punk. 18+", "url": "https://denver.gtfo.baby/shows/20166"},
 {"venue": "cerv", "cat": "music", "title": "itchy-O", "times": ["2027-01-02T21:00"], "note": "With LEGS. The Band. Electronic, experimental, rock", "url": "https://denver.gtfo.baby/shows/12868"},
 {"venue": "larimer", "cat": "music", "title": "DJ Scarecrow", "times": ["2027-01-02T21:00"], "note": "With Play Action, Air Andrew. 21+", "url": "https://denver.gtfo.baby/shows/20793"},
 {"venue": "cerv", "cat": "music", "title": "SHIFT", "times": ["2027-01-07T20:00"], "note": "With barnacle boi, Von Storm, WRCKTNGL, Hoodiemane +1 more. Rock", "url": "https://denver.gtfo.baby/shows/12869"},
 {"venue": "fox", "cat": "music", "title": "Jackson Cloud", "times": ["2027-01-07T20:00"], "note": "With Precocious Neophyte, Infinite Cousins. Americana, folk, indie rock", "url": "https://denver.gtfo.baby/shows/15077"},
-{"venue": "lostlake", "cat": "music", "title": "Jade Price", "times": ["2027-01-07T20:00"], "note": "With McKey, Genevieve Libien. Pop, R&B", "url": "https://denver.gtfo.baby/shows/17247"}
+{"venue": "lostlake", "cat": "music", "title": "Jade Price", "times": ["2027-01-07T20:00"], "note": "With McKey, Genevieve Libien. Pop, R&B", "url": "https://denver.gtfo.baby/shows/17247"},
+{"venue": "marquis", "cat": "music", "title": "Ve’ondre Mitchell", "times": ["2027-01-08T19:00"], "note": "Pop, R&B", "url": "https://denver.gtfo.baby/shows/20918"},
+{"venue": "oriental", "cat": "music", "title": "Monsters Of Mock Festival", "times": ["2027-01-08T19:00"], "price": "$27.80–229.25", "note": "All ages", "url": "https://denver.gtfo.baby/shows/12281"},
+{"venue": "hidive", "cat": "music", "title": "Matriarch", "times": ["2027-01-08T20:00"], "price": "$15.08", "note": "With Glacial Tomb, Palehorse/Palerider. Metal. 21+", "url": "https://denver.gtfo.baby/shows/12183"},
+{"venue": "hq", "cat": "music", "title": "Doom Scroll", "times": ["2027-01-08T20:00"], "price": "$16.63–118.63", "note": "With Church Fire, Team Nonexistent. Folk, punk. 18+", "url": "https://denver.gtfo.baby/shows/12253"},
+{"venue": "cerv", "cat": "music", "title": "Eric Krasno", "times": ["2027-01-08T20:00"], "note": "With George Porter Jr, Ivan Neville, MTN Lion, DJ Logic +1 more. Jazz, R&B, rock", "url": "https://denver.gtfo.baby/shows/12870"},
+{"venue": "fox", "cat": "music", "title": "Tough Knuckle Teddy", "times": ["2027-01-08T20:00"], "note": "With Slay & Stinson, Ashcroft. Indie rock, punk, rock", "url": "https://denver.gtfo.baby/shows/16941"},
+{"venue": "lostlake", "cat": "music", "title": "Skoki", "times": ["2027-01-08T20:00"], "note": "With The Red Stare, Moms Favorite. Hip-hop", "url": "https://denver.gtfo.baby/shows/19509"},
+{"venue": "paramount", "cat": "music", "title": "David Spade", "times": ["2027-01-08T20:00"], "url": "https://denver.gtfo.baby/shows/24273"},
+{"venue": "cerv", "cat": "music", "title": "2000’s Rave", "times": ["2027-01-08T21:00"], "url": "https://denver.gtfo.baby/shows/12871"},
+{"venue": "larimer", "cat": "music", "title": "DJ Sauce", "times": ["2027-01-08T21:00"], "note": "With Olmos, Bodega Cats, Ash Vega. 21+", "url": "https://denver.gtfo.baby/shows/22755"},
+{"venue": "lostlake", "cat": "music", "title": "Official Disco Biscuits After Party", "times": ["2027-01-08T23:30"], "note": "With Splice Girls, Members of RADO. 21+", "url": "https://denver.gtfo.baby/shows/21457"}
 ]},
-"espn": {"updated": "2026-12-28T16:27", "events": [
-{"venue": "ball", "cat": "sports", "title": "Denver Nuggets vs. Minnesota Timberwolves", "times": ["2026-12-28T20:30"], "url": "https://www.espn.com/nba/game/_/gameId/401910210/timberwolves-nuggets"},
+"espn": {"updated": "2026-12-29T01:35", "events": [
 {"venue": "ball", "cat": "sports", "title": "Denver Nuggets vs. New York Knicks", "times": ["2027-01-02T15:00"], "url": "https://www.espn.com/nba/game/_/gameId/401910242/knicks-nuggets"},
 {"venue": "ball", "cat": "sports", "title": "Denver Nuggets vs. Detroit Pistons", "times": ["2027-01-03T15:00"], "url": "https://www.espn.com/nba/game/_/gameId/401910251/pistons-nuggets"},
 {"venue": "ball", "cat": "sports", "title": "Denver Nuggets vs. Phoenix Suns", "times": ["2027-01-05T20:00"], "url": "https://www.espn.com/nba/game/_/gameId/401910272/suns-nuggets"},
 {"venue": "ball", "cat": "sports", "title": "Colorado Avalanche vs. St. Louis Blues", "times": ["2026-12-29T19:00"], "url": "https://www.espn.com/nhl/game/_/gameId/401893026/blues-avalanche"},
 {"venue": "ball", "cat": "sports", "title": "Colorado Avalanche vs. Vegas Golden Knights", "times": ["2027-01-04T19:00"], "url": "https://www.espn.com/nhl/game/_/gameId/401893070/golden-knights-avalanche"},
 {"venue": "ball", "cat": "sports", "title": "Colorado Avalanche vs. Ottawa Senators", "times": ["2027-01-06T19:30"], "url": "https://www.espn.com/nhl/game/_/gameId/401893083/senators-avalanche"},
+{"venue": "ball", "cat": "sports", "title": "Colorado Avalanche vs. Seattle Kraken", "times": ["2027-01-08T19:00"], "url": "https://www.espn.com/nhl/game/_/gameId/401893098/kraken-avalanche"},
 {"venue": "hamilton", "cat": "sports", "title": "Denver Pioneers vs. Saint Mary's Gaels", "times": ["2027-01-06T19:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917601/saint-marys-denver"},
 {"venue": "cuevents", "cat": "sports", "title": "Colorado Buffaloes vs. Denver Pioneers", "times": ["2026-12-29T18:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909770/denver-colorado"},
 {"venue": "cuevents", "cat": "sports", "title": "Colorado Buffaloes vs. Iowa State Cyclones", "times": ["2027-01-05T21:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922779/iowa-state-colorado"}
 ]},
-"tribe": {"updated": "2026-12-28T16:27", "events": [
-{"venue": "dairy", "cat": "stage", "title": "New York International Children’s Film Festival Shorts: Little Kid Flicks", "times": ["2026-12-28T16:00"], "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-little-kid-flicks-dec-23-28/2026-12-28/"},
-{"venue": "dairy", "cat": "stage", "title": "New York International Children’s Film Festival Shorts: Big Kid Flicks", "times": ["2026-12-28T17:30"], "price": "$7–$14", "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-big-kid-flicks-dec-23-28/2026-12-28/"},
-{"venue": "dairy", "cat": "stage", "title": "The Last Dive", "times": ["2026-12-28T19:00"], "price": "$7–$14", "url": "https://thedairy.org/event/the-last-dive-dec-23-28/2026-12-28/"},
+"tribe": {"updated": "2026-12-29T01:35", "events": [
 {"venue": "dairy", "cat": "stage", "title": "Nova ’78", "times": ["2026-12-29T17:00"], "price": "$7–$14", "url": "https://thedairy.org/event/nova-78-dec-29-jan-3/2026-12-29/"},
 {"venue": "dairy", "cat": "stage", "title": "On a String", "times": ["2026-12-29T19:00"], "price": "$7–$14", "url": "https://thedairy.org/event/on-a-string-dec-29-jan-3/2026-12-29/"},
 {"venue": "dairy", "cat": "stage", "title": "On a String", "times": ["2026-12-30T17:00"], "price": "$7–$14", "url": "https://thedairy.org/event/on-a-string-dec-29-jan-3/2026-12-30/"},
@@ -91,7 +100,11 @@
 {"venue": "dairy", "cat": "stage", "title": "Minotaur", "times": ["2027-01-06T16:00"], "price": "$7–$14", "url": "https://thedairy.org/event/minotaur/2027-01-06/"},
 {"venue": "dairy", "cat": "stage", "title": "Nuisance Bear", "times": ["2027-01-06T19:00"], "price": "$7–$14", "url": "https://thedairy.org/event/nuisance-bear/2027-01-06/"},
 {"venue": "dairy", "cat": "stage", "title": "Nuisance Bear", "times": ["2027-01-07T16:30"], "price": "$7–$14", "url": "https://thedairy.org/event/nuisance-bear/2027-01-07/"},
-{"venue": "dairy", "cat": "stage", "title": "Minotaur", "times": ["2027-01-07T19:00"], "price": "$7–$14", "url": "https://thedairy.org/event/minotaur/2027-01-07/"}
+{"venue": "dairy", "cat": "stage", "title": "Minotaur", "times": ["2027-01-07T19:00"], "price": "$7–$14", "url": "https://thedairy.org/event/minotaur/2027-01-07/"},
+{"venue": "dairy", "cat": "stage", "title": "Minotaur", "times": ["2027-01-08T15:30"], "price": "$7–$14", "url": "https://thedairy.org/event/minotaur/2027-01-08/"},
+{"venue": "dairy", "cat": "stage", "title": "The Strawberry Film & Panel Discussion", "times": ["2027-01-08T18:00"], "price": "$20", "url": "https://thedairy.org/event/the-strawberry-film-panel-discussion/"},
+{"venue": "dairy", "cat": "stage", "title": "Nuisance Bear", "times": ["2027-01-08T18:30"], "price": "$7–$14", "url": "https://thedairy.org/event/nuisance-bear/2027-01-08/"},
+{"venue": "dairy", "cat": "stage", "title": "Friday Night Weird: Light Pillar", "times": ["2027-01-08T20:30"], "price": "$7–$14", "url": "https://thedairy.org/event/friday-night-weird-light-pillar/"}
 ]}
 }
 }

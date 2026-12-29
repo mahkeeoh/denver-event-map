@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T01:35",
+"updated": "2026-12-29T13:53",
 "checked": "2026-12-27",
 "venues": {
 "hamilton": {"name": "Hamilton Gymnasium", "addr": "2201 E Asbury Ave, Denver", "lat": 39.68242, "lng": -104.96239},
@@ -260,11 +260,13 @@
 {"venue": "fox", "cat": "music", "title": "Born N Raised", "times": ["2027-01-06T20:00"], "note": "With Where There's Smoke, Big Ol’ Pig", "url": "https://denver.gtfo.baby/shows/22617", "feed": "gtfo"},
 {"venue": "ogden", "cat": "music", "title": "The Disco Biscuits", "times": ["2027-01-07T20:00"], "note": "With Break Signals. Electronic, experimental, rock", "url": "https://denver.gtfo.baby/shows/10810", "feed": "gtfo"},
 {"venue": "globe", "cat": "music", "title": "New House", "times": ["2027-01-07T20:00"], "note": "With The Flowermancer", "url": "https://denver.gtfo.baby/shows/23487", "feed": "gtfo"},
-{"venue": "ogden", "cat": "music", "title": "The Disco Biscuits", "times": ["2027-01-08T20:00"], "note": "With Taper's Choice. Electronic, experimental, rock", "url": "https://denver.gtfo.baby/shows/10811", "feed": "gtfo"},
-{"venue": "bluebird", "cat": "music", "title": "Patema", "times": ["2027-01-08T20:00"], "note": "With Flahoola, Lightstory. Indie rock, pop", "url": "https://denver.gtfo.baby/shows/10960", "feed": "gtfo"},
+{"venue": "larimer", "cat": "music", "title": "WESTWOOD", "times": ["2027-01-07T20:00"], "note": "With LUGH!, britehop, GOODTR!P, KILLOWATT +1 more. Indie rock, rock", "url": "https://denver.gtfo.baby/shows/12825", "feed": "gtfo"},
 {"venue": "cerv", "cat": "music", "title": "SHIFT", "times": ["2027-01-07T20:00"], "note": "With barnacle boi, Von Storm, WRCKTNGL, Hoodiemane +1 more. Rock", "url": "https://denver.gtfo.baby/shows/12869", "feed": "gtfo"},
 {"venue": "fox", "cat": "music", "title": "Jackson Cloud", "times": ["2027-01-07T20:00"], "note": "With Precocious Neophyte, Infinite Cousins. Americana, folk, indie rock", "url": "https://denver.gtfo.baby/shows/15077", "feed": "gtfo"},
 {"venue": "lostlake", "cat": "music", "title": "Jade Price", "times": ["2027-01-07T20:00"], "note": "With McKey, Genevieve Libien. Pop, R&B", "url": "https://denver.gtfo.baby/shows/17247", "feed": "gtfo"},
+{"venue": "ogden", "cat": "music", "title": "The Disco Biscuits", "times": ["2027-01-08T20:00"], "note": "With Taper's Choice. Electronic, experimental, rock", "url": "https://denver.gtfo.baby/shows/10811", "feed": "gtfo"},
+{"venue": "bluebird", "cat": "music", "title": "Patema", "times": ["2027-01-08T20:00"], "note": "With Flahoola, Lightstory. Indie rock, pop", "url": "https://denver.gtfo.baby/shows/10960", "feed": "gtfo"},
+{"venue": "globe", "cat": "music", "title": "O’Connor Brothers Band", "times": ["2027-01-08T20:00"], "note": "With Catfish Earl (members of Earl Nelson, The Company)", "url": "https://denver.gtfo.baby/shows/23488", "feed": "gtfo"},
 {"venue": "marquis", "cat": "music", "title": "Ve’ondre Mitchell", "times": ["2027-01-08T19:00"], "note": "Pop, R&B", "url": "https://denver.gtfo.baby/shows/20918", "feed": "gtfo"},
 {"venue": "oriental", "cat": "music", "title": "Monsters Of Mock Festival", "times": ["2027-01-08T19:00"], "price": "$27.80–229.25", "note": "All ages", "url": "https://denver.gtfo.baby/shows/12281", "feed": "gtfo"},
 {"venue": "hidive", "cat": "music", "title": "Matriarch", "times": ["2027-01-08T20:00"], "price": "$15.08", "note": "With Glacial Tomb, Palehorse/Palerider. Metal. 21+", "url": "https://denver.gtfo.baby/shows/12183", "feed": "gtfo"},

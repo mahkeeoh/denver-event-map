@@ -1,11 +1,13 @@
 {
-"updated": "2026-12-29T00:35",
+"updated": "2026-12-29T12:53",
 "checked": "2026-12-27",
 "venues": {
 "soda-bar": {"name": "Soda Bar", "addr": "3615 El Cajon Blvd, San Diego", "lat": 32.75492, "lng": -117.11547},
 "music-box": {"name": "Music Box", "addr": "1337 India Street, San Diego", "lat": 32.7194, "lng": -117.16809},
 "the-observatory-north-park": {"name": "The Observatory North Park", "addr": "2891 University Ave, San Diego", "lat": 32.74801, "lng": -117.13128},
 "fleet-science-center": {"name": "Fleet Science Center", "addr": "1875 El Prado, San Diego", "lat": 32.73097, "lng": -117.14741},
+"voodoo-room": {"name": "Voodoo Room", "addr": "1055 5th Avenue, San Diego", "lat": 32.71644, "lng": -117.15956},
+"house-of-blues": {"name": "House of Blues", "addr": "1055 5th Avenue, San Diego", "lat": 32.71644, "lng": -117.15956},
 "bellyup": {"name": "Belly Up", "addr": "143 S Cedros Ave, Solana Beach", "lat": 32.991, "lng": -117.27066, "aka": ["Belly Up Tavern"]},
 "thesound": {"name": "The Sound", "addr": "2260 Jimmy Durante Blvd, Del Mar", "lat": 32.9713, "lng": -117.26215, "aka": ["Sound"]},
 "petco": {"name": "Petco Park", "addr": "100 Park Blvd, San Diego", "lat": 32.70719, "lng": -117.15691},
@@ -49,9 +51,7 @@
 "museumofus": {"name": "Museum of Us", "addr": "1350 El Prado, San Diego", "lat": 32.73146, "lng": -117.15265},
 "organ": {"name": "Spreckels Organ Pavilion", "addr": "2125 Pan American Rd E, San Diego", "lat": 32.72889, "lng": -117.15154},
 "rink": {"name": "Rady Children's Ice Rink", "addr": "2875 Dewey Rd, San Diego", "lat": 32.73881, "lng": -117.21421},
-"casbah": {"name": "Casbah", "addr": "2501 Kettner Blvd, San Diego", "lat": 32.73026, "lng": -117.17182},
-"voodoo-room": {"name": "Voodoo Room", "addr": "1055 5th Avenue, San Diego", "lat": 32.71644, "lng": -117.15956},
-"house-of-blues": {"name": "House of Blues", "addr": "1055 5th Avenue, San Diego", "lat": 32.71644, "lng": -117.15956}
+"casbah": {"name": "Casbah", "addr": "2501 Kettner Blvd, San Diego", "lat": 32.73026, "lng": -117.17182}
 },
 "events": [
 {"venue": "frontwave", "cat": "sports", "title": "San Diego Clippers vs. Austin", "times": ["2026-12-29T19:00", "2026-12-31T18:00"], "note": "G League basketball. Early tip on New Year's Eve.", "url": "https://sandiego.gleague.nba.com/schedule"},

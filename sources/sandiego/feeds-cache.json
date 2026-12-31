@@ -11,10 +11,11 @@
 "japanese-friendship-garden-and-museum": {"name": "Japanese Friendship Garden and Museum", "addr": "2215 Pan American Road East, San Diego", "lat": 32.73011, "lng": -117.14998}
 },
 "feeds": {
-"gtfo": {"updated": "2026-12-31T00:11", "events": [
+"gtfo": {"updated": "2026-12-31T12:38", "events": [
 {"venue": "casbah", "cat": "music", "title": "Starcrawler", "times": ["2026-12-31T21:30"], "price": "$60", "note": "With Plague Vendor, The Creepy Creeps. Indie rock, punk, rock. 21+", "url": "https://sandiego.gtfo.baby/shows/17293"},
 {"venue": "music-box", "cat": "music", "title": "Massane", "times": ["2026-12-31T22:00"], "note": "With Qrion, PARIS. Electronic. 21+", "url": "https://sandiego.gtfo.baby/shows/24357"},
 {"venue": "soda-bar", "cat": "music", "title": "The McCharmlys", "times": ["2026-12-31T20:30"], "price": "$36.99", "note": "With Thee Heart Tones. Indie rock, rock. 21+", "url": "https://sandiego.gtfo.baby/shows/16051"},
+{"venue": "soma", "cat": "music", "title": "ODD MOB", "times": ["2026-12-31T21:00"], "note": "With WILL CLARKE", "url": "https://sandiego.gtfo.baby/shows/26630"},
 {"venue": "bellyup", "cat": "music", "title": "No Duh - A Tribute to No Doubt", "times": ["2027-01-01T21:00"], "price": "$20–23", "note": "With Fooz Fighters. 21+", "url": "https://sandiego.gtfo.baby/shows/11267"},
 {"venue": "casbah", "cat": "music", "title": "Starcrawler", "times": ["2027-01-01T20:30"], "price": "$40", "note": "With Plague Vendor, Pleasure Pill. Indie rock, punk, rock. 21+", "url": "https://sandiego.gtfo.baby/shows/17294"},
 {"venue": "music-box", "cat": "music", "title": "DJ MANDY", "times": ["2027-01-01T22:00"], "note": "Electronic. 21+", "url": "https://sandiego.gtfo.baby/shows/24358"},
@@ -43,14 +44,14 @@
 {"venue": "house-of-blues", "cat": "music", "title": "In the End", "times": ["2027-01-08T19:00"], "note": "With Blaze Francisco. Metal, rock", "url": "https://sandiego.gtfo.baby/shows/13571"},
 {"venue": "house-of-blues", "cat": "music", "title": "Black Flag", "times": ["2027-01-10T19:00"], "note": "With The Dickies, Angry Samoans. Punk, rock", "url": "https://sandiego.gtfo.baby/shows/13573"}
 ]},
-"espn": {"updated": "2026-12-31T00:11", "events": [
+"espn": {"updated": "2026-12-31T12:38", "events": [
 {"venue": "viejas", "cat": "sports", "title": "San Diego State Aztecs vs. Life Pacific Warriors", "times": ["2026-12-31T14:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401929147/life-pacific-san-diego-st"},
 {"venue": "viejas", "cat": "sports", "title": "San Diego State Aztecs vs. Fresno State Bulldogs", "times": ["2027-01-09T19:30"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401927761/fresno-st-san-diego-st"},
 {"venue": "jcp", "cat": "sports", "title": "San Diego Toreros vs. Portland Pilots", "times": ["2027-01-09T13:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917605/portland-san-diego"},
 {"venue": "liontree", "cat": "sports", "title": "UC San Diego Tritons vs. Utah Valley Wolverines", "times": ["2027-01-07T19:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917402/utah-valley-uc-san-diego"},
 {"venue": "liontree", "cat": "sports", "title": "UC San Diego Tritons vs. Sacramento State Hornets", "times": ["2027-01-09T18:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917406/sacramento-st-uc-san-diego"}
 ]},
-"tribe": {"updated": "2026-12-31T00:11", "events": [
+"tribe": {"updated": "2026-12-31T12:38", "events": [
 {"venue": "fleet-science-center", "cat": "family", "title": "Arctic", "times": ["2026-12-31T11:00"], "url": "https://balboapark.org/event/arctic/2026-12-31/1/"},
 {"venue": "fleet-science-center", "cat": "family", "title": "Arctic", "times": ["2026-12-31T16:00"], "url": "https://balboapark.org/event/arctic/2026-12-31/2/"},
 {"venue": "fleet-science-center", "cat": "stage", "title": "Dune: Part Three", "times": ["2027-01-01T18:30"], "url": "https://balboapark.org/event/dune-part-three/2027-01-01/"},

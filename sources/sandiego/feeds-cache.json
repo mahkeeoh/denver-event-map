@@ -11,11 +11,7 @@
 "japanese-friendship-garden-and-museum": {"name": "Japanese Friendship Garden and Museum", "addr": "2215 Pan American Road East, San Diego", "lat": 32.73011, "lng": -117.14998}
 },
 "feeds": {
-"gtfo": {"updated": "2026-12-30T15:50", "events": [
-{"venue": "bellyup", "cat": "music", "title": "Steel Pulse", "times": ["2026-12-30T20:00"], "price": "$67.50–70", "note": "Reggae. 21+. Sold out", "url": "https://sandiego.gtfo.baby/shows/11264"},
-{"venue": "casbah", "cat": "music", "title": "The Rightovers", "times": ["2026-12-30T20:30"], "price": "$10", "note": "With Magical Animals, Bobby Ricky. Indie rock, rock. 21+", "url": "https://sandiego.gtfo.baby/shows/18992"},
-{"venue": "soda-bar", "cat": "music", "title": "Thee Heart Tones", "times": ["2026-12-30T19:00"], "price": "$33.48", "note": "With The McCharmlys. R&B. 21+", "url": "https://sandiego.gtfo.baby/shows/15099"},
-{"venue": "soma", "cat": "music", "title": "CLUB TEMPER", "times": ["2026-12-30T21:00"], "note": "With Whethan. Electronic, pop", "url": "https://sandiego.gtfo.baby/shows/26463"},
+"gtfo": {"updated": "2026-12-31T00:11", "events": [
 {"venue": "casbah", "cat": "music", "title": "Starcrawler", "times": ["2026-12-31T21:30"], "price": "$60", "note": "With Plague Vendor, The Creepy Creeps. Indie rock, punk, rock. 21+", "url": "https://sandiego.gtfo.baby/shows/17293"},
 {"venue": "music-box", "cat": "music", "title": "Massane", "times": ["2026-12-31T22:00"], "note": "With Qrion, PARIS. Electronic. 21+", "url": "https://sandiego.gtfo.baby/shows/24357"},
 {"venue": "soda-bar", "cat": "music", "title": "The McCharmlys", "times": ["2026-12-31T20:30"], "price": "$36.99", "note": "With Thee Heart Tones. Indie rock, rock. 21+", "url": "https://sandiego.gtfo.baby/shows/16051"},
@@ -37,21 +33,24 @@
 {"venue": "bellyup", "cat": "music", "title": "The English Beat", "times": ["2027-01-09T21:00"], "price": "$35–40", "note": "With Smoke & Mirrors Sound System. Pop, reggae, rock. 21+. Sold out", "url": "https://sandiego.gtfo.baby/shows/11275"},
 {"venue": "casbah", "cat": "music", "title": "M77", "times": ["2027-01-09T20:30"], "price": "$15", "note": "With Owl Be Damned, Stretcher Case, The Film Company. Hip-hop", "url": "https://sandiego.gtfo.baby/shows/18993"},
 {"venue": "house-of-blues", "cat": "music", "title": "Blade Rave", "times": ["2027-01-09T21:00"], "url": "https://sandiego.gtfo.baby/shows/13572"},
+{"venue": "bellyup", "cat": "music", "title": "The Jam Berries", "times": ["2027-01-10T19:00"], "price": "$15–18", "note": "With Band of Gringos, Box Chevy, The Wide Eyed Kids. Other, pop, rock. 21+", "url": "https://sandiego.gtfo.baby/shows/11276"},
+{"venue": "casbah", "cat": "music", "title": "The Loved Ones", "times": ["2027-01-10T16:00"], "price": "$22", "note": "With The Loons, DJ GirlGroupGirl. Punk, rock. 21+", "url": "https://sandiego.gtfo.baby/shows/17297"},
 {"venue": "soda-bar", "cat": "music", "title": "Crimewave: A Goth, Post-Punk & Darkwave Party", "times": ["2027-01-02T21:00"], "price": "$18.54", "note": "21+", "url": "https://sandiego.gtfo.baby/shows/16052"},
 {"venue": "soda-bar", "cat": "music", "title": "DoomFolk Starter Kit", "times": ["2027-01-06T19:00"], "price": "$12.88", "note": "With Samer Bakri, Katie Tucker, Windsprints. Experimental, folk, metal. 21+", "url": "https://sandiego.gtfo.baby/shows/23892"},
 {"venue": "music-box", "cat": "music", "title": "Trouble Man - Marvin Gaye Tribute", "times": ["2027-01-08T20:00"], "note": "With Kogee Soul. Pop, R&B. 21+", "url": "https://sandiego.gtfo.baby/shows/11273"},
 {"venue": "soda-bar", "cat": "music", "title": "Sun Burnette", "times": ["2027-01-08T19:00"], "price": "$12.88", "note": "With In Mazes, Cory Lomberg. Folk, indie rock. 21+", "url": "https://sandiego.gtfo.baby/shows/18677"},
 {"venue": "voodoo-room", "cat": "music", "title": "Love In The Club", "times": ["2027-01-08T21:00"], "url": "https://sandiego.gtfo.baby/shows/13564"},
-{"venue": "house-of-blues", "cat": "music", "title": "In the End", "times": ["2027-01-08T19:00"], "note": "With Blaze Francisco. Metal, rock", "url": "https://sandiego.gtfo.baby/shows/13571"}
+{"venue": "house-of-blues", "cat": "music", "title": "In the End", "times": ["2027-01-08T19:00"], "note": "With Blaze Francisco. Metal, rock", "url": "https://sandiego.gtfo.baby/shows/13571"},
+{"venue": "house-of-blues", "cat": "music", "title": "Black Flag", "times": ["2027-01-10T19:00"], "note": "With The Dickies, Angry Samoans. Punk, rock", "url": "https://sandiego.gtfo.baby/shows/13573"}
 ]},
-"espn": {"updated": "2026-12-30T15:50", "events": [
+"espn": {"updated": "2026-12-31T00:11", "events": [
 {"venue": "viejas", "cat": "sports", "title": "San Diego State Aztecs vs. Life Pacific Warriors", "times": ["2026-12-31T14:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401929147/life-pacific-san-diego-st"},
 {"venue": "viejas", "cat": "sports", "title": "San Diego State Aztecs vs. Fresno State Bulldogs", "times": ["2027-01-09T19:30"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401927761/fresno-st-san-diego-st"},
 {"venue": "jcp", "cat": "sports", "title": "San Diego Toreros vs. Portland Pilots", "times": ["2027-01-09T13:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917605/portland-san-diego"},
 {"venue": "liontree", "cat": "sports", "title": "UC San Diego Tritons vs. Utah Valley Wolverines", "times": ["2027-01-07T19:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917402/utah-valley-uc-san-diego"},
 {"venue": "liontree", "cat": "sports", "title": "UC San Diego Tritons vs. Sacramento State Hornets", "times": ["2027-01-09T18:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917406/sacramento-st-uc-san-diego"}
 ]},
-"tribe": {"updated": "2026-12-30T15:50", "events": [
+"tribe": {"updated": "2026-12-31T00:11", "events": [
 {"venue": "fleet-science-center", "cat": "family", "title": "Arctic", "times": ["2026-12-31T11:00"], "url": "https://balboapark.org/event/arctic/2026-12-31/1/"},
 {"venue": "fleet-science-center", "cat": "family", "title": "Arctic", "times": ["2026-12-31T16:00"], "url": "https://balboapark.org/event/arctic/2026-12-31/2/"},
 {"venue": "fleet-science-center", "cat": "stage", "title": "Dune: Part Three", "times": ["2027-01-01T18:30"], "url": "https://balboapark.org/event/dune-part-three/2027-01-01/"},
@@ -59,7 +58,11 @@
 {"venue": "organ", "cat": "music", "title": "Organ Concert", "times": ["2027-01-03T14:00"], "price": "Free", "url": "https://balboapark.org/event/organ-concert/2027-01-03/"},
 {"venue": "fleet-science-center", "cat": "family", "title": "The Sky Tonight", "times": ["2027-01-06T19:00"], "price": "$19.95–$24.95", "url": "https://balboapark.org/event/the-sky-tonight-4-2-2/2027-01-06/"},
 {"venue": "fleet-science-center", "cat": "stage", "title": "Everest", "times": ["2027-01-07"], "url": "https://balboapark.org/event/everest/2027-01-07/"},
-{"venue": "japanese-friendship-garden-and-museum", "cat": "family", "title": "Seijinshiki", "times": ["2027-01-09T10:00"], "url": "https://balboapark.org/event/seijinshiki/"}
+{"venue": "japanese-friendship-garden-and-museum", "cat": "family", "title": "Seijinshiki", "times": ["2027-01-09T10:00"], "url": "https://balboapark.org/event/seijinshiki/"},
+{"venue": "museumofus", "cat": "family", "title": "A Space for All of Us", "times": ["2027-01-10T10:00"], "url": "https://balboapark.org/event/a-space-for-all-of-us-2/2027-01-10/"},
+{"venue": "fleet-science-center", "cat": "family", "title": "Sky Tonight: Weekend Edition", "times": ["2027-01-10T11:00"], "url": "https://balboapark.org/event/sky-tonight-weekend-edition/2027-01-10/"},
+{"venue": "organ", "cat": "music", "title": "Organ Concert", "times": ["2027-01-10T14:00"], "price": "Free", "url": "https://balboapark.org/event/organ-concert/2027-01-10/"},
+{"venue": "fleet-science-center", "cat": "music", "title": "Candlelight Concert", "times": ["2027-01-10T18:00"], "url": "https://balboapark.org/event/candlelight-concert/2027-01-10/"}
 ]}
 }
 }

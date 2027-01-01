@@ -1,9 +1,9 @@
 {
 "venues": {
-"meow-wolf-perplexiplex": {"name": "Meow Wolf Perplexiplex", "addr": "1338 1st St, Denver", "lat": 39.74083, "lng": -105.0158}
+
 },
 "feeds": {
-"gtfo": {"updated": "2027-01-01T13:56", "events": [
+"gtfo": {"updated": "2027-01-01T14:27", "events": [
 {"venue": "ogden", "cat": "music", "title": "Umphrey's McGee", "times": ["2027-01-01T20:00"], "note": "Experimental, jazz, rock", "url": "https://denver.gtfo.baby/shows/10809"},
 {"venue": "mission", "cat": "music", "title": "Pretty Lights", "times": ["2027-01-01T20:00"], "note": "Electronic, hip-hop", "url": "https://denver.gtfo.baby/shows/10861"},
 {"venue": "oriental", "cat": "music", "title": "Unholy Matrimony", "times": ["2027-01-01T19:00"], "price": "$27.27", "note": "With Draghoria, Condemned to Burn, Widdlywah, Awake In Ashes +1 more. Metal. All ages", "url": "https://denver.gtfo.baby/shows/12279"},
@@ -13,7 +13,7 @@
 {"venue": "mission", "cat": "music", "title": "Pretty Lights", "times": ["2027-01-02T20:00"], "note": "Electronic, hip-hop", "url": "https://denver.gtfo.baby/shows/10862"},
 {"venue": "globe", "cat": "music", "title": "Waiting For Dani", "times": ["2027-01-02T20:00"], "note": "With Jake Black Band, Spit Shine, Soundsystem. Pop, punk, rock", "url": "https://denver.gtfo.baby/shows/12744"},
 {"venue": "marquis", "cat": "music", "title": "Bruha", "times": ["2027-01-02T19:00"], "note": "With Los Emptys, Surprise Soup. Hip-hop", "url": "https://denver.gtfo.baby/shows/13717"},
-{"venue": "paramount", "cat": "music", "title": "Magic Ultimates", "times": ["2027-01-02T14:00"], "url": "https://denver.gtfo.baby/shows/24272"},
+{"venue": "paramount", "title": "Magic Ultimates", "times": ["2027-01-02T14:00"], "url": "https://denver.gtfo.baby/shows/24272"},
 {"venue": "oriental", "cat": "music", "title": "Rush Archives", "times": ["2027-01-02T19:00"], "price": "$27.27–149.94", "note": "With Arriving Nowhere. Rock. All ages", "url": "https://denver.gtfo.baby/shows/12280"},
 {"venue": "lostlake", "cat": "music", "title": "Emily Kooi", "times": ["2027-01-02T20:00"], "note": "With The Peasantry, Sebastian Skaw, Lauren Podjun. Folk, pop", "url": "https://denver.gtfo.baby/shows/12779"},
 {"venue": "fox", "cat": "music", "title": "Pickin on the Dead", "times": ["2027-01-02T20:00"], "note": "With Andy Reiner & Bill McKay, Bouldergrass", "url": "https://denver.gtfo.baby/shows/15076"},
@@ -35,30 +35,30 @@
 {"venue": "bluebird", "cat": "music", "title": "Patema", "times": ["2027-01-08T20:00"], "note": "With Flahoola, Lightstory. Indie rock, pop", "url": "https://denver.gtfo.baby/shows/10960"},
 {"venue": "globe", "cat": "music", "title": "O’Connor Brothers Band", "times": ["2027-01-08T20:00"], "note": "With Catfish Earl (members of Earl Nelson, The Company)", "url": "https://denver.gtfo.baby/shows/23488"},
 {"venue": "marquis", "cat": "music", "title": "Ve’ondre Mitchell", "times": ["2027-01-08T19:00"], "note": "Pop, R&B", "url": "https://denver.gtfo.baby/shows/20918"},
-{"venue": "oriental", "cat": "music", "title": "Monsters Of Mock Festival", "times": ["2027-01-08T19:00"], "price": "$27.80–229.25", "note": "All ages", "url": "https://denver.gtfo.baby/shows/12281"},
+{"venue": "oriental", "title": "Monsters Of Mock Festival", "times": ["2027-01-08T19:00"], "price": "$27.80–229.25", "note": "All ages", "url": "https://denver.gtfo.baby/shows/12281"},
 {"venue": "hidive", "cat": "music", "title": "Matriarch", "times": ["2027-01-08T20:00"], "price": "$15.08", "note": "With Glacial Tomb, Palehorse/Palerider. Metal. 21+", "url": "https://denver.gtfo.baby/shows/12183"},
 {"venue": "hq", "cat": "music", "title": "Doom Scroll", "times": ["2027-01-08T20:00"], "price": "$16.63–118.63", "note": "With Church Fire, Team Nonexistent. Folk, punk. 18+", "url": "https://denver.gtfo.baby/shows/12253"},
 {"venue": "cerv", "cat": "music", "title": "Eric Krasno", "times": ["2027-01-08T20:00"], "note": "With George Porter Jr, Ivan Neville, MTN Lion, DJ Logic +1 more. Jazz, R&B, rock", "url": "https://denver.gtfo.baby/shows/12870"},
 {"venue": "fox", "cat": "music", "title": "Tough Knuckle Teddy", "times": ["2027-01-08T20:00"], "note": "With Slay & Stinson, Ashcroft. Indie rock, punk, rock", "url": "https://denver.gtfo.baby/shows/16941"},
 {"venue": "lostlake", "cat": "music", "title": "Skoki", "times": ["2027-01-08T20:00"], "note": "With The Red Stare, Moms Favorite. Hip-hop", "url": "https://denver.gtfo.baby/shows/19509"},
-{"venue": "paramount", "cat": "music", "title": "David Spade", "times": ["2027-01-08T20:00"], "url": "https://denver.gtfo.baby/shows/24273"},
-{"venue": "cerv", "cat": "music", "title": "2000’s Rave", "times": ["2027-01-08T21:00"], "url": "https://denver.gtfo.baby/shows/12871"},
+{"venue": "paramount", "title": "David Spade", "times": ["2027-01-08T20:00"], "url": "https://denver.gtfo.baby/shows/24273"},
+{"venue": "cerv", "cat": "nightlife", "title": "2000’s Rave", "times": ["2027-01-08T21:00"], "url": "https://denver.gtfo.baby/shows/12871"},
 {"venue": "larimer", "cat": "music", "title": "DJ Sauce", "times": ["2027-01-08T21:00"], "note": "With Olmos, Bodega Cats, Ash Vega. 21+", "url": "https://denver.gtfo.baby/shows/22755"},
 {"venue": "lostlake", "cat": "music", "title": "Official Disco Biscuits After Party", "times": ["2027-01-08T23:30"], "note": "With Splice Girls, Members of RADO. Electronic, experimental. 21+", "url": "https://denver.gtfo.baby/shows/21457"},
 {"venue": "ogden", "cat": "music", "title": "The Disco Biscuits", "times": ["2027-01-09T20:00"], "note": "With RADO. Electronic, experimental, rock", "url": "https://denver.gtfo.baby/shows/10812"},
 {"venue": "mission", "cat": "music", "title": "YDG", "times": ["2027-01-09T19:15"], "note": "With Warlord, Claybrook, 2DY4, ZEALR +1 more. Hip-hop", "url": "https://denver.gtfo.baby/shows/10863"},
 {"venue": "globe", "cat": "music", "title": "The Runaway Grooms", "times": ["2027-01-09T20:00"], "note": "With Graham Good, the Painters. Americana, folk, indie rock", "url": "https://denver.gtfo.baby/shows/19802"},
-{"venue": "marquis", "cat": "music", "title": "Broadway Rave", "times": ["2027-01-09T20:00"], "note": "18+", "url": "https://denver.gtfo.baby/shows/13718"},
-{"venue": "summit", "cat": "music", "title": "Glee Night", "times": ["2027-01-09T20:00"], "note": "18+", "url": "https://denver.gtfo.baby/shows/18027"},
+{"venue": "marquis", "cat": "nightlife", "title": "Broadway Rave", "times": ["2027-01-09T20:00"], "note": "18+", "url": "https://denver.gtfo.baby/shows/13718"},
+{"venue": "summit", "cat": "nightlife", "title": "Glee Night", "times": ["2027-01-09T20:00"], "note": "18+", "url": "https://denver.gtfo.baby/shows/18027"},
 {"venue": "larimer", "cat": "music", "title": "3XcHARM", "times": ["2027-01-09T16:00"], "note": "With Supernova, The Lonely Mts", "url": "https://denver.gtfo.baby/shows/23169"},
-{"venue": "oriental", "cat": "music", "title": "Monsters Of Mock Festival", "times": ["2027-01-09T18:00"], "price": "$27.80–229.25", "note": "All ages", "url": "https://denver.gtfo.baby/shows/12282"},
-{"venue": "paramount", "cat": "music", "title": "Josh Gates", "times": ["2027-01-09T19:30"], "note": "Other", "url": "https://denver.gtfo.baby/shows/13833"},
+{"venue": "oriental", "title": "Monsters Of Mock Festival", "times": ["2027-01-09T18:00"], "price": "$27.80–229.25", "note": "All ages", "url": "https://denver.gtfo.baby/shows/12282"},
+{"venue": "paramount", "title": "Josh Gates", "times": ["2027-01-09T19:30"], "note": "Other", "url": "https://denver.gtfo.baby/shows/13833"},
 {"venue": "hidive", "cat": "music", "title": "Necropanther", "times": ["2027-01-09T19:30"], "price": "$15.08", "note": "With Victim of Fire, Insipidus. 21+", "url": "https://denver.gtfo.baby/shows/24302"},
 {"venue": "cerv", "cat": "music", "title": "Eric Krasno", "times": ["2027-01-09T20:00"], "note": "With George Porter Jr, Ivan Neville, MTN Lion, Deadtronica +1 more. Jazz, R&B, rock", "url": "https://denver.gtfo.baby/shows/12872"},
 {"venue": "cerv", "cat": "music", "title": "Easy Jim (Grateful Dead Tribute)", "times": ["2027-01-09T20:00"], "note": "With Breadbox (Jerry Garcia Band Tribute). Americana, folk, rock", "url": "https://denver.gtfo.baby/shows/12873"},
 {"venue": "ophelias", "cat": "music", "title": "Somatoast", "times": ["2027-01-09T20:00"], "note": "With Iterate, Relativity Lounge, Be Right Back. Electronic, experimental", "url": "https://denver.gtfo.baby/shows/19580"},
 {"venue": "fox", "cat": "music", "title": "SNIFF", "times": ["2027-01-09T20:00"], "note": "With Concerned Citizens, Sonic Titan, Ultimate Pants. Punk, rock", "url": "https://denver.gtfo.baby/shows/20096"},
-{"venue": "meow-wolf-perplexiplex", "cat": "music", "title": "Trivecta", "times": ["2027-01-09T20:00"], "price": "$25–30", "note": "With The Broken Skyline, Brave The Storm. Electronic. 18+", "url": "https://denver.gtfo.baby/shows/21661"},
+{"venue": "meow", "cat": "music", "title": "Trivecta", "times": ["2027-01-09T20:00"], "price": "$25–30", "note": "With The Broken Skyline, Brave The Storm. Electronic. 18+", "url": "https://denver.gtfo.baby/shows/21661"},
 {"venue": "lostlake", "cat": "music", "title": "Gritch", "times": ["2027-01-09T20:00"], "note": "With Mossgatherers, Box State", "url": "https://denver.gtfo.baby/shows/24872"},
 {"venue": "larimer", "cat": "music", "title": "Xscape", "times": ["2027-01-09T21:00"], "note": "With The Gangstar Goddess, Neffertiti, Glowkill. Pop, R&B. 21+", "url": "https://denver.gtfo.baby/shows/22756"},
 {"venue": "globe", "cat": "music", "title": "Harvey Shark", "times": ["2027-01-10T17:00"], "note": "With Public Picasso, Steven Hartman, Make It So", "url": "https://denver.gtfo.baby/shows/22131"},
@@ -66,7 +66,7 @@
 {"venue": "hq", "cat": "music", "title": "Black Dots", "times": ["2027-01-10T18:00"], "price": "$20.88–118.63", "note": "With Snodgrass & Stevensons. Indie rock, punk, rock", "url": "https://denver.gtfo.baby/shows/12254"},
 {"venue": "larimer", "cat": "music", "title": "BJ Barham (of American Aquarium)", "times": ["2027-01-10T20:00"], "note": "Americana, country, folk", "url": "https://denver.gtfo.baby/shows/20561"}
 ]},
-"espn": {"updated": "2027-01-01T13:56", "events": [
+"espn": {"updated": "2027-01-01T14:27", "events": [
 {"venue": "ball", "cat": "sports", "title": "Denver Nuggets vs. New York Knicks", "times": ["2027-01-02T15:00"], "url": "https://www.espn.com/nba/game/_/gameId/401910242/knicks-nuggets"},
 {"venue": "ball", "cat": "sports", "title": "Denver Nuggets vs. Detroit Pistons", "times": ["2027-01-03T15:00"], "url": "https://www.espn.com/nba/game/_/gameId/401910251/pistons-nuggets"},
 {"venue": "ball", "cat": "sports", "title": "Denver Nuggets vs. Phoenix Suns", "times": ["2027-01-05T20:00"], "url": "https://www.espn.com/nba/game/_/gameId/401910272/suns-nuggets"},
@@ -74,12 +74,13 @@
 {"venue": "ball", "cat": "sports", "title": "Colorado Avalanche vs. Ottawa Senators", "times": ["2027-01-06T19:30"], "url": "https://www.espn.com/nhl/game/_/gameId/401893083/senators-avalanche"},
 {"venue": "ball", "cat": "sports", "title": "Colorado Avalanche vs. Seattle Kraken", "times": ["2027-01-08T19:00"], "url": "https://www.espn.com/nhl/game/_/gameId/401893098/kraken-avalanche"},
 {"venue": "ball", "cat": "sports", "title": "Colorado Avalanche vs. Nashville Predators", "times": ["2027-01-10T18:00"], "url": "https://www.espn.com/nhl/game/_/gameId/401893115/predators-avalanche"},
+{"venue": "empower", "cat": "sports", "title": "Denver Broncos vs. Los Angeles Chargers", "times": ["2027-01-10"], "url": "https://www.espn.com/nfl/game/_/gameId/401873179/chargers-broncos"},
 {"venue": "hamilton", "cat": "sports", "title": "Denver Pioneers vs. Saint Mary's Gaels", "times": ["2027-01-06T19:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917601/saint-marys-denver"},
 {"venue": "hamilton", "cat": "sports", "title": "Denver Pioneers vs. Seattle U Redhawks", "times": ["2027-01-09T17:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917606/seattle-u-denver"},
 {"venue": "cuevents", "cat": "sports", "title": "Colorado Buffaloes vs. Iowa State Cyclones", "times": ["2027-01-05T21:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922779/iowa-state-colorado"},
 {"venue": "cuevents", "cat": "sports", "title": "Colorado Buffaloes vs. West Virginia Mountaineers", "times": ["2027-01-09T13:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922791/west-virginia-colorado"}
 ]},
-"tribe": {"updated": "2027-01-01T13:56", "events": [
+"tribe": {"updated": "2027-01-01T14:27", "events": [
 {"venue": "dairy", "cat": "stage", "title": "Boulder Magic Show: New Year Celebration", "times": ["2027-01-01T14:00"], "price": "$28.75–$40.25", "url": "https://thedairy.org/event/boulder-magic-show-new-year-celebration-2/2027-01-01/3/"},
 {"venue": "dairy", "cat": "stage", "title": "On a String", "times": ["2027-01-01T16:30"], "price": "$7–$14", "url": "https://thedairy.org/event/on-a-string-dec-29-jan-3/2027-01-01/"},
 {"venue": "dairy", "cat": "stage", "title": "Nova ’78", "times": ["2027-01-01T18:30"], "price": "$7–$14", "url": "https://thedairy.org/event/nova-78-dec-29-jan-3/2027-01-01/"},
@@ -106,7 +107,11 @@
 {"venue": "dairy", "cat": "stage", "title": "Minotaur", "times": ["2027-01-10T14:00"], "price": "$7–$14", "url": "https://thedairy.org/event/minotaur/2027-01-10/"},
 {"venue": "dairy", "cat": "stage", "title": "Then and Now: Children of Holocaust Survivors Speak Screening and Panel Discussion", "times": ["2027-01-10T15:00"], "price": "Free", "url": "https://thedairy.org/event/then-and-now-children-of-holocaust-survivors-speak-screening-and-panel-discussion/"},
 {"venue": "dairy", "cat": "stage", "title": "Move By Morelli: The Club Showcase", "times": ["2027-01-10T16:00"], "price": "$23", "url": "https://thedairy.org/event/move-by-morelli-the-club-showcase/2027-01-10/2/"},
-{"venue": "dairy", "cat": "stage", "title": "Nuisance Bear", "times": ["2027-01-10T17:00"], "price": "$7–$14", "url": "https://thedairy.org/event/nuisance-bear/2027-01-10/"}
+{"venue": "dairy", "cat": "stage", "title": "Nuisance Bear", "times": ["2027-01-10T17:00"], "price": "$7–$14", "url": "https://thedairy.org/event/nuisance-bear/2027-01-10/"},
+{"venue": "mcgregor", "cat": "family", "title": "McGregor Skate: Winter Theme Nights", "times": ["2027-01-02T18:00"], "note": "Dress up and skate at McGregor Square’s Winter Theme Nights!", "url": "https://www.mcgregorsquare.com/event/mcgregor-skate-winter-theme-nights/2027-01-02/"},
+{"venue": "mcgregor", "cat": "family", "title": "McGregor Skate: Winter Theme Nights", "times": ["2027-01-09T18:00"], "note": "Dress up and skate at McGregor Square’s Winter Theme Nights!", "url": "https://www.mcgregorsquare.com/event/mcgregor-skate-winter-theme-nights/2027-01-09/"},
+{"venue": "mcgregor", "cat": "family", "title": "Stock Show Parade After Party at McGregor Square", "times": ["2027-01-07T12:00"], "url": "https://www.mcgregorsquare.com/event/stock-show-fair-at-mcgregor-square-3/"},
+{"venue": "mcgregor", "cat": "sports", "title": "Denver Broncos Watch Parties at McGregor Square", "times": ["2027-01-03T18:20"], "price": "Free", "note": "Watch every Denver Broncos game — home and away — live on the big screen at McGregor Square.", "url": "https://www.mcgregorsquare.com/event/broncos-watch-party-denver-3/"}
 ]}
 }
 }

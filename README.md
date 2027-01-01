@@ -12,30 +12,38 @@ python3 -m http.server 4173
 
 Then open http://localhost:4173. Preview another moment with `?now=2026-12-31T12:00`.
 
+## Accuracy comes first
+
+Bad information must not reach the map. [DATA-STANDARD.md](DATA-STANDARD.md) is the requirement, and [SOURCES.md](SOURCES.md) lists the vetted sources for each city.
+
 ## Where events come from
 
-`scripts/update.py` merges two kinds of source into `data/<city>.json`, the file the site reads. Don't edit that file by hand.
+`scripts/update.py` merges two kinds of source, checks every event, and writes `data/<city>.json`, the file the site reads. Don't edit that file by hand.
 
-1. **Feeds**, fetched twice a day by the "Update events" GitHub Action: concerts from GTFO, home games from ESPN, and the Balboa Park and Dairy Arts Center calendars. If a feed fails, its last good results stay up and the run is marked failed.
-2. **Hand-picked events** in `sources/<city>/curated.json`: comedy, theater, family, lights, parties and museums. One event per line.
+1. **Feeds**, set in `sources/feeds.json` and fetched twice a day by the "Update events" GitHub Action. If a feed fails, its last good results stay up and the run is marked failed.
+2. **Hand-picked events** in `sources/<city>/curated.json`, one per line.
    - One-off events have `times`, in the city's local time. Use a date alone if the time is unknown.
    - Longer runs have `from` and `to`, plus optional `hours` and `off` (closed dates).
    - `price: "Free"` drives the free filter. Update `checked` when you review the list.
    - Hand-picked entries win when a feed has the same event.
 
-Pushing a change to `sources/` rebuilds the site. To check it locally first:
+Events that fail a check are left off the map and listed in `sources/<city>/held.json`.
+
+Pushing a change to `sources/` checks it and rebuilds the site. To do the same locally:
 
 ```bash
-python3 scripts/update.py --offline
+python3 -m unittest discover tests
 ```
 
-## Source rules
+```bash
+python3 scripts/update.py
+```
 
-Write descriptions in our own words, and link to the venue where possible. Skip sites whose robots.txt or terms refuse automated access. That currently rules out Do303, DoSD, Westword and the San Diego Reader.
+`--offline` rebuilds from saved results, and holds back any hand-picked event that hasn't been checked yet.
 
 ## Add a city
 
-Add it to `data/cities.json` and `sources/feeds.json`, and create `sources/<city>/curated.json` with `checked`, `venues` and `events`. GTFO covers about 20 US cities.
+Follow "Before a new city goes live" in [SOURCES.md](SOURCES.md). Then add the city to `data/cities.json` and `sources/feeds.json`, and create `sources/<city>/curated.json` with `checked`, `venues` and `events`. GTFO covers about 20 US cities.
 
 ## Services
 

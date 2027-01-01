@@ -11,18 +11,18 @@
 "japanese-friendship-garden-and-museum": {"name": "Japanese Friendship Garden and Museum", "addr": "2215 Pan American Road East, San Diego", "lat": 32.73011, "lng": -117.14998}
 },
 "feeds": {
-"gtfo": {"updated": "2027-01-01T12:56", "events": [
+"gtfo": {"updated": "2027-01-01T13:27", "events": [
 {"venue": "bellyup", "cat": "music", "title": "No Duh - A Tribute to No Doubt", "times": ["2027-01-01T21:00"], "price": "$20–23", "note": "With Fooz Fighters. 21+", "url": "https://sandiego.gtfo.baby/shows/11267"},
 {"venue": "casbah", "cat": "music", "title": "Starcrawler", "times": ["2027-01-01T20:30"], "price": "$40", "note": "With Plague Vendor, Pleasure Pill. Indie rock, punk, rock. 21+", "url": "https://sandiego.gtfo.baby/shows/17294"},
 {"venue": "music-box", "cat": "music", "title": "DJ MANDY", "times": ["2027-01-01T22:00"], "note": "Electronic. 21+", "url": "https://sandiego.gtfo.baby/shows/24358"},
 {"venue": "the-observatory-north-park", "cat": "music", "title": "Bone Thugs-n-Harmony", "times": ["2027-01-02T19:00"], "note": "Hip-hop, R&B", "url": "https://sandiego.gtfo.baby/shows/13500"},
 {"venue": "bellyup", "cat": "music", "title": "Desperado (The Nation's Premier Eagles Tribute)", "times": ["2027-01-02T20:00"], "price": "$25–28", "note": "With Fleetwood Max. Country, folk, rock. 21+", "url": "https://sandiego.gtfo.baby/shows/11268"},
 {"venue": "casbah", "cat": "music", "title": "Starcrawler", "times": ["2027-01-02T20:30"], "price": "$40", "note": "With Plague Vendor, Microblades. Indie rock, punk, rock. 21+", "url": "https://sandiego.gtfo.baby/shows/17295"},
-{"venue": "soda-bar", "cat": "music", "title": "Crimewave: A Goth, Post-Punk & Darkwave Party", "times": ["2027-01-02T21:00"], "price": "$18.54", "note": "21+", "url": "https://sandiego.gtfo.baby/shows/16052"},
+{"venue": "soda-bar", "title": "Crimewave: A Goth, Post-Punk & Darkwave Party", "times": ["2027-01-02T21:00"], "price": "$18.54", "note": "21+", "url": "https://sandiego.gtfo.baby/shows/16052"},
 {"venue": "bellyup", "cat": "comedy", "title": "Patrick Warburton", "times": ["2027-01-03T20:00"], "price": "$30–33", "note": "With Talon Warburton. Comedy, spoken word. 21+", "url": "https://sandiego.gtfo.baby/shows/11269"},
 {"venue": "soda-bar", "cat": "music", "title": "Auz Fontaine", "times": ["2027-01-04T19:00"], "price": "Free", "note": "With Whatever, lan Curtis. 21+", "url": "https://sandiego.gtfo.baby/shows/23890"},
 {"venue": "casbah", "cat": "music", "title": "Deaf Club", "times": ["2027-01-05T20:30"], "price": "$15", "note": "With SUNBENDR. Experimental, punk. 21+", "url": "https://sandiego.gtfo.baby/shows/25337"},
-{"venue": "soda-bar", "cat": "music", "title": "12 Rods", "times": ["2027-01-05T19:00"], "price": "$24.72", "note": "21+", "url": "https://sandiego.gtfo.baby/shows/23891"},
+{"venue": "soda-bar", "title": "12 Rods", "times": ["2027-01-05T19:00"], "price": "$24.72", "note": "21+", "url": "https://sandiego.gtfo.baby/shows/23891"},
 {"venue": "bellyup", "cat": "music", "title": "Bug Guts", "times": ["2027-01-06T19:00"], "price": "$25–30", "note": "With Calamity, Dan Gindling, Joel Rafael, JT Moring Cohort and more. Experimental, punk, rock. 21+", "url": "https://sandiego.gtfo.baby/shows/18089"},
 {"venue": "music-box", "cat": "music", "title": "Seapoodle", "times": ["2027-01-06T19:30"], "price": "$15–17", "note": "With Sandollar, Pocket Change. Electronic, indie rock, pop. 21+", "url": "https://sandiego.gtfo.baby/shows/11270"},
 {"venue": "soda-bar", "cat": "music", "title": "DoomFolk Starter Kit", "times": ["2027-01-06T19:00"], "price": "$12.88", "note": "With Samer Bakri, Katie Tucker, Windsprints. Experimental, folk, metal. 21+", "url": "https://sandiego.gtfo.baby/shows/23892"},
@@ -34,11 +34,11 @@
 {"venue": "casbah", "cat": "music", "title": "Ariel Levine & The Supercreeps", "times": ["2027-01-08T21:00"], "price": "$15", "note": "With Shuffledust, DJ Camila Robina. Indie rock, punk, rock. 21+", "url": "https://sandiego.gtfo.baby/shows/18549"},
 {"venue": "music-box", "cat": "music", "title": "Trouble Man - Marvin Gaye Tribute", "times": ["2027-01-08T20:00"], "note": "With Kogee Soul. Pop, R&B. 21+", "url": "https://sandiego.gtfo.baby/shows/11273"},
 {"venue": "soda-bar", "cat": "music", "title": "Sun Burnette", "times": ["2027-01-08T19:00"], "price": "$12.88", "note": "With In Mazes, Cory Lomberg. Folk, indie rock. 21+", "url": "https://sandiego.gtfo.baby/shows/18677"},
-{"venue": "voodoo-room", "cat": "music", "title": "Love In The Club", "times": ["2027-01-08T21:00"], "url": "https://sandiego.gtfo.baby/shows/13564"},
+{"venue": "voodoo-room", "cat": "nightlife", "title": "Love In The Club", "times": ["2027-01-08T21:00"], "url": "https://sandiego.gtfo.baby/shows/13564"},
 {"venue": "house-of-blues", "cat": "music", "title": "In the End", "times": ["2027-01-08T19:00"], "note": "With Blaze Francisco. Metal, rock", "url": "https://sandiego.gtfo.baby/shows/13571"},
 {"venue": "bellyup", "cat": "music", "title": "The English Beat", "times": ["2027-01-09T21:00"], "price": "$35–40", "note": "With Smoke & Mirrors Sound System. Pop, reggae, rock. 21+. Sold out", "url": "https://sandiego.gtfo.baby/shows/11275"},
 {"venue": "casbah", "cat": "music", "title": "M77", "times": ["2027-01-09T20:30"], "price": "$15", "note": "With Owl Be Damned, Stretcher Case, The Film Company. Hip-hop", "url": "https://sandiego.gtfo.baby/shows/18993"},
-{"venue": "house-of-blues", "cat": "music", "title": "Blade Rave", "times": ["2027-01-09T21:00"], "url": "https://sandiego.gtfo.baby/shows/13572"},
+{"venue": "house-of-blues", "cat": "nightlife", "title": "Blade Rave", "times": ["2027-01-09T21:00"], "url": "https://sandiego.gtfo.baby/shows/13572"},
 {"venue": "bellyup", "cat": "music", "title": "The Jam Berries", "times": ["2027-01-10T19:00"], "price": "$15–18", "note": "With Band of Gringos, Box Chevy, The Wide Eyed Kids. Other, pop, rock. 21+", "url": "https://sandiego.gtfo.baby/shows/11276"},
 {"venue": "casbah", "cat": "music", "title": "The Loved Ones", "times": ["2027-01-10T16:00"], "price": "$22", "note": "With The Loons, DJ GirlGroupGirl. Punk, rock. 21+", "url": "https://sandiego.gtfo.baby/shows/17297"},
 {"venue": "soda-bar", "cat": "music", "title": "Bloodstone The Street Preacher", "times": ["2027-01-10T19:00"], "price": "$12.88", "note": "With Hemo the Person, Moody-Loc. 21+", "url": "https://sandiego.gtfo.baby/shows/25067"},
@@ -47,13 +47,13 @@
 {"venue": "casbah", "cat": "music", "title": "Josephine Starr", "times": ["2027-01-11T20:00"], "price": "$10", "note": "With Hypno Toads, Vurv. Pop, rock. 21+", "url": "https://sandiego.gtfo.baby/shows/17298"},
 {"venue": "soda-bar", "cat": "music", "title": "Auz Fontaine", "times": ["2027-01-11T19:00"], "price": "Free", "note": "With Infierno Eterno, Eugenio P.C. 21+", "url": "https://sandiego.gtfo.baby/shows/23893"}
 ]},
-"espn": {"updated": "2027-01-01T12:56", "events": [
+"espn": {"updated": "2027-01-01T13:27", "events": [
 {"venue": "viejas", "cat": "sports", "title": "San Diego State Aztecs vs. Fresno State Bulldogs", "times": ["2027-01-09T19:30"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401927761/fresno-st-san-diego-st"},
 {"venue": "jcp", "cat": "sports", "title": "San Diego Toreros vs. Portland Pilots", "times": ["2027-01-09T13:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917605/portland-san-diego"},
 {"venue": "liontree", "cat": "sports", "title": "UC San Diego Tritons vs. Utah Valley Wolverines", "times": ["2027-01-07T19:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917402/utah-valley-uc-san-diego"},
 {"venue": "liontree", "cat": "sports", "title": "UC San Diego Tritons vs. Sacramento State Hornets", "times": ["2027-01-09T18:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917406/sacramento-st-uc-san-diego"}
 ]},
-"tribe": {"updated": "2027-01-01T12:56", "events": [
+"tribe": {"updated": "2027-01-01T13:27", "events": [
 {"venue": "fleet-science-center", "cat": "stage", "title": "Dune: Part Three", "times": ["2027-01-01T18:30"], "url": "https://balboapark.org/event/dune-part-three/2027-01-01/"},
 {"venue": "museumofus", "cat": "family", "title": "A Space for All of Us", "times": ["2027-01-03T10:00"], "url": "https://balboapark.org/event/a-space-for-all-of-us-2/2027-01-03/"},
 {"venue": "organ", "cat": "music", "title": "Organ Concert", "times": ["2027-01-03T14:00"], "price": "Free", "url": "https://balboapark.org/event/organ-concert/2027-01-03/"},
@@ -63,7 +63,29 @@
 {"venue": "museumofus", "cat": "family", "title": "A Space for All of Us", "times": ["2027-01-10T10:00"], "url": "https://balboapark.org/event/a-space-for-all-of-us-2/2027-01-10/"},
 {"venue": "fleet-science-center", "cat": "family", "title": "Sky Tonight: Weekend Edition", "times": ["2027-01-10T11:00"], "url": "https://balboapark.org/event/sky-tonight-weekend-edition/2027-01-10/"},
 {"venue": "organ", "cat": "music", "title": "Organ Concert", "times": ["2027-01-10T14:00"], "price": "Free", "url": "https://balboapark.org/event/organ-concert/2027-01-10/"},
-{"venue": "fleet-science-center", "cat": "music", "title": "Candlelight Concert", "times": ["2027-01-10T18:00"], "url": "https://balboapark.org/event/candlelight-concert/2027-01-10/"}
+{"venue": "fleet-science-center", "cat": "music", "title": "Candlelight Concert", "times": ["2027-01-10T18:00"], "url": "https://balboapark.org/event/candlelight-concert/2027-01-10/"},
+{"venue": "sdma", "cat": "art", "title": "Family Art Adventures", "times": ["2027-01-09T10:30"], "url": "https://www.sdmart.org/event/family-art-adventures-sdma-2026/2027-01-09/"}
+]},
+"jsonld": {"updated": "2027-01-01T13:27", "events": [
+{"venue": "micdrop", "cat": "comedy", "title": "David Lucas", "times": ["2027-01-01T19:00"], "url": "https://www.micdropcomedysandiego.com/shows/398973"},
+{"venue": "micdrop", "cat": "comedy", "title": "Late Night Open Mic", "times": ["2027-01-01T19:30"], "url": "https://www.micdropcomedysandiego.com/shows/402552"},
+{"venue": "micdrop", "cat": "comedy", "title": "David Lucas", "times": ["2027-01-01T21:30"], "url": "https://www.micdropcomedysandiego.com/shows/398975"},
+{"venue": "micdrop", "cat": "comedy", "title": "David Lucas", "times": ["2027-01-02T19:00"], "url": "https://www.micdropcomedysandiego.com/shows/398974"},
+{"venue": "micdrop", "cat": "comedy", "title": "The Comedy Feud", "times": ["2027-01-02T19:30"], "url": "https://www.micdropcomedysandiego.com/shows/399303"},
+{"venue": "micdrop", "cat": "comedy", "title": "David Lucas", "times": ["2027-01-02T21:30"], "url": "https://www.micdropcomedysandiego.com/shows/398976"},
+{"venue": "micdrop", "cat": "comedy", "title": "Cory Baumgartner", "times": ["2027-01-03T18:00"], "url": "https://www.micdropcomedysandiego.com/shows/397940"},
+{"venue": "micdrop", "cat": "comedy", "title": "Cody Smith", "times": ["2027-01-07T19:00"], "url": "https://www.micdropcomedysandiego.com/shows/384519"},
+{"venue": "micdrop", "cat": "comedy", "title": "Meet Your Next Mistake With Zen", "times": ["2027-01-07T19:30"], "url": "https://www.micdropcomedysandiego.com/shows/397696"},
+{"venue": "micdrop", "cat": "comedy", "title": "Jourdain Fisher", "times": ["2027-01-08T19:00"], "url": "https://www.micdropcomedysandiego.com/shows/374910"},
+{"venue": "micdrop", "cat": "comedy", "title": "Sabrina Wu", "times": ["2027-01-08T19:30"], "url": "https://www.micdropcomedysandiego.com/shows/348482"},
+{"venue": "micdrop", "cat": "comedy", "title": "Jourdain Fisher", "times": ["2027-01-08T21:30"], "url": "https://www.micdropcomedysandiego.com/shows/374912"},
+{"venue": "micdrop", "cat": "comedy", "title": "Jourdain Fisher", "times": ["2027-01-09T19:00"], "url": "https://www.micdropcomedysandiego.com/shows/374911"},
+{"venue": "micdrop", "cat": "comedy", "title": "Sabrina Wu", "times": ["2027-01-09T19:30"], "url": "https://www.micdropcomedysandiego.com/shows/348483"},
+{"venue": "micdrop", "cat": "comedy", "title": "Jourdain Fisher", "times": ["2027-01-09T21:30"], "url": "https://www.micdropcomedysandiego.com/shows/374913"},
+{"venue": "micdrop", "cat": "comedy", "title": "Sabrina Wu", "times": ["2027-01-09T22:00"], "url": "https://www.micdropcomedysandiego.com/shows/348484"},
+{"venue": "micdrop", "cat": "comedy", "title": "Armed Forces Of Funny", "times": ["2027-01-10T18:00"], "url": "https://www.micdropcomedysandiego.com/shows/393425"},
+{"venue": "civic", "title": "Elf the Musical", "url": "https://www.sandiegotheatres.org/events/detail/elf-the-musical-2026", "from": "2027-01-01", "to": "2027-01-03", "note": "Runs through Jan 3. See the site for showtimes."},
+{"venue": "civic", "cat": "comedy", "title": "Nurse John", "times": ["2027-01-08T19:00"], "url": "https://www.sandiegotheatres.org/events/detail/nurse-john-2027"}
 ]}
 }
 }

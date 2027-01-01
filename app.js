@@ -171,6 +171,7 @@ function drawList(all) {
         el('h3', {}, dot(s.e.cat), s.e.title),
         el('p', { className: 'time' }, (state.day === 'week' && s.day !== 'ongoing' ? fmtDay(s.day, { weekday: 'long' }) + ', ' : '') + whenText(s)),
         el('p', {}, s.e.note, ' ', s.e.price ? priceTag(s.e) : ''),
+        s.e.unchecked ? el('p', { className: 'unchecked' }, 'Not yet confirmed on the venue’s own site. Check before you go.') : '',
         s.e.url ? el('a', { className: 'btn', href: s.e.url, target: '_blank', rel: 'noopener' }, 'Details and tickets') : ''));
     }
   } else {

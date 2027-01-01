@@ -1,0 +1,585 @@
+{
+"events": {
+"099b2c543f46": {
+"facts": {
+"times": [
+"2027-01-02T21:00"
+]
+},
+"on": "2027-01-01"
+},
+"0c364e69083b": {
+"facts": {
+"price": "Free",
+"times": [
+"2027-01-01T18:00"
+]
+},
+"on": "2027-01-01"
+},
+"0f8a5d556a8c": {
+"facts": {
+"times": [
+"2027-01-03T15:00"
+]
+},
+"on": "2027-01-01"
+},
+"1013cb7e103c": {
+"facts": {
+"times": [
+"2027-01-01T14:00"
+]
+},
+"on": "2027-01-01"
+},
+"15ad2aa527ad": {
+"facts": {
+"price": null,
+"times": [
+"2027-01-03T14:00"
+]
+},
+"on": "2027-01-01"
+},
+"18c569db00d3": {
+"facts": {
+"price": "Free",
+"times": [
+"2027-01-01T19:00"
+]
+},
+"on": "2027-01-01"
+},
+"1f8ee80f07e2": {
+"facts": {
+"price": null,
+"times": [
+"2026-12-30",
+"2027-01-02T18:30",
+"2027-01-02T20:45"
+]
+},
+"on": "2027-01-01"
+},
+"2d76025698cf": {
+"facts": {
+"price": "$15",
+"times": [
+"2027-01-01T08:00"
+]
+},
+"on": "2027-01-01"
+},
+"2f1fa9aa6f0a": {
+"facts": {
+"times": [
+"2027-01-03T17:00"
+]
+},
+"on": "2027-01-01"
+},
+"438efaf99285": {
+"facts": {
+"hours": "Select evenings",
+"price": "From $20"
+},
+"on": "2027-01-01"
+},
+"4a164c6b2e04": {
+"facts": {
+"price": "$61"
+},
+"on": "2027-01-01"
+},
+"4a5beae0db9d": {
+"facts": {
+"times": [
+"2027-01-01T10:00"
+]
+},
+"on": "2027-01-01"
+},
+"527dcb613587": {
+"facts": {},
+"on": "2027-01-01"
+},
+"58f454857ce4": {
+"facts": {
+"price": null,
+"times": [
+"2027-01-01T19:30"
+]
+},
+"on": "2027-01-01"
+},
+"5e8dd0da3417": {
+"facts": {
+"hours": "Check hours",
+"price": null
+},
+"on": "2027-01-01"
+},
+"63828b0dc8c9": {
+"facts": {
+"price": null,
+"times": [
+"2027-01-02T21:00"
+]
+},
+"on": "2027-01-01"
+},
+"65be7f14135b": {
+"facts": {
+"times": [
+"2027-01-02T21:00"
+]
+},
+"on": "2027-01-01"
+},
+"66c8b2fc7d70": {
+"facts": {
+"price": null,
+"times": [
+"2027-01-02T13:00",
+"2027-01-02T19:00",
+"2027-01-03T13:00"
+]
+},
+"on": "2027-01-01"
+},
+"6957f7fb62d9": {
+"facts": {
+"price": null,
+"times": [
+"2027-01-02T13:30"
+]
+},
+"on": "2027-01-01"
+},
+"748340275d2f": {
+"facts": {},
+"on": "2027-01-01"
+},
+"7d04889eb805": {
+"facts": {
+"hours": "4:30 to 9 PM"
+},
+"on": "2027-01-01"
+},
+"7de7ffaa0eb2": {
+"facts": {
+"times": [
+"2027-01-02T20:00"
+]
+},
+"on": "2027-01-01"
+},
+"834826c9fef1": {
+"facts": {
+"times": [
+"2027-01-02T15:00"
+]
+},
+"on": "2027-01-01"
+},
+"8445012acc19": {
+"facts": {
+"price": null,
+"times": [
+"2027-01-02T20:00"
+]
+},
+"on": "2027-01-01"
+},
+"87e4919fe4cf": {
+"facts": {
+"hours": "5 to 8:30 PM"
+},
+"on": "2027-01-01"
+},
+"899a6ee8edb8": {
+"facts": {
+"times": [
+"2027-01-02T10:00"
+]
+},
+"on": "2027-01-01"
+},
+"8a8af500039a": {
+"facts": {
+"times": [
+"2027-01-03T17:00"
+]
+},
+"on": "2027-01-01"
+},
+"8f4e8f009401": {
+"facts": {
+"times": [
+"2027-01-03T17:00"
+]
+},
+"on": "2027-01-01"
+},
+"940ed2f2a7bc": {
+"facts": {
+"price": null,
+"times": [
+"2027-01-01T22:00"
+]
+},
+"on": "2027-01-01"
+},
+"9a579fe6c21e": {
+"facts": {},
+"on": "2027-01-01"
+},
+"adf50823a4bd": {
+"facts": {},
+"on": "2027-01-01"
+},
+"b30072dc230c": {
+"facts": {},
+"on": "2027-01-01"
+},
+"ba743a98af84": {
+"facts": {
+"hours": "Select evenings"
+},
+"on": "2027-01-01"
+},
+"bbcc2f859d56": {
+"facts": {
+"times": [
+"2027-01-01T22:00"
+]
+},
+"on": "2027-01-01"
+},
+"be688a9e4a1f": {
+"facts": {},
+"on": "2027-01-01"
+},
+"c84320f1c96b": {
+"facts": {
+"times": [
+"2027-01-01T20:30"
+]
+},
+"on": "2027-01-01"
+},
+"c8533ab92106": {
+"facts": {
+"times": [
+"2027-01-02T19:30"
+]
+},
+"on": "2027-01-01"
+},
+"cffc9b074879": {
+"facts": {
+"price": null,
+"times": [
+"2027-01-02T19:00"
+]
+},
+"on": "2027-01-01"
+},
+"e30099d8e931": {
+"facts": {
+"times": [
+"2027-01-02T20:00"
+]
+},
+"on": "2027-01-01"
+},
+"e37e58920f57": {
+"facts": {
+"price": null,
+"times": [
+"2027-01-02T19:00"
+]
+},
+"on": "2027-01-01"
+},
+"e86b308111c5": {
+"facts": {
+"hours": "Evenings, timed entry"
+},
+"on": "2027-01-01"
+},
+"e98f898cfda7": {
+"facts": {
+"times": [
+"2027-01-02T20:00"
+]
+},
+"on": "2027-01-01"
+},
+"ee3c3d7b9afa": {
+"facts": {
+"price": "Free",
+"times": [
+"2027-01-02T19:00"
+]
+},
+"on": "2027-01-01"
+},
+"ef2801f591ab": {
+"facts": {
+"price": "$15",
+"times": [
+"2027-01-02T20:00"
+]
+},
+"on": "2027-01-01"
+},
+"f2191d15266f": {
+"facts": {
+"times": [
+"2027-01-01T21:00"
+]
+},
+"on": "2027-01-01"
+},
+"fc06eecaacef": {
+"facts": {
+"price": null,
+"times": [
+"2026-12-31T20:00",
+"2027-01-01"
+]
+},
+"on": "2027-01-01"
+},
+"fccaa8c6009b": {
+"facts": {
+"times": [
+"2027-01-02T22:00"
+]
+},
+"on": "2027-01-01"
+},
+"gtfo 09b1eaa242ac": "ok",
+"gtfo 0ab6e606cb9e": "ok",
+"gtfo 182d523673c1": "ok",
+"gtfo 1b9efdf1d011": "ok",
+"gtfo 24f2d3563059": "ok",
+"gtfo 27a52042db4d": "ok",
+"gtfo 3384d7038bc2": "ok",
+"gtfo 3eff8836077b": "ok",
+"gtfo 46af289efc1f": "ok",
+"gtfo 4c09a91e4c1a": "ok",
+"gtfo 4c463a85ed18": "ok",
+"gtfo 50b2cffbca57": "ok",
+"gtfo 6476b4c112d7": "ok",
+"gtfo 666100fc24fc": "ok",
+"gtfo 6a9150fe54db": "ok",
+"gtfo 6d5e1a90a846": "ok",
+"gtfo 73feebf0596e": "ok",
+"gtfo 89124351caa8": "ok",
+"gtfo 903413088017": "ok",
+"gtfo 91969872a009": "ok",
+"gtfo 94c655d2bdf7": "ok",
+"gtfo 9d5dc757fa06": "ok",
+"gtfo a6155f4f1ff1": "ok",
+"gtfo a8c738768bd3": "ok",
+"gtfo ac6e2d7eb5e4": "ok",
+"gtfo ae0f00875007": "absent",
+"gtfo bd95a3603f1a": "ok",
+"gtfo c5611eeb8799": "ok",
+"gtfo c6ded07fa945": "ok",
+"gtfo c892134e46d1": "ok",
+"gtfo e0cd9ddd570c": "ok",
+"gtfo f4b29d10e20d": "different",
+"gtfo f99430fbea41": "ok",
+"gtfo feb8de4d7f76": "ok"
+},
+"venues": {
+"arvada": {
+"at": "6901 Wadsworth Blvd, Arvada @ 39.82211,-105.08151",
+"by": "census"
+},
+"ball": {
+"at": "1000 Chopper Cir, Denver @ 39.74868,-105.00754",
+"by": "census"
+},
+"bluebird": {
+"at": "3317 E Colfax Ave, Denver @ 39.74043,-104.94837",
+"by": "census"
+},
+"bmoca": {
+"at": "1750 13th St, Boulder @ 40.01516,-105.2773",
+"by": "census"
+},
+"botanic": {
+"at": "1007 York St, Denver @ 39.73247,-104.96095",
+"by": "census"
+},
+"cerv": {
+"at": "2637 Welton St, Denver @ 39.75451,-104.97892",
+"by": "census"
+},
+"chatfarms": {
+"at": "8500 W Deer Creek Canyon Rd, Littleton @ 39.55083,-105.09915",
+"by": null
+},
+"chaut": {
+"at": "301 Morning Glory Dr, Boulder @ 39.99788,-105.28139",
+"by": "census"
+},
+"cheers": {
+"at": "11964 Washington St, Northglenn @ 39.91321,-104.97804",
+"by": "census"
+},
+"church": {
+"at": "1160 Lincoln St, Denver @ 39.73506,-104.98575",
+"by": "census"
+},
+"cuevents": {
+"at": "950 Regent Dr, Boulder @ 40.00468,-105.26061",
+"by": "map"
+},
+"cwd": {
+"at": "1226 15th St, Denver @ 39.74777,-104.99811",
+"by": "census"
+},
+"dahlia": {
+"at": "119 S Broadway, Denver @ 39.71442,-104.98795",
+"by": "census"
+},
+"dairy": {
+"at": "2590 Walnut St, Boulder @ 40.01939,-105.26109",
+"by": "census"
+},
+"dam": {
+"at": "100 W 14th Ave Pkwy, Denver @ 39.73739,-104.98962",
+"by": "census"
+},
+"dcu": {
+"at": "675 22nd St, Denver @ 39.75064,-104.98458",
+"by": "census"
+},
+"dmns": {
+"at": "2001 Colorado Blvd, Denver @ 39.74755,-104.94291",
+"by": "census"
+},
+"elitch": {
+"at": "2000 Elitch Cir, Denver @ 39.74732,-105.01409",
+"by": "map"
+},
+"empower": {
+"at": "1701 Bryant St, Denver @ 39.7439,-105.0201",
+"by": "census"
+},
+"fox": {
+"at": "1135 13th St, Boulder @ 40.00803,-105.27659",
+"by": "census"
+},
+"garner": {
+"at": "1101 13th St, Denver @ 39.74474,-104.99712",
+"by": "census"
+},
+"globe": {
+"at": "4483 Logan St, Denver @ 39.77801,-104.98266",
+"by": "census"
+},
+"glow": {
+"at": "631 E Colfax Ave, Denver @ 39.7402,-104.97907",
+"by": "census"
+},
+"hamilton": {
+"at": "2201 E Asbury Ave, Denver @ 39.68242,-104.96239",
+"by": "census"
+},
+"hidive": {
+"at": "7 S Broadway, Denver @ 39.71632,-104.98773",
+"by": "census"
+},
+"hq": {
+"at": "60 S Broadway, Denver @ 39.71539,-104.98715",
+"by": "census"
+},
+"hudson": {
+"at": "6115 S Santa Fe Dr, Littleton @ 39.60599,-105.02351",
+"by": "census"
+},
+"karma": {
+"at": "8402 W Colfax Ave, Lakewood @ 39.7399,-105.0913",
+"by": "census"
+},
+"larimer": {
+"at": "2721 Larimer St, Denver @ 39.76001,-104.98393",
+"by": "census"
+},
+"littleman": {
+"at": "4411 W Colfax Ave, Denver @ 39.74061,-105.0445",
+"by": "census"
+},
+"lostlake": {
+"at": "3602 E Colfax Ave, Denver @ 39.73991,-104.94463",
+"by": "census"
+},
+"marquis": {
+"at": "2009 Larimer St, Denver @ 39.75337,-104.99257",
+"by": "census"
+},
+"mca": {
+"at": "1485 Delgany St, Denver @ 39.75232,-105.0043",
+"by": "census"
+},
+"mcgregor": {
+"at": "1901 Wazee St, Denver @ 39.75475,-104.99601",
+"by": "census"
+},
+"mission": {
+"at": "4242 Wynkoop St, Denver @ 39.77617,-104.96919",
+"by": "census"
+},
+"n38": {
+"at": "3560 Chestnut Pl, Denver @ 39.77207,-104.97953",
+"by": "census"
+},
+"ogden": {
+"at": "935 E Colfax Ave, Denver @ 39.74031,-104.97532",
+"by": "census"
+},
+"ophelias": {
+"at": "1215 20th St, Denver @ 39.75269,-104.99188",
+"by": "census"
+},
+"oriental": {
+"at": "4335 W 44th Ave, Denver @ 39.77686,-105.04353",
+"by": "census"
+},
+"pindustry": {
+"at": "7939 E Arapahoe Rd, Greenwood Village @ 39.59623,-104.89769",
+"by": "census"
+},
+"somos": {
+"at": "12001 E 33rd Ave, Aurora @ 39.76478,-104.84823",
+"by": "census"
+},
+"spang": {
+"at": "2736 Welton St, Denver @ 39.75523,-104.97703",
+"by": "census"
+},
+"still": {
+"at": "1250 Bannock St, Denver @ 39.73629,-104.98985",
+"by": "census"
+},
+"summit": {
+"at": "1902 Blake St, Denver @ 39.75334,-104.99506",
+"by": "census"
+},
+"tulips": {
+"at": "1209 E 13th Ave, Denver @ 39.73703,-104.97259",
+"by": "census"
+},
+"zoo": {
+"at": "2300 Steele St, Denver @ 39.74924,-104.95041",
+"by": "map"
+}
+}
+}

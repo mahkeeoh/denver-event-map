@@ -2,17 +2,141 @@
   "denver": {
     "gtfo": "denver",
     "espn": [
-      ["basketball/nba", "den"], ["hockey/nhl", "col"], ["football/nfl", "den"], ["baseball/mlb", "col"],
-      ["soccer/usa.1", "184"], ["soccer/usa.nwsl", "131563"], ["basketball/mens-college-basketball", "2172"], ["basketball/mens-college-basketball", "38"]
+      [
+        "basketball/nba",
+        "den"
+      ],
+      [
+        "hockey/nhl",
+        "col"
+      ],
+      [
+        "football/nfl",
+        "den"
+      ],
+      [
+        "baseball/mlb",
+        "col"
+      ],
+      [
+        "soccer/usa.1",
+        "184"
+      ],
+      [
+        "soccer/usa.nwsl",
+        "131563"
+      ],
+      [
+        "basketball/mens-college-basketball",
+        "2172"
+      ],
+      [
+        "basketball/mens-college-basketball",
+        "38"
+      ]
     ],
-    "tribe": [{"site": "thedairy.org", "venue": "dairy", "cat": "stage"}]
+    "tribe": [
+      {
+        "site": "thedairy.org",
+        "venue": "dairy",
+        "cat": "stage"
+      },
+      {
+        "site": "www.mcgregorsquare.com",
+        "venue": "mcgregor",
+        "cat": "family"
+      }
+    ],
+    "mixed": [
+      "paramount",
+      "summit",
+      "fillmore"
+    ],
+    "calendars": {
+      "lostlake": "https://lost-lake.com/events/",
+      "larimer": "https://larimerlounge.com/events/",
+      "globe": "https://globehall.com/events/",
+      "cerv": "https://www.cervantesmasterpiece.com/events/",
+      "hq": "https://hqdenver.com/events/",
+      "fox": "https://www.z2ent.com/events",
+      "oriental": "https://theorientaltheater.com/",
+      "hidive": "https://hi-dive.com/"
+    }
   },
   "sandiego": {
     "gtfo": "sandiego",
     "espn": [
-      ["baseball/mlb", "sd"], ["soccer/usa.1", "22529"], ["soccer/usa.nwsl", "21423"],
-      ["basketball/mens-college-basketball", "21"], ["basketball/mens-college-basketball", "301"], ["basketball/mens-college-basketball", "28"]
+      [
+        "baseball/mlb",
+        "sd"
+      ],
+      [
+        "soccer/usa.1",
+        "22529"
+      ],
+      [
+        "soccer/usa.nwsl",
+        "21423"
+      ],
+      [
+        "basketball/mens-college-basketball",
+        "21"
+      ],
+      [
+        "basketball/mens-college-basketball",
+        "301"
+      ],
+      [
+        "basketball/mens-college-basketball",
+        "28"
+      ]
     ],
-    "tribe": [{"site": "balboapark.org", "cat": "family"}]
-  }
+    "tribe": [
+      {
+        "site": "balboapark.org",
+        "cat": "family"
+      },
+      {
+        "site": "www.sdmart.org",
+        "venue": "sdma",
+        "cat": "art"
+      }
+    ],
+    "jsonld": [
+      {
+        "url": "https://www.micdropcomedysandiego.com/",
+        "venue": "micdrop",
+        "cat": "comedy"
+      },
+      {
+        "url": "https://www.sandiegotheatres.org/events/"
+      }
+    ],
+    "mixed": [
+      "house-of-blues",
+      "civic",
+      "balboath"
+    ],
+    "calendars": {
+      "bellyup": "https://www.bellyup.com/events"
+    }
+  },
+  "excluded": [
+    "do303.com",
+    "dosd.com",
+    "dosandiego.com",
+    "westword.com",
+    "sandiegoreader.com",
+    "visitdenver.com",
+    "sandiego.org",
+    "kpbs.org",
+    "coloradoparent.com",
+    "5280.com",
+    "uncovercolorado.com",
+    "303magazine.com",
+    "milehighonthecheap.com",
+    "sandiegomagazine.com",
+    "theoldglobe.org",
+    "lajollaplayhouse.org"
+  ]
 }

@@ -5,7 +5,7 @@ on:
     - cron: '30 1 * * *'  # early evening, after its 6 PM refresh
   push:
     branches: [main]
-    paths: ['sources/**', 'scripts/**', 'data/cities.json']
+    paths: ['sources/**', 'scripts/**', 'tests/**', 'data/cities.json']
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,10 +17,14 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch feeds and rebuild
+      - name: Test the accuracy checks
+        run: python3 -m unittest discover tests
+      - name: Fetch feeds, check every event and rebuild
         id: build
         continue-on-error: true
-        run: python3 scripts/update.py
+        run: |
+          set -o pipefail
+          python3 scripts/update.py | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Publish
         run: |
           git config user.name 'github-actions[bot]'

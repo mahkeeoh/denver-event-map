@@ -46,6 +46,7 @@ h1{margin:0;font:800 34px/1 var(--head)}
 .row strong{font-weight:600;line-height:1.25}
 .row .when{text-align:right;font:700 17px/1.25 var(--head);white-space:nowrap}
 .row small{font-size:14px;color:var(--soft)}
+.unchecked{color:#ffc857;font-size:13px}
 .row .price{text-align:right}
 .free{color:#74e8c4!important;font-weight:600}
 .empty{padding:28px 18px;color:var(--soft)}

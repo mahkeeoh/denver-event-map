@@ -3,7 +3,7 @@
 
 },
 "feeds": {
-"gtfo": {"updated": "2027-01-01T14:27", "events": [
+"gtfo": {"updated": "2027-01-01T14:28", "events": [
 {"venue": "ogden", "cat": "music", "title": "Umphrey's McGee", "times": ["2027-01-01T20:00"], "note": "Experimental, jazz, rock", "url": "https://denver.gtfo.baby/shows/10809"},
 {"venue": "mission", "cat": "music", "title": "Pretty Lights", "times": ["2027-01-01T20:00"], "note": "Electronic, hip-hop", "url": "https://denver.gtfo.baby/shows/10861"},
 {"venue": "oriental", "cat": "music", "title": "Unholy Matrimony", "times": ["2027-01-01T19:00"], "price": "$27.27", "note": "With Draghoria, Condemned to Burn, Widdlywah, Awake In Ashes +1 more. Metal. All ages", "url": "https://denver.gtfo.baby/shows/12279"},
@@ -66,7 +66,7 @@
 {"venue": "hq", "cat": "music", "title": "Black Dots", "times": ["2027-01-10T18:00"], "price": "$20.88–118.63", "note": "With Snodgrass & Stevensons. Indie rock, punk, rock", "url": "https://denver.gtfo.baby/shows/12254"},
 {"venue": "larimer", "cat": "music", "title": "BJ Barham (of American Aquarium)", "times": ["2027-01-10T20:00"], "note": "Americana, country, folk", "url": "https://denver.gtfo.baby/shows/20561"}
 ]},
-"espn": {"updated": "2027-01-01T14:27", "events": [
+"espn": {"updated": "2027-01-01T14:28", "events": [
 {"venue": "ball", "cat": "sports", "title": "Denver Nuggets vs. New York Knicks", "times": ["2027-01-02T15:00"], "url": "https://www.espn.com/nba/game/_/gameId/401910242/knicks-nuggets"},
 {"venue": "ball", "cat": "sports", "title": "Denver Nuggets vs. Detroit Pistons", "times": ["2027-01-03T15:00"], "url": "https://www.espn.com/nba/game/_/gameId/401910251/pistons-nuggets"},
 {"venue": "ball", "cat": "sports", "title": "Denver Nuggets vs. Phoenix Suns", "times": ["2027-01-05T20:00"], "url": "https://www.espn.com/nba/game/_/gameId/401910272/suns-nuggets"},
@@ -80,7 +80,7 @@
 {"venue": "cuevents", "cat": "sports", "title": "Colorado Buffaloes vs. Iowa State Cyclones", "times": ["2027-01-05T21:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922779/iowa-state-colorado"},
 {"venue": "cuevents", "cat": "sports", "title": "Colorado Buffaloes vs. West Virginia Mountaineers", "times": ["2027-01-09T13:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922791/west-virginia-colorado"}
 ]},
-"tribe": {"updated": "2027-01-01T14:27", "events": [
+"tribe": {"updated": "2027-01-01T14:28", "events": [
 {"venue": "dairy", "cat": "stage", "title": "Boulder Magic Show: New Year Celebration", "times": ["2027-01-01T14:00"], "price": "$28.75–$40.25", "url": "https://thedairy.org/event/boulder-magic-show-new-year-celebration-2/2027-01-01/3/"},
 {"venue": "dairy", "cat": "stage", "title": "On a String", "times": ["2027-01-01T16:30"], "price": "$7–$14", "url": "https://thedairy.org/event/on-a-string-dec-29-jan-3/2027-01-01/"},
 {"venue": "dairy", "cat": "stage", "title": "Nova ’78", "times": ["2027-01-01T18:30"], "price": "$7–$14", "url": "https://thedairy.org/event/nova-78-dec-29-jan-3/2027-01-01/"},

@@ -11,7 +11,7 @@
 "japanese-friendship-garden-and-museum": {"name": "Japanese Friendship Garden and Museum", "addr": "2215 Pan American Road East, San Diego", "lat": 32.73011, "lng": -117.14998}
 },
 "feeds": {
-"gtfo": {"updated": "2027-01-01T13:27", "events": [
+"gtfo": {"updated": "2027-01-01T13:28", "events": [
 {"venue": "bellyup", "cat": "music", "title": "No Duh - A Tribute to No Doubt", "times": ["2027-01-01T21:00"], "price": "$20–23", "note": "With Fooz Fighters. 21+", "url": "https://sandiego.gtfo.baby/shows/11267"},
 {"venue": "casbah", "cat": "music", "title": "Starcrawler", "times": ["2027-01-01T20:30"], "price": "$40", "note": "With Plague Vendor, Pleasure Pill. Indie rock, punk, rock. 21+", "url": "https://sandiego.gtfo.baby/shows/17294"},
 {"venue": "music-box", "cat": "music", "title": "DJ MANDY", "times": ["2027-01-01T22:00"], "note": "Electronic. 21+", "url": "https://sandiego.gtfo.baby/shows/24358"},
@@ -47,13 +47,13 @@
 {"venue": "casbah", "cat": "music", "title": "Josephine Starr", "times": ["2027-01-11T20:00"], "price": "$10", "note": "With Hypno Toads, Vurv. Pop, rock. 21+", "url": "https://sandiego.gtfo.baby/shows/17298"},
 {"venue": "soda-bar", "cat": "music", "title": "Auz Fontaine", "times": ["2027-01-11T19:00"], "price": "Free", "note": "With Infierno Eterno, Eugenio P.C. 21+", "url": "https://sandiego.gtfo.baby/shows/23893"}
 ]},
-"espn": {"updated": "2027-01-01T13:27", "events": [
+"espn": {"updated": "2027-01-01T13:28", "events": [
 {"venue": "viejas", "cat": "sports", "title": "San Diego State Aztecs vs. Fresno State Bulldogs", "times": ["2027-01-09T19:30"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401927761/fresno-st-san-diego-st"},
 {"venue": "jcp", "cat": "sports", "title": "San Diego Toreros vs. Portland Pilots", "times": ["2027-01-09T13:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917605/portland-san-diego"},
 {"venue": "liontree", "cat": "sports", "title": "UC San Diego Tritons vs. Utah Valley Wolverines", "times": ["2027-01-07T19:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917402/utah-valley-uc-san-diego"},
 {"venue": "liontree", "cat": "sports", "title": "UC San Diego Tritons vs. Sacramento State Hornets", "times": ["2027-01-09T18:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917406/sacramento-st-uc-san-diego"}
 ]},
-"tribe": {"updated": "2027-01-01T13:27", "events": [
+"tribe": {"updated": "2027-01-01T13:28", "events": [
 {"venue": "fleet-science-center", "cat": "stage", "title": "Dune: Part Three", "times": ["2027-01-01T18:30"], "url": "https://balboapark.org/event/dune-part-three/2027-01-01/"},
 {"venue": "museumofus", "cat": "family", "title": "A Space for All of Us", "times": ["2027-01-03T10:00"], "url": "https://balboapark.org/event/a-space-for-all-of-us-2/2027-01-03/"},
 {"venue": "organ", "cat": "music", "title": "Organ Concert", "times": ["2027-01-03T14:00"], "price": "Free", "url": "https://balboapark.org/event/organ-concert/2027-01-03/"},
@@ -66,7 +66,7 @@
 {"venue": "fleet-science-center", "cat": "music", "title": "Candlelight Concert", "times": ["2027-01-10T18:00"], "url": "https://balboapark.org/event/candlelight-concert/2027-01-10/"},
 {"venue": "sdma", "cat": "art", "title": "Family Art Adventures", "times": ["2027-01-09T10:30"], "url": "https://www.sdmart.org/event/family-art-adventures-sdma-2026/2027-01-09/"}
 ]},
-"jsonld": {"updated": "2027-01-01T13:27", "events": [
+"jsonld": {"updated": "2027-01-01T13:28", "events": [
 {"venue": "micdrop", "cat": "comedy", "title": "David Lucas", "times": ["2027-01-01T19:00"], "url": "https://www.micdropcomedysandiego.com/shows/398973"},
 {"venue": "micdrop", "cat": "comedy", "title": "Late Night Open Mic", "times": ["2027-01-01T19:30"], "url": "https://www.micdropcomedysandiego.com/shows/402552"},
 {"venue": "micdrop", "cat": "comedy", "title": "David Lucas", "times": ["2027-01-01T21:30"], "url": "https://www.micdropcomedysandiego.com/shows/398975"},

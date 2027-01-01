@@ -3,27 +3,9 @@
 "meow-wolf-perplexiplex": {"name": "Meow Wolf Perplexiplex", "addr": "1338 1st St, Denver", "lat": 39.74083, "lng": -105.0158}
 },
 "feeds": {
-"gtfo": {"updated": "2026-12-31T13:38", "events": [
-{"venue": "ogden", "cat": "music", "title": "Umphrey's McGee", "times": ["2026-12-31T20:00"], "note": "Experimental, jazz, rock", "url": "https://denver.gtfo.baby/shows/10808"},
-{"venue": "mission", "cat": "music", "title": "Pretty Lights", "times": ["2026-12-31T21:00"], "note": "Electronic, hip-hop", "url": "https://denver.gtfo.baby/shows/10860"},
-{"venue": "bluebird", "cat": "music", "title": "Golden Era Rave - New Years Eve Ball Drop", "times": ["2026-12-31T21:00"], "note": "18+", "url": "https://denver.gtfo.baby/shows/10959"},
-{"venue": "globe", "cat": "music", "title": "Silas Herman & the Tone Unit", "times": ["2026-12-31T20:00"], "note": "With High Country Hustle. Indie rock, rock", "url": "https://denver.gtfo.baby/shows/12743"},
-{"venue": "marquis", "cat": "music", "title": "Gimme Gimme Disco: New Year's Eve Celebration!", "times": ["2026-12-31T21:30"], "note": "18+", "url": "https://denver.gtfo.baby/shows/13716"},
-{"venue": "summit", "cat": "music", "title": "Emo Nite", "times": ["2026-12-31T21:00"], "note": "21+", "url": "https://denver.gtfo.baby/shows/13753"},
-{"venue": "fillmore", "cat": "music", "title": "The Polish Ambassador", "times": ["2026-12-31T19:30"], "note": "With Mark Farina, Flamingosis. Electronic, hip-hop", "url": "https://denver.gtfo.baby/shows/13799"},
-{"venue": "hidive", "cat": "music", "title": "Frankie & The Witch Fingers", "times": ["2026-12-31T20:00"], "price": "$46.05", "note": "With Bitchflower. Indie rock, punk, rock. 21+. Sold out", "url": "https://denver.gtfo.baby/shows/12182"},
-{"venue": "cerv", "cat": "music", "title": "Neal Francis", "times": ["2026-12-31T20:00"], "note": "With Gold Leader, San Leandro. Blues, R&B, rock", "url": "https://denver.gtfo.baby/shows/12866"},
-{"venue": "bouldert", "cat": "music", "title": "The Infamous Stringdusters", "times": ["2026-12-31T20:00"], "note": "With Broken Compass Bluegrass. Americana, country, folk", "url": "https://denver.gtfo.baby/shows/15039"},
-{"venue": "lostlake", "cat": "music", "title": "The Dirty Turkeys", "times": ["2026-12-31T20:00"], "note": "With John F. Ketamine, Idle Freaks. Punk, rock", "url": "https://denver.gtfo.baby/shows/17245"},
-{"venue": "oriental", "cat": "music", "title": "Face To Face", "times": ["2026-12-31T20:30"], "price": "$78.03–689.27", "note": "With Unwritten Law, Sack, Record Thieves. Punk, rock. All ages. Sold out", "url": "https://denver.gtfo.baby/shows/12278"},
-{"venue": "hq", "cat": "music", "title": "Ritmo Cascabel", "times": ["2026-12-31T21:00"], "price": "$30.44", "note": "With Jesus Christ Taxi Driver, LEGS. The Band, The Band. Folk, world. 18+", "url": "https://denver.gtfo.baby/shows/12252"},
-{"venue": "ophelias", "cat": "music", "title": "Bearracuda - New Year's Eve", "times": ["2026-12-31T21:00"], "url": "https://denver.gtfo.baby/shows/17690"},
-{"venue": "cerv", "cat": "music", "title": "DeadPhish Orchestra", "times": ["2026-12-31T21:00"], "note": "With Flash Mountain Flood. Rock", "url": "https://denver.gtfo.baby/shows/23493"},
-{"venue": "larimer", "cat": "music", "title": "CEEJ", "times": ["2026-12-31T21:00"], "note": "With Glox, Second Wind. Hip-hop, R&B. 21+", "url": "https://denver.gtfo.baby/shows/26490"},
-{"venue": "fox", "cat": "music", "title": "BoomBox", "times": ["2026-12-31T21:30"], "note": "Blues, electronic, rock", "url": "https://denver.gtfo.baby/shows/15075"},
+"gtfo": {"updated": "2027-01-01T01:40", "events": [
 {"venue": "ogden", "cat": "music", "title": "Umphrey's McGee", "times": ["2027-01-01T20:00"], "note": "Experimental, jazz, rock", "url": "https://denver.gtfo.baby/shows/10809"},
 {"venue": "mission", "cat": "music", "title": "Pretty Lights", "times": ["2027-01-01T20:00"], "note": "Electronic, hip-hop", "url": "https://denver.gtfo.baby/shows/10861"},
-{"venue": "globe", "cat": "music", "title": "Michael Morrow & The Culprits", "times": ["2027-01-01T20:00"], "note": "With Atomic Shine, Alkraid, Floondog. Americana, indie rock, rock", "url": "https://denver.gtfo.baby/shows/23486"},
 {"venue": "oriental", "cat": "music", "title": "Unholy Matrimony", "times": ["2027-01-01T19:00"], "price": "$27.27", "note": "With Draghoria, Condemned to Burn, Widdlywah, Awake In Ashes +1 more. Metal. All ages", "url": "https://denver.gtfo.baby/shows/12279"},
 {"venue": "lostlake", "cat": "music", "title": "The Dirty Turkeys", "times": ["2027-01-01T20:00"], "note": "With Crooked Rugs. Punk, rock", "url": "https://denver.gtfo.baby/shows/17246"},
 {"venue": "hq", "cat": "music", "title": "Anti Omega", "times": ["2027-01-01T20:00"], "price": "$14.50", "note": "With Night Terrors, Mood Swinger. Electronic, experimental. 18+", "url": "https://denver.gtfo.baby/shows/19421"},
@@ -35,14 +17,13 @@
 {"venue": "fox", "cat": "music", "title": "Born N Raised", "times": ["2027-01-06T20:00"], "note": "With Where There's Smoke, Big Ol’ Pig", "url": "https://denver.gtfo.baby/shows/22617"},
 {"venue": "ogden", "cat": "music", "title": "The Disco Biscuits", "times": ["2027-01-07T20:00"], "note": "With Break Signals. Electronic, experimental, rock", "url": "https://denver.gtfo.baby/shows/10810"},
 {"venue": "globe", "cat": "music", "title": "New House", "times": ["2027-01-07T20:00"], "note": "With The Flowermancer", "url": "https://denver.gtfo.baby/shows/23487"},
-{"venue": "hq", "cat": "music", "title": "Benefit For The Family of Marco Valdez Arcos", "times": ["2027-01-07T19:00"], "price": "$25.13", "note": "All ages", "url": "https://denver.gtfo.baby/shows/26472"},
+{"venue": "hq", "cat": "music", "title": "Angela Moon", "times": ["2027-01-07T19:00"], "note": "With LIttle Ghost, JD The MC, Daves Not Here!. All ages", "url": "https://denver.gtfo.baby/shows/26472"},
 {"venue": "ogden", "cat": "music", "title": "The Disco Biscuits", "times": ["2027-01-08T20:00"], "note": "With Taper's Choice. Electronic, experimental, rock", "url": "https://denver.gtfo.baby/shows/10811"},
 {"venue": "bluebird", "cat": "music", "title": "Patema", "times": ["2027-01-08T20:00"], "note": "With Flahoola, Lightstory. Indie rock, pop", "url": "https://denver.gtfo.baby/shows/10960"},
 {"venue": "ogden", "cat": "music", "title": "The Disco Biscuits", "times": ["2027-01-09T20:00"], "note": "With RADO. Electronic, experimental, rock", "url": "https://denver.gtfo.baby/shows/10812"},
 {"venue": "mission", "cat": "music", "title": "YDG", "times": ["2027-01-09T19:15"], "note": "With Warlord, Claybrook, 2DY4, ZEALR +1 more. Hip-hop", "url": "https://denver.gtfo.baby/shows/10863"},
 {"venue": "globe", "cat": "music", "title": "Harvey Shark", "times": ["2027-01-10T17:00"], "note": "With Public Picasso, Steven Hartman, Make It So", "url": "https://denver.gtfo.baby/shows/22131"},
-{"venue": "lostlake", "cat": "music", "title": "Suffer In Truth", "times": ["2027-01-10T17:00"], "note": "With Hopebound, Jesusloveyouhc, Absynth Minded", "url": "https://denver.gtfo.baby/shows/21458"},
-{"venue": "hq", "cat": "music", "title": "Black Dots", "times": ["2027-01-10T18:00"], "note": "With Snodgrass & Stevensons. Indie rock, punk, rock", "url": "https://denver.gtfo.baby/shows/12254"},
+{"venue": "lostlake", "cat": "music", "title": "Suffer In Truth", "times": ["2027-01-10T17:00"], "note": "With Hopebound, Jesusloveyouhc, Absynth Minded. Metal", "url": "https://denver.gtfo.baby/shows/21458"},
 {"venue": "paramount", "cat": "music", "title": "Magic Ultimates", "times": ["2027-01-02T14:00"], "url": "https://denver.gtfo.baby/shows/24272"},
 {"venue": "oriental", "cat": "music", "title": "Rush Archives", "times": ["2027-01-02T19:00"], "price": "$27.27–149.94", "note": "With Arriving Nowhere. Rock. All ages", "url": "https://denver.gtfo.baby/shows/12280"},
 {"venue": "lostlake", "cat": "music", "title": "Emily Kooi", "times": ["2027-01-02T20:00"], "note": "With The Peasantry, Sebastian Skaw, Lauren Podjun. Folk, pop", "url": "https://denver.gtfo.baby/shows/12779"},
@@ -64,7 +45,7 @@
 {"venue": "paramount", "cat": "music", "title": "David Spade", "times": ["2027-01-08T20:00"], "url": "https://denver.gtfo.baby/shows/24273"},
 {"venue": "cerv", "cat": "music", "title": "2000’s Rave", "times": ["2027-01-08T21:00"], "url": "https://denver.gtfo.baby/shows/12871"},
 {"venue": "larimer", "cat": "music", "title": "DJ Sauce", "times": ["2027-01-08T21:00"], "note": "With Olmos, Bodega Cats, Ash Vega. 21+", "url": "https://denver.gtfo.baby/shows/22755"},
-{"venue": "lostlake", "cat": "music", "title": "Official Disco Biscuits After Party", "times": ["2027-01-08T23:30"], "note": "With Splice Girls, Members of RADO. 21+", "url": "https://denver.gtfo.baby/shows/21457"},
+{"venue": "lostlake", "cat": "music", "title": "Official Disco Biscuits After Party", "times": ["2027-01-08T23:30"], "note": "With Splice Girls, Members of RADO. Electronic, experimental. 21+", "url": "https://denver.gtfo.baby/shows/21457"},
 {"venue": "marquis", "cat": "music", "title": "Broadway Rave", "times": ["2027-01-09T20:00"], "note": "18+", "url": "https://denver.gtfo.baby/shows/13718"},
 {"venue": "summit", "cat": "music", "title": "Glee Night", "times": ["2027-01-09T20:00"], "note": "18+", "url": "https://denver.gtfo.baby/shows/18027"},
 {"venue": "larimer", "cat": "music", "title": "3XcHARM", "times": ["2027-01-09T16:00"], "note": "With Supernova, The Lonely Mts", "url": "https://denver.gtfo.baby/shows/23169"},
@@ -80,7 +61,7 @@
 {"venue": "larimer", "cat": "music", "title": "Xscape", "times": ["2027-01-09T21:00"], "note": "With The Gangstar Goddess, Neffertiti, Glowkill. Pop, R&B. 21+", "url": "https://denver.gtfo.baby/shows/22756"},
 {"venue": "larimer", "cat": "music", "title": "BJ Barham (of American Aquarium)", "times": ["2027-01-10T20:00"], "note": "Americana, country, folk", "url": "https://denver.gtfo.baby/shows/20561"}
 ]},
-"espn": {"updated": "2026-12-31T13:38", "events": [
+"espn": {"updated": "2027-01-01T01:40", "events": [
 {"venue": "ball", "cat": "sports", "title": "Denver Nuggets vs. New York Knicks", "times": ["2027-01-02T15:00"], "url": "https://www.espn.com/nba/game/_/gameId/401910242/knicks-nuggets"},
 {"venue": "ball", "cat": "sports", "title": "Denver Nuggets vs. Detroit Pistons", "times": ["2027-01-03T15:00"], "url": "https://www.espn.com/nba/game/_/gameId/401910251/pistons-nuggets"},
 {"venue": "ball", "cat": "sports", "title": "Denver Nuggets vs. Phoenix Suns", "times": ["2027-01-05T20:00"], "url": "https://www.espn.com/nba/game/_/gameId/401910272/suns-nuggets"},
@@ -93,10 +74,7 @@
 {"venue": "cuevents", "cat": "sports", "title": "Colorado Buffaloes vs. Iowa State Cyclones", "times": ["2027-01-05T21:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922779/iowa-state-colorado"},
 {"venue": "cuevents", "cat": "sports", "title": "Colorado Buffaloes vs. West Virginia Mountaineers", "times": ["2027-01-09T13:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922791/west-virginia-colorado"}
 ]},
-"tribe": {"updated": "2026-12-31T13:38", "events": [
-{"venue": "dairy", "cat": "stage", "title": "Nova ’78", "times": ["2026-12-31T17:00"], "price": "$7–$14", "url": "https://thedairy.org/event/nova-78-dec-29-jan-3/2026-12-31/"},
-{"venue": "dairy", "cat": "stage", "title": "New Year’s Eve Spectacular", "times": ["2026-12-31T19:00"], "price": "$17.25–$48", "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-new-years-eve-spectacular/"},
-{"venue": "dairy", "cat": "stage", "title": "On a String", "times": ["2026-12-31T19:00"], "price": "$7–$14", "url": "https://thedairy.org/event/on-a-string-dec-29-jan-3/2026-12-31/"},
+"tribe": {"updated": "2027-01-01T01:40", "events": [
 {"venue": "dairy", "cat": "stage", "title": "Boulder Magic Show: New Year Celebration", "times": ["2027-01-01T14:00"], "price": "$28.75–$40.25", "url": "https://thedairy.org/event/boulder-magic-show-new-year-celebration-2/2027-01-01/3/"},
 {"venue": "dairy", "cat": "stage", "title": "On a String", "times": ["2027-01-01T16:30"], "price": "$7–$14", "url": "https://thedairy.org/event/on-a-string-dec-29-jan-3/2027-01-01/"},
 {"venue": "dairy", "cat": "stage", "title": "Nova ’78", "times": ["2027-01-01T18:30"], "price": "$7–$14", "url": "https://thedairy.org/event/nova-78-dec-29-jan-3/2027-01-01/"},

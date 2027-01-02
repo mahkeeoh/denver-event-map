@@ -27,21 +27,25 @@ Ideas only: This Week Denver (the r/Denver post) and Best Denver Events.
 
 | Category | Feed | Look here | Coverage |
 |---|---|---|---|
-| Music | GTFO (checked against Belly Up) | San Diego Symphony, La Jolla Athenaeum, Casbah, Soda Bar | Good, mostly labeled unconfirmed |
-| Sports | ESPN: 3 pro teams, 3 colleges | Gulls, Clippers G League | Good |
-| Stage | Civic and Balboa Theatres | Cygnet, North Coast Rep, Lamb's Players, Junior Theatre | Partial |
-| Comedy | Mic Drop | Comedy Store, American Comedy Co., National Comedy Theatre | Partial |
+| Music | Belly Up, Music Box, The Mix, Holding Company, Tower Bar, Quartyard, McGuffie's, Pour House, Athenaeum, then GTFO for the rest | San Diego Symphony, Casbah, Soda Bar, Lou Lou's, Jazz Lounge, Tio Leo's, Panama 66 | Good. Casbah, Soda Bar, House of Blues and Observatory are labeled unconfirmed |
+| Sports | ESPN: 3 pro teams, 3 colleges. Pechanga Arena (Gulls) | Frontwave Arena (Sockers, Clippers, Seals) | Good |
+| Stage | Civic and Balboa Theatres, New Village Arts | Cygnet, North Coast Rep, Lamb's Players, Junior Theatre | Partial |
+| Comedy | Mic Drop, Comedy Store | American Comedy Co., National Comedy Theatre | Partial |
 | Family | Balboa Park | Birch Aquarium, San Diego Zoo, Liberty Station, Seaport Village | Partial |
 | Art | San Diego Museum of Art | MCASD, Mingei | Partial |
-| Nightlife | Some through GTFO | House of Blues, Del Mar Fairgrounds | Weak |
+| Nightlife | Whistle Stop, EQ, NOVA, some through GTFO | Moonshine Flats, Spin, Del Mar Fairgrounds | Partial |
 | Lights | None | San Diego Botanic Garden, SeaWorld | Seasonal |
 
-Ideas only: SanDiegoVille.
+Ideas only: SanDiegoVille and SD Dialed In.
+
+**Coverage check:** SD Dialed In (sddialedin.com) is the most complete San Diego music list we know. It is one person's work, so use it to find venues we miss, never as a feed. For January 2 to 6, 2027 it had 89 one-off events. We had 14 before this check and about 36 after.
+
+Left out on purpose: weekly karaoke, open mics, trivia, happy hours and house bands at restaurants and casinos.
 
 ## Excluded
 
 - **Terms:** Visit Denver (no automated access), KPBS (personal or nonprofit use only), San Diego Reader (no copying)
-- **robots.txt, or blocks automated visits:** Do303, DoSD, Westword, 5280, Colorado Parent, Uncover Colorado, 303 Magazine, Mile High on the Cheap, San Diego Tourism, San Diego Magazine, The Old Globe, La Jolla Playhouse
+- **robots.txt, or blocks automated visits:** Do303, DoSD, Westword, 5280, Colorado Parent, Uncover Colorado, 303 Magazine, Mile High on the Cheap, San Diego Tourism, San Diego Magazine, The Old Globe, La Jolla Playhouse, Frontwave Arena
 
 Linking to an excluded venue's page is fine, and a person can confirm its events by hand. The full list is `excluded` in `sources/feeds.json`.
 

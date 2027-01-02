@@ -51,7 +51,6 @@ const state = {
   day: 'week',
   cats: new Set(Object.keys(CATS)),
   radius: saved.radius ?? 25,
-  free: false,
   open: null, // venue ids shown in the detail view
 };
 // Distances start from home, or from the city centre until an address is added.
@@ -91,7 +90,7 @@ function showings(ignoreRadius) {
   const days = state.day === 'week' ? DAYS : [state.day];
   const out = [];
   for (const e of EVENTS) {
-    if (!state.cats.has(e.cat) || (state.free && e.price !== 'Free')) continue;
+    if (!state.cats.has(e.cat)) continue;
     if (!ignoreRadius && state.radius && dist(e.venue) > state.radius) continue;
     if (e.from) {
       if (days.some(d => d >= e.from && d <= e.to && !(e.off || []).includes(d))) out.push({ e, day: 'ongoing', times: [] });
@@ -134,19 +133,17 @@ function drawControls() {
   }));
   $('cats').scrollLeft = left;
   $('radius').value = String(state.radius);
-  $('freeOnly').checked = state.free;
   $('city').value = CITY.id;
   $('homeText').textContent = `from ${origin().label}`;
   $('changeHome').textContent = state.home ? 'Change' : 'Add address';
 }
 
-const priceTag = e => el('small', { className: 'price' + (e.price === 'Free' ? ' free' : '') }, e.price || '');
 const whenText = s => s.day === 'ongoing' ? (s.e.hours || 'Check hours') : s.times.map(clock).join(', ');
 
 function row(s) {
   const b = el('button', { type: 'button', className: 'row' }, dot(s.e.cat),
     el('strong', {}, s.e.title), el('span', { className: 'when' }, s.day === 'ongoing' ? '' : clock(s.times[0]) + (s.times.length > 1 ? ' +' : '')),
-    el('small', {}, `${VENUES[s.e.venue].name}, ${fmtMi(dist(s.e.venue))}`), priceTag(s.e));
+    el('small', {}, `${VENUES[s.e.venue].name}, ${fmtMi(dist(s.e.venue))}`));
   b.onclick = () => openVenues([s.e.venue]);
   return b;
 }
@@ -170,9 +167,9 @@ function drawList(all) {
       for (const s of mine) kids.push(el('article', { className: 'card' },
         el('h3', {}, dot(s.e.cat), s.e.title),
         el('p', { className: 'time' }, (state.day === 'week' && s.day !== 'ongoing' ? fmtDay(s.day, { weekday: 'long' }) + ', ' : '') + whenText(s)),
-        el('p', {}, s.e.note, ' ', s.e.price ? priceTag(s.e) : ''),
-        s.e.unchecked ? el('p', { className: 'unchecked' }, 'Not yet confirmed on the venue’s own site. Check before you go.') : '',
-        s.e.url ? el('a', { className: 'btn', href: s.e.url, target: '_blank', rel: 'noopener' }, 'Details and tickets') : ''));
+        el('p', {}, s.e.note),
+        s.e.unchecked ? el('p', { className: 'unchecked' }, s.e.unchecked === 'time' ? 'Start time not yet confirmed by the venue. Check before you go.' : 'Not yet confirmed on the venue’s own site. Check before you go.') : '',
+        s.e.url ? el('a', { className: 'btn', href: s.e.url, target: '_blank', rel: 'noopener' }, 'Official page') : ''));
     }
   } else {
     const on = d => fmtDay(d.slice(0, 10), { month: 'long', day: 'numeric' });
@@ -186,7 +183,7 @@ function drawList(all) {
       kids.push(row(s));
     }
     if (!all.length) kids.push(el('p', { className: 'empty' }, 'Nothing matches. Try a wider distance or more categories.'));
-    kids.push(el('p', { className: 'source' }, `Concerts and games updated ${on(CITY.updated)}, other picks checked ${on(CITY.checked)}. Times and prices change, so confirm with the venue before you go.`));
+    kids.push(el('p', { className: 'source' }, `Concerts and games updated ${on(CITY.updated)}, other picks checked ${on(CITY.checked)}. Times can change, so check the official page before you go.`));
   }
   box.replaceChildren(...kids);
   box.scrollTop = 0;
@@ -377,7 +374,6 @@ function setSheet(full) {
 }
 $('grip').onclick = () => setSheet(!$('panel').classList.contains('full'));
 $('radius').onchange = e => { store.set({ radius: +e.target.value }); setState({ radius: +e.target.value, open: null }); showRing(); };
-$('freeOnly').onchange = e => setState({ free: e.target.checked, open: null });
 $('share').onclick = async () => {
   // The link carries the city, day and venue only, never the home address.
   const url = location.href, title = state.open ? `${VENUES[state.open[0]].name} on Blips` : `What’s on in ${CITY.name} this week`;

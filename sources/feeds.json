@@ -100,6 +100,26 @@
         "site": "www.sdmart.org",
         "venue": "sdma",
         "cat": "art"
+      },
+      {
+        "site": "www.whistlestopbar.com",
+        "venue": "whistlestop",
+        "cat": "nightlife"
+      },
+      {
+        "site": "www.eqsandiego.com",
+        "venue": "eq",
+        "cat": "nightlife"
+      },
+      {
+        "site": "theholdingcompanyob.com",
+        "venue": "holding",
+        "cat": "music"
+      },
+      {
+        "site": "newvillagearts.org",
+        "venue": "newvillage",
+        "cat": "stage"
       }
     ],
     "jsonld": [
@@ -110,6 +130,11 @@
       },
       {
         "url": "https://www.sandiegotheatres.org/events/"
+      },
+      {
+        "url": "https://musicboxsd.com/",
+        "venue": "music-box",
+        "cat": "music"
       }
     ],
     "mixed": [
@@ -117,9 +142,75 @@
       "civic",
       "balboath"
     ],
-    "calendars": {
-      "bellyup": "https://www.bellyup.com/events"
-    }
+    "calendars": {},
+    "listing": [
+      {
+        "url": "https://bellyup.com/calendar",
+        "venue": "bellyup",
+        "cat": "music",
+        "raw": true,
+        "room": "Belly Up",
+        "detail": "(\\d{1,2}(?::\\d\\d)? ?[APap][Mm]) ?\\(Doors",
+        "pattern": "\"value\" : \"(?P<title>[^\"]+?) (?P<date>\\d\\d/\\d\\d)\"[^}]*?\"url\" : \"(?P<link>https://bellyup\\.com/calendar/[^\"]+)\""
+      },
+      {
+        "url": "https://www.winstonsob.com/",
+        "venue": "mix",
+        "cat": "music",
+        "skip": " vs ",
+        "pattern": "(?P<date>\\w{3}, \\w{3} \\d+) - (?P<time>\\d{1,2}(?::\\d\\d)? ?[APap][Mm])(?: to \\d{1,2}(?::\\d\\d)? ?[APap][Mm])? (?P<title>.+?) TICKET / EVENT INFO"
+      },
+      {
+        "url": "https://www.pechangaarenasd.com/events",
+        "venue": "pechanga",
+        "pattern": "(?P<date>\\w+ \\d+, 20\\d\\d) \\| (?P<time>\\d{1,2}(?::\\d\\d)? ?[APap][Mm]) (?P<title>.+?) Buy Tickets"
+      },
+      {
+        "url": "https://www.thetowerbar.com/calendar/",
+        "venue": "towerbar",
+        "cat": "music",
+        "pattern": "(?P<date>\\d\\d/\\d\\d/20\\d\\d) (?P<time>\\d{1,2}(?::\\d\\d)? ?[APap][Mm]) - \\d{1,2}(?::\\d\\d)? ?[APap][Mm] (?P<title>.+?)(?= \\d\\d/\\d\\d/20\\d\\d|$)"
+      },
+      {
+        "url": "https://quartyardsd.com/events/",
+        "venue": "quartyard",
+        "cat": "music",
+        "pattern": "(?:Details|Events) (?P<title>(?:(?!Details).){3,120}?) Date: (?P<date>\\w{3}, \\w{3} \\d+) Time: (?P<time>\\d{1,2}(?::\\d\\d)? ?[APap][Mm])"
+      },
+      {
+        "url": "https://mcguffieslive.com/shows-events/",
+        "venue": "mcguffies",
+        "cat": "music",
+        "pattern": "(?P<date>(?:SUN|MON|TUE|WED|THU|FRI|SAT)\\w* [A-Z]{3} \\d+) @ (?P<time>\\d{1,2}(?::\\d\\d)? ?[APap][Mm]) .{0,30}?(?P<title>\\S.{4,70}?) (?P=title) ",
+        "skip": "^on tour$"
+      },
+      {
+        "url": "https://novasd.com/",
+        "venue": "nova",
+        "cat": "nightlife",
+        "detail": "Door Time: (\\d{1,2}(?::\\d\\d)? ?[APap][Mm])",
+        "pattern": "(?P<date>(?:Sun|Mon|Tue|Wed|Thu|Fri|Sat), \\w{3} \\d+) (?P<title>.{2,80}?) TICKETS & TABLES"
+      },
+      {
+        "url": "https://thecomedystore.com/la-jolla/",
+        "venue": "comedystore",
+        "cat": "comedy",
+        "each": "\\w{3} \\w{3} \\d+ \\d{1,2}(?::\\d\\d)? ?[APap][Mm]",
+        "pattern": "(?:(?<=Hollywood )|(?<=[AP]M ))(?P<title>[^:!]{3,70}?) \\d+ shows?! (?P<when>(?:\\w{3} \\w{3} \\d+ \\d{1,2}(?::\\d\\d)? ?[APap][Mm] ?)+)"
+      },
+      {
+        "url": "https://www.ljathenaeum.org/",
+        "venue": "athenaeum",
+        "pattern": "(?<!– )(?P<date>\\w+ \\d+, 20\\d\\d) (?P<time>\\d{1,2}(?::\\d\\d)? ?[APap][Mm])(?: – \\d{1,2}(?::\\d\\d)? ?[APap][Mm])? [\\d:]+(?: – [\\d:]+)? \\d{1,2}(?::\\d\\d)? ?[APap][Mm](?: – \\d{1,2}(?::\\d\\d)? ?[APap][Mm])? (?P<title>(?!On View|\\w+day, ).{5,160}?) (?P=date)"
+      }
+    ],
+    "squarespace": [
+      {
+        "url": "https://www.pourhouseoceanside.com/events",
+        "venue": "pourhouse",
+        "cat": "music"
+      }
+    ]
   },
   "excluded": [
     "do303.com",
@@ -137,6 +228,7 @@
     "milehighonthecheap.com",
     "sandiegomagazine.com",
     "theoldglobe.org",
-    "lajollaplayhouse.org"
+    "lajollaplayhouse.org",
+    "frontwavearena.com"
   ]
 }

@@ -1,7 +1,7 @@
 """python3 -m unittest discover tests   (no network needed)"""
 import datetime as dt, pathlib, sys, threading, unittest
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / 'scripts'))
-import confirm
+import confirm, update
 
 PAGE = confirm.flatten('''<h2>Natalie Cuomo</h2><time datetime="2027-01-08">Fri, January 8, 2027</time> 7:30 PM and 9:45 PM
   Tickets $25 <p>''' + 'x ' * 1500 + '''</p><h2>Old Show</h2> January 9, 2026 8 PM <p>''' + 'x ' * 1500 + '''
@@ -14,7 +14,7 @@ def ev(**k):
 
 class Gate(unittest.TestCase):
     def test_correct_event_is_untouched(self):
-        e = ev(price='$25')
+        e = ev()
         self.assertEqual(confirm.check_event(e, PAGE), (e, None))
 
     def test_wrong_date_is_held(self):
@@ -36,12 +36,8 @@ class Gate(unittest.TestCase):
         good = confirm.check_event(ev(times=['2027-01-08T21:45', '2027-01-09T21:45']), PAGE)[0]
         self.assertEqual(good['times'], ['2027-01-08T21:45'])
 
-    def test_wrong_price_is_removed(self):
-        for p in ('$5', '$2', 'Free'):
-            self.assertNotIn('price', confirm.check_event(ev(price=p), PAGE)[0])
-
     def test_run_needs_its_end_date(self):
-        run = {k: v for k, v in ev(title='Winter Lights', hours='5 PM to 9 PM', price='Free').items() if k != 'times'}
+        run = {k: v for k, v in ev(title='Winter Lights', hours='5 PM to 9 PM').items() if k != 'times'}
         good = {**run, 'from': '2027-01-01', 'to': '2027-01-10'}
         self.assertEqual(confirm.check_event(good, PAGE), (good, None))
         self.assertIsNone(confirm.check_event({**good, 'to': '2027-01-17'}, PAGE)[0])
@@ -68,6 +64,45 @@ class Gate(unittest.TestCase):
         self.assertIsNone(confirm.confirm_place({**v, 'lat': 39.76}, 'CO', get, threading.Lock()))
 
 
+    def test_time_must_be_next_to_its_date(self):
+        page = confirm.flatten('<title>Elf</title>' + 'Jan 2, 2027 2:00 pm ' + 'x ' * 400 + ' Jan 3, 2027 6:30 pm')
+        e = ev(title='Elf', times=['2027-01-02T14:00', '2027-01-03T14:00'])
+        self.assertEqual(confirm.check_event(e, page)[0]['times'], ['2027-01-02T14:00', '2027-01-03'])
+
+    def test_lists_are_not_official_pages(self):
+        good, why = confirm.confirm_event(ev(url='https://www.sandiegoville.com/x', confirmed='2027-01-01'), None, {}, dt.date(2027, 1, 1), False)
+        self.assertIsNone(good)
+        self.assertIn('not the official page', why)
+
+
+class Calendars(unittest.TestCase):
+    """Reading venue calendars written as text."""
+    def test_dates(self):
+        now, day = dt.date(2026, 12, 30), dt.date(2027, 1, 8)
+        for s in ('Fri, Jan 8', 'FRI JAN 8', 'January 8, 2027', '01/08/2027', '1.8.27', '01/08'):
+            self.assertEqual(update.when_is(s, now), day, s)
+        self.assertIsNone(update.when_is('Sat, Jan 8', now))  # the weekday disagrees, so it is some other year
+        self.assertEqual([update.clock24(s) for s in ('8pm', '12:30 AM', '12 PM', 'late')], ['20:00', '00:30', '12:00', ''])
+
+    def test_titles(self):
+        for raw, want in {'Bowie Bash! Only $5!': 'Bowie Bash', 'January 2': '', 'Bar None Presents: We Belong': 'We Belong',
+                          'Johnny Sapphire presents CITY': 'Johnny Sapphire presents CITY', '80\u2019S Fest': '80\u2019s Fest', 'Booty w/DJ Dimitri $15': 'Booty w/DJ Dimitri'}.items():
+            self.assertEqual(update.tidy(raw), want)
+        long = 'Total Distortion (Social D Tribute), Lioneer (Emo Covers), Morning View (Incubus Tribute)'
+        self.assertEqual(update.headline(long), ('Total Distortion', 'Social D Tribute, Lioneer (Emo Covers), Morning View (Incubus Tribute)'))
+
+    def test_listing(self):
+        page = '<a href="/calendar/wide">Sat, Jan 2 - 4:30 PM to 7:00 PM</a> <a href="/calendar/wide">Wide &amp; High</a> INFO <b>Sun, Jan 3 - 8:00 PM</b> Karaoke INFO'
+        site = {'url': 'https://v.test/', 'venue': 'mix', 'cat': 'music', 'pattern': r'(?P<date>\w{3}, \w{3} \d+) - (?P<time>[\d:]+ [AP]M)(?: to [\d:]+ [AP]M)? (?P<title>.+?) INFO'}
+        real, update.get = update.get, lambda url: page
+        try:
+            got = update.listing({}, {'listing': [site]}, dt.date(2027, 1, 1), dt.date(2027, 1, 11))
+            self.assertRaises(ValueError, update.listing, {}, {'listing': [{**site, 'pattern': '(?P<title>nothing like this)'}]}, dt.date(2027, 1, 1), dt.date(2027, 1, 11))
+        finally:
+            update.get = real
+        self.assertEqual(got, [{'cat': 'music', 'title': 'Wide & High', 'times': ['2027-01-02T16:30'], 'url': 'https://v.test/calendar/wide', 'place': {'id': 'mix'}}])
+
+
 class Published(unittest.TestCase):
     """Checks on the files the site reads."""
     def test_published_cities(self):
@@ -81,8 +116,10 @@ class Published(unittest.TestCase):
             for e in data['events']:
                 self.assertIn(e['venue'], data['venues'])
                 self.assertTrue(e['url'].startswith('https://'))
+                self.assertNotIn('price', e)
+                self.assertFalse(any(x in e['url'] for x in confirm.LISTS), e['url'])
             # Two rooms or two shows a night at one club must all survive the merge.
-            for e in cache.get('jsonld', {}).get('events', []):
+            for e in [e for name, f in cache.items() if name.startswith('jsonld') for e in f['events']]:
                 for t in e.get('times', []):
                     if t[:10] >= data['updated'][:10] and e['title'] not in held:
                         self.assertIn((e['venue'], t), shown, e['title'])

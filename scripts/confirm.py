@@ -5,8 +5,10 @@ the whole event is held back. Nothing here guesses.
 """
 import datetime as dt, hashlib, html, json, math, re, threading, time, urllib.error, urllib.parse, urllib.robotparser
 
-WINDOW = 900      # characters around a date in which the title and time must appear
+WINDOW = 900      # characters around a date in which the title must appear
+CLOSE = (150, 300)  # characters before and after a date in which its start time must appear
 POSITION_OK = 500  # meters allowed between a venue's pin and its street address
+LISTS = {'sandiegoville.com', 'sddialedin.com', 'bestdenverevents.com', 'thisweekdenver.com', 'reddit.com'}
 GRACE = 7         # days a past confirmation stands while a page can't be reached
 
 
@@ -46,10 +48,13 @@ class Pages:
 
 
 def flatten(page):
+    head = re.search(r'<title[^>]*>(.*?)</title>', page, re.S | re.I)
     page = html.unescape(page).replace('\\u002F', '/').replace('\\/', '/')
     page = re.sub(r'<style.*?</style>|<!--.*?-->', ' ', page, flags=re.S | re.I)
     page = re.sub(r'<(?!script)[^>]*?(?:datetime|content|data-date)="([^"]*)"[^>]*>', r' \1 ', page, flags=re.I)
-    return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', page)).lower().replace('\u2019', "'")
+    page = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', page)).lower().replace('\u2019', "'")
+    # The page's own title goes first, so a page about one event is recognised as such.
+    return f'{html.unescape(head[1]).lower() if head else ""}\x00{page}'
 
 
 def dates(page, day):
@@ -71,10 +76,18 @@ def words(s):
 
 
 def spots(page, title, day):
-    """Places where the date and most of the title's words appear together."""
+    """What is written close to the date, wherever the title appears near it too."""
     want = words(title)
-    around = [page[max(0, p - WINDOW):p + WINDOW] for p in dates(page, day)]
-    return [a for a in around if want and sum(w in a.replace("'", '') for w in want) / len(want) >= .6]
+    if '\x00' in page:
+        head, page = page.split('\x00', 1)
+        if want and all(w in head.replace("'", '') for w in want):
+            want = {''}  # the whole page is about this event
+    found = []
+    for p in dates(page, day):
+        around = page[max(0, p - WINDOW):p + WINDOW].replace("'", '')
+        if want and sum(w in around for w in want) / len(want) >= .6:
+            found.append(page[max(0, p - CLOSE[0]):p + CLOSE[1]])
+    return found
 
 
 def clock(around, hour, minute):
@@ -103,10 +116,6 @@ def check_event(e, page):
         if not keep:
             return None, 'title and date not found together on the linked page'
         e['times'] = sorted(set(keep))
-    price = e.get('price', '')
-    numbers = re.findall(r'\d+(?:\.\d\d)?', price)
-    if price and not (all(re.search(rf'\$\s?{re.escape(n)}(?!\d)', page) for n in numbers) if numbers else any(re.search(r'\bfree\b', a) for a in seen)):
-        del e['price']
     return e, None
 
 
@@ -116,6 +125,8 @@ def fingerprint(e):
 
 def confirm_event(e, pages, log, today, offline):
     """Apply the gate to one hand-picked event, remembering the result in `log`."""
+    if (host := urllib.parse.urlsplit(e['url']).netloc.removeprefix('www.')) in LISTS:
+        return None, f'{host} is a list, not the official page'
     by_hand = e.get('confirmed')
     plain = {k: v for k, v in e.items() if k != 'confirmed'}
     if by_hand and (today - dt.date.fromisoformat(by_hand)).days <= (45 if 'from' in e else 14):
@@ -125,7 +136,7 @@ def confirm_event(e, pages, log, today, offline):
     if page is not None:
         good, why = check_event(plain, page)
         if good:
-            log[key] = {'on': str(today), 'facts': {k: good.get(k) for k in ('times', 'hours', 'price') if k in plain}}
+            log[key] = {'on': str(today), 'facts': {k: good.get(k) for k in ('times', 'hours') if k in plain}}
         else:
             log.pop(key, None)
         return good, why

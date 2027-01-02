@@ -1,9 +1,5 @@
 {
 "events": {
-"05370eece4dd": {
-"facts": {},
-"on": "2027-01-01"
-},
 "18eff00be072": {
 "facts": {
 "times": [
@@ -23,6 +19,12 @@
 },
 "on": "2027-01-01"
 },
+"2ae908577c98": {
+"facts": {
+"hours": "Check hours"
+},
+"on": "2027-01-01"
+},
 "2e86c0c4cf34": {
 "facts": {
 "times": [
@@ -31,23 +33,23 @@
 },
 "on": "2027-01-01"
 },
+"3774019ed261": {
+"facts": {
+"hours": "Dusk to 10 PM"
+},
+"on": "2027-01-01"
+},
+"38d4f1973fa7": {
+"facts": {
+"times": [
+"2027-01-03T16:35"
+]
+},
+"on": "2027-01-01"
+},
 "3a828e2c017e": {
 "facts": {
 "hours": "Closed New Year's Day"
-},
-"on": "2027-01-01"
-},
-"4dd39bf79a93": {
-"facts": {
-"hours": "10 AM to 10 PM",
-"price": "$45"
-},
-"on": "2027-01-01"
-},
-"5d3af1a9c330": {
-"facts": {
-"hours": "Until 8 PM",
-"price": null
 },
 "on": "2027-01-01"
 },
@@ -67,6 +69,12 @@
 },
 "on": "2027-01-01"
 },
+"886ff22ee71a": {
+"facts": {
+"hours": "11 AM to 9 PM"
+},
+"on": "2027-01-01"
+},
 "93bf1c2329f3": {
 "facts": {
 "hours": "Check hours"
@@ -79,24 +87,15 @@
 },
 "on": "2027-01-01"
 },
-"bee0fa01e3c0": {
+"acd217813887": {
 "facts": {
-"hours": "10 AM to 10 PM",
-"price": "$30"
+"hours": "4 to 8 PM"
 },
 "on": "2027-01-01"
 },
-"c4256d664292": {
+"cde12eb22f83": {
 "facts": {
-"hours": "Check hours",
-"price": "From $28"
-},
-"on": "2027-01-01"
-},
-"d3bfd7fa2f5b": {
-"facts": {
-"hours": "Dusk to 10 PM",
-"price": "Free"
+"hours": "Until 8 PM"
 },
 "on": "2027-01-01"
 },
@@ -106,32 +105,62 @@
 },
 "on": "2027-01-01"
 },
-"d6351fe2887c": {
+"d8d120188a48": {
 "facts": {
-"hours": "11 AM to 9 PM",
-"price": "Free"
+"times": [
+"2027-01-01T19:30",
+"2027-01-02T14:00",
+"2027-01-02T19:30",
+"2027-01-03T13:00",
+"2027-01-03T18:30"
+]
 },
 "on": "2027-01-01"
 },
-"f3ea203db0d6": {
+"ec39af254ee3": {
 "facts": {
-"hours": "4 to 8 PM",
-"price": null
+"hours": "Check showtimes"
 },
 "on": "2027-01-01"
 },
+"f22cfbea8cc8": {
+"facts": {
+"hours": "10 AM to 10 PM"
+},
+"on": "2027-01-01"
+},
+"f914a96553e4": {
+"facts": {
+"hours": "10 AM to 10 PM"
+},
+"on": "2027-01-01"
+},
+"gtfo 0b81b98ab21f": "time",
 "gtfo 18a0d81b3fdf": "ok",
+"gtfo 3d90664d152a": "time",
 "gtfo 4132a6bac180": "ok",
 "gtfo 4721b8de7d40": "ok",
+"gtfo 47c6154b3edb": "time",
+"gtfo 4ea0dd579c35": "time",
 "gtfo 5168e185b106": "ok",
+"gtfo 52c850e36de0": "different",
+"gtfo 629ff1becb04": "time",
 "gtfo 6c0bbdb47dbc": "ok",
+"gtfo 7ef59e48b831": "time",
 "gtfo a3a86bab4828": "different",
 "gtfo a6202ca68940": "ok",
 "gtfo aa044c5f32c7": "ok",
+"gtfo b53505070153": "time",
 "gtfo badec2ba0496": "ok",
-"gtfo d612845b32bd": "ok"
+"gtfo be3be5d203fb": "time",
+"gtfo d612845b32bd": "ok",
+"gtfo fe4195985b9a": "time"
 },
 "venues": {
+"athenaeum": {
+"at": "1008 Wall St, La Jolla @ 32.84686,-117.27379",
+"by": "census"
+},
 "bellyup": {
 "at": "143 S Cedros Ave, Solana Beach @ 32.991,-117.27066",
 "by": "census"
@@ -152,9 +181,17 @@
 "at": "916 Pearl St, La Jolla @ 32.84045,-117.27329",
 "by": "census"
 },
+"eq": {
+"at": "1271 University Ave, San Diego @ 32.74844,-117.15265",
+"by": "census"
+},
 "fleet-science-center": {
 "at": "1875 El Prado, San Diego @ 32.73097,-117.14741",
 "by": "census"
+},
+"frontwave": {
+"at": "3475 Hero Dr, Oceanside @ 33.20746,-117.31473",
+"by": "map"
 },
 "granddm": {
 "at": "5300 Grand Del Mar Ct, San Diego @ 32.93825,-117.19715",
@@ -162,6 +199,10 @@
 },
 "history": {
 "at": "1649 El Prado, San Diego @ 32.73116,-117.14827",
+"by": "census"
+},
+"holding": {
+"at": "5046 Newport Ave, San Diego @ 32.74735,-117.25176",
 "by": "census"
 },
 "hoteldel": {
@@ -180,12 +221,24 @@
 "at": "5998 Alcala Park, San Diego @ 32.77446,-117.18372",
 "by": "map"
 },
+"lambs": {
+"at": "1142 Orange Ave, Coronado @ 32.68415,-117.17918",
+"by": "census"
+},
 "liontree": {
 "at": "9500 Gilman Dr, La Jolla @ 32.87473,-117.22431",
 "by": null
 },
+"mcguffies": {
+"at": "8515 Navajo Rd, San Diego @ 32.8031,-117.01338",
+"by": "census"
+},
 "micdrop": {
 "at": "8878 Clairemont Mesa Blvd, San Diego @ 32.83215,-117.13727",
+"by": "census"
+},
+"mix": {
+"at": "1921 Bacon St, San Diego @ 32.74722,-117.25066",
 "by": "census"
 },
 "museumofus": {
@@ -200,13 +253,37 @@
 "at": "200 W Island Ave, San Diego @ 32.71072,-117.16518",
 "by": "census"
 },
+"newvillage": {
+"at": "2787 State St, Carlsbad @ 33.16148,-117.35034",
+"by": "census"
+},
+"northcoast": {
+"at": "987 Lomas Santa Fe Dr, Solana Beach @ 32.99548,-117.25201",
+"by": "census"
+},
+"nova": {
+"at": "454 Sixth Ave, San Diego @ 32.70996,-117.15927",
+"by": "census"
+},
 "organ": {
 "at": "2125 Pan American Rd E, San Diego @ 32.72889,-117.15154",
+"by": "census"
+},
+"pechanga": {
+"at": "3500 Sports Arena Blvd, San Diego @ 32.7553,-117.21227",
 "by": "census"
 },
 "petco": {
 "at": "100 Park Blvd, San Diego @ 32.70719,-117.15691",
 "by": "map"
+},
+"pourhouse": {
+"at": "1903 S Coast Hwy, Oceanside @ 33.17362,-117.36091",
+"by": "census"
+},
+"quartyard": {
+"at": "1301 Market St, San Diego @ 32.71148,-117.15276",
+"by": "census"
 },
 "reyes": {
 "at": "2754 Calhoun St, San Diego @ 32.75564,-117.19859",
@@ -248,12 +325,20 @@
 "at": "2891 University Ave, San Diego @ 32.74801,-117.13128",
 "by": "census"
 },
+"towerbar": {
+"at": "4757 University Ave, San Diego @ 32.74948,-117.09192",
+"by": "census"
+},
 "viejas": {
 "at": "5500 Canyon Crest Dr, San Diego @ 32.77381,-117.07454",
 "by": "map"
 },
 "voodoo-room": {
 "at": "1055 5th Avenue, San Diego @ 32.71644,-117.15956",
+"by": "census"
+},
+"whistlestop": {
+"at": "2236 Fern St, San Diego @ 32.72924,-117.12965",
 "by": "census"
 }
 }

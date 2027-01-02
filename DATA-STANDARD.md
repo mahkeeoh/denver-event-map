@@ -9,11 +9,12 @@
 | It's happening, on that date | The title and date appear together on the venue's or organizer's page. A different year doesn't count. | Event is held back |
 | Place | The pin is within 500 m of the street address (US Census), or matches the named place on OpenStreetMap | Event is held back |
 | Category | It fits one of the eight below on evidence: the venue's purpose, a genre tag or the event's own description | Event is held back |
-| Start time | It appears next to that date | Show the date only |
-| Price | It appears on the page. "Free" only if the page says so | Show no price |
+| Start time | **The most important fact after the date.** It appears right next to that date on the official page | Show "Time TBA", or label it unconfirmed |
 | Hours, for longer runs | They appear on the page | Show "Check hours" |
-| Link | It opens the event, or the venue's calendar if there is no event page | Event is held back |
+| Link | It opens the official page: the venue's, organizer's or ticket seller's page for the event, or the venue's calendar. Never a list or blog | Event is held back |
 | Description | Our own words, with only facts from the page | Leave the fact out |
+
+**Prices are not shown.** They vary by seat, date and fees, and the official page has them.
 
 Never guess, infer a fact from last year, or fill a gap with something likely. Search-result summaries, ticket resellers and other lists can suggest an event but can't confirm one.
 
@@ -37,8 +38,9 @@ If two fit, choose the one a visitor would look under. A famous name at a concer
 `scripts/update.py` checks every event on each run, and nobody publishing events can skip it.
 
 - **Hand-picked events** are compared with their linked page each time. If the page can't be reached, a past confirmation stands for 7 days.
-- **Concerts from GTFO**, an aggregator, are compared with the venue's own calendar. If they disagree, the event is held. If that calendar can't be read, the app labels the event as not yet confirmed.
-- **Feeds from a venue or league** (ESPN, Dairy Arts, Balboa Park, museums, theaters, Mic Drop) are trusted for dates and times. Place and category are still checked.
+- **Concerts from GTFO**, an aggregator, are compared with the venue's own calendar. If the dates disagree, the event is held. If only the time can't be matched, or the calendar can't be read, the app says so. Where a venue's own calendar is a feed, it beats GTFO.
+- **Calendars read as text** must match a set pattern. If a weekday doesn't fit its date, the event is dropped. If nothing matches, the run is marked failed.
+- **Feeds from a venue or league** (everything else in `sources/feeds.json`) are trusted for dates and times. Place and category are still checked.
 - **Held events** and the reasons are in `sources/<city>/held.json`.
 
 Two manual overrides exist, for pages a program can't read. Use them only after opening the page and matching every fact:

@@ -24,8 +24,10 @@ Bad information must not reach the map. [DATA-STANDARD.md](DATA-STANDARD.md) is 
 2. **Hand-picked events** in `sources/<city>/curated.json`, one per line.
    - One-off events have `times`, in the city's local time. Use a date alone if the time is unknown.
    - Longer runs have `from` and `to`, plus optional `hours` and `off` (closed dates).
-   - `price: "Free"` drives the free filter. Update `checked` when you review the list.
+   - Update `checked` when you review the list.
    - Hand-picked entries win when a feed has the same event.
+
+To read another venue's calendar, add it to `sources/feeds.json`: `tribe` for The Events Calendar, `jsonld` for schema.org events, `squarespace` for its standard events page, or `listing` with a pattern for anything else.
 
 Events that fail a check are left off the map and listed in `sources/<city>/held.json`.
 

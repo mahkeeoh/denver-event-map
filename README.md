@@ -20,7 +20,7 @@ Bad information must not reach the map. [DATA-STANDARD.md](DATA-STANDARD.md) is 
 
 `scripts/update.py` merges two kinds of source, checks every event, and writes `data/<city>.json`, the file the site reads. Don't edit that file by hand.
 
-1. **Feeds**, set in `sources/feeds.json` and fetched twice a day by the "Update events" GitHub Action. If a feed fails, its last good results stay up and the run is marked failed.
+1. **Feeds**, set in `sources/feeds.json` and fetched twice a day by the "Update events" GitHub Action. If a feed fails, its last good results stay up for 3 days and the run is marked failed.
 2. **Hand-picked events** in `sources/<city>/curated.json`, one per line.
    - One-off events have `times`, in the city's local time. Use a date alone if the time is unknown.
    - Longer runs have `from` and `to`, plus optional `hours` and `off` (closed dates).

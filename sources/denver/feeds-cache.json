@@ -3,7 +3,7 @@
 
 },
 "feeds": {
-"gtfo": {"updated": "2027-01-02T00:33", "events": [
+"gtfo": {"updated": "2027-01-02T00:35", "events": [
 {"venue": "mission", "cat": "music", "title": "Pretty Lights", "times": ["2027-01-02T20:00"], "note": "Electronic, hip-hop", "url": "https://denver.gtfo.baby/go/10862"},
 {"venue": "globe", "cat": "music", "title": "Waiting For Dani", "times": ["2027-01-02T20:00"], "note": "With Jake Black Band, Spit Shine, Soundsystem. Pop, punk, rock", "url": "https://denver.gtfo.baby/go/12744"},
 {"venue": "marquis", "cat": "music", "title": "Bruha", "times": ["2027-01-02T19:00"], "note": "With Los Emptys, Surprise Soup. Hip-hop", "url": "https://denver.gtfo.baby/go/13717"},
@@ -60,7 +60,7 @@
 {"venue": "hq", "cat": "music", "title": "Black Dots", "times": ["2027-01-10T18:00"], "note": "With Snodgrass & Stevensons. Indie rock, punk, rock", "url": "https://denver.gtfo.baby/go/12254"},
 {"venue": "larimer", "cat": "music", "title": "BJ Barham (of American Aquarium)", "times": ["2027-01-10T20:00"], "note": "Americana, country, folk", "url": "https://denver.gtfo.baby/go/20561"}
 ]},
-"espn": {"updated": "2027-01-02T00:33", "events": [
+"espn": {"updated": "2027-01-02T00:35", "events": [
 {"venue": "ball", "cat": "sports", "title": "Denver Nuggets vs. New York Knicks", "times": ["2027-01-02T15:00"], "url": "https://www.espn.com/nba/game/_/gameId/401910242/knicks-nuggets"},
 {"venue": "ball", "cat": "sports", "title": "Denver Nuggets vs. Detroit Pistons", "times": ["2027-01-03T15:00"], "url": "https://www.espn.com/nba/game/_/gameId/401910251/pistons-nuggets"},
 {"venue": "ball", "cat": "sports", "title": "Denver Nuggets vs. Phoenix Suns", "times": ["2027-01-05T20:00"], "url": "https://www.espn.com/nba/game/_/gameId/401910272/suns-nuggets"},
@@ -74,7 +74,7 @@
 {"venue": "cuevents", "cat": "sports", "title": "Colorado Buffaloes vs. Iowa State Cyclones", "times": ["2027-01-05T21:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922779/iowa-state-colorado"},
 {"venue": "cuevents", "cat": "sports", "title": "Colorado Buffaloes vs. West Virginia Mountaineers", "times": ["2027-01-09T13:00"], "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922791/west-virginia-colorado"}
 ]},
-"tribe:dairy": {"updated": "2027-01-02T00:33", "events": [
+"tribe:dairy": {"updated": "2027-01-02T00:35", "events": [
 {"venue": "dairy", "cat": "stage", "title": "Nova ’78", "times": ["2027-01-02T17:30"], "url": "https://thedairy.org/event/nova-78-dec-29-jan-3/2027-01-02/"},
 {"venue": "dairy", "cat": "stage", "title": "On a String", "times": ["2027-01-02T19:30"], "url": "https://thedairy.org/event/on-a-string-dec-29-jan-3/2027-01-02/"},
 {"venue": "dairy", "cat": "music", "title": "Havana Nights New Year’s Do Over", "times": ["2027-01-02T20:00"], "url": "https://thedairy.org/event/havana-nights-new-years-do-over/"},
@@ -98,7 +98,7 @@
 {"venue": "dairy", "cat": "stage", "title": "Move By Morelli: The Club Showcase", "times": ["2027-01-10T16:00"], "url": "https://thedairy.org/event/move-by-morelli-the-club-showcase/2027-01-10/2/"},
 {"venue": "dairy", "cat": "stage", "title": "Nuisance Bear", "times": ["2027-01-10T17:00"], "url": "https://thedairy.org/event/nuisance-bear/2027-01-10/"}
 ]},
-"tribe:mcgregor": {"updated": "2027-01-02T00:33", "events": [
+"tribe:mcgregor": {"updated": "2027-01-02T00:35", "events": [
 {"venue": "mcgregor", "cat": "family", "title": "McGregor Skate: Winter Theme Nights", "times": ["2027-01-02T18:00"], "note": "Dress up and skate at McGregor Square’s Winter Theme Nights!", "url": "https://www.mcgregorsquare.com/event/mcgregor-skate-winter-theme-nights/2027-01-02/"},
 {"venue": "mcgregor", "cat": "family", "title": "McGregor Skate: Winter Theme Nights", "times": ["2027-01-09T18:00"], "note": "Dress up and skate at McGregor Square’s Winter Theme Nights!", "url": "https://www.mcgregorsquare.com/event/mcgregor-skate-winter-theme-nights/2027-01-09/"},
 {"venue": "mcgregor", "cat": "family", "title": "Stock Show Parade After Party at McGregor Square", "times": ["2027-01-07T12:00"], "url": "https://www.mcgregorsquare.com/event/stock-show-fair-at-mcgregor-square-3/"},

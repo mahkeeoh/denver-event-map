@@ -107,11 +107,6 @@
         "cat": "nightlife"
       },
       {
-        "site": "www.eqsandiego.com",
-        "venue": "eq",
-        "cat": "nightlife"
-      },
-      {
         "site": "theholdingcompanyob.com",
         "venue": "holding",
         "cat": "music"
@@ -172,12 +167,6 @@
         "pattern": "(?P<date>\\d\\d/\\d\\d/20\\d\\d) (?P<time>\\d{1,2}(?::\\d\\d)? ?[APap][Mm]) - \\d{1,2}(?::\\d\\d)? ?[APap][Mm] (?P<title>.+?)(?= \\d\\d/\\d\\d/20\\d\\d|$)"
       },
       {
-        "url": "https://quartyardsd.com/events/",
-        "venue": "quartyard",
-        "cat": "music",
-        "pattern": "(?:Details|Events) (?P<title>(?:(?!Details).){3,120}?) Date: (?P<date>\\w{3}, \\w{3} \\d+) Time: (?P<time>\\d{1,2}(?::\\d\\d)? ?[APap][Mm])"
-      },
-      {
         "url": "https://mcguffieslive.com/shows-events/",
         "venue": "mcguffies",
         "cat": "music",
@@ -190,13 +179,6 @@
         "cat": "nightlife",
         "detail": "Door Time: (\\d{1,2}(?::\\d\\d)? ?[APap][Mm])",
         "pattern": "(?P<date>(?:Sun|Mon|Tue|Wed|Thu|Fri|Sat), \\w{3} \\d+) (?P<title>.{2,80}?) TICKETS & TABLES"
-      },
-      {
-        "url": "https://thecomedystore.com/la-jolla/",
-        "venue": "comedystore",
-        "cat": "comedy",
-        "each": "\\w{3} \\w{3} \\d+ \\d{1,2}(?::\\d\\d)? ?[APap][Mm]",
-        "pattern": "(?:(?<=Hollywood )|(?<=[AP]M ))(?P<title>[^:!]{3,70}?) \\d+ shows?! (?P<when>(?:\\w{3} \\w{3} \\d+ \\d{1,2}(?::\\d\\d)? ?[APap][Mm] ?)+)"
       },
       {
         "url": "https://www.ljathenaeum.org/",

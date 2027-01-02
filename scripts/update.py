@@ -4,7 +4,7 @@
   python3 scripts/update.py            fetch the feeds and rebuild every city
   python3 scripts/update.py --offline  rebuild from the last feed results (after editing curated.json)
 
-Feed problems never empty the map: the last good results for that feed are kept, and the
+Feed problems never empty the map: the last good results for that feed are kept for 3 days, and the
 script exits 1 so the failed run is visible. Badly formed hand-picked entries stop the build.
 Every event passes the accuracy gate (confirm.py, DATA-STANDARD.md). What fails is left off the
 map and listed with the reason in sources/<city>/held.json.
@@ -18,6 +18,7 @@ import confirm
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 UA = 'blips-event-map/1.0 (+https://github.com/mahkeeoh/denver-event-map)'
 CATS = {'music', 'nightlife', 'comedy', 'stage', 'sports', 'family', 'lights', 'art'}
+KEEP = 3    # days a broken feed's last good results stay up
 AHEAD = 10  # days of events to publish; the app shows the next 8
 OFFLINE = '--offline' in sys.argv
 MAP_LOCK = threading.Lock()
@@ -459,7 +460,7 @@ def build(cid, city, cfg, pages):
                 jobs += [(f'{name}:{s.get("venue") or s.get("site") or urllib.parse.urlsplit(s["url"]).netloc}', feed, {name: [s]}) for s in cfg.get(name, [])]
         with ThreadPoolExecutor(8) as pool:
             running = [(name, pool.submit(feed, city, c, start, end)) for name, feed, c in jobs]
-        cache['feeds'] = {name: cache['feeds'][name] for name, _ in running if name in cache['feeds']}
+        cache['feeds'] = {name: cache['feeds'][name] for name, _ in running if name in cache['feeds'] and cache['feeds'][name]['updated'][:10] >= str(start - dt.timedelta(days=KEEP))}
         for name, job in running:
             try:
                 found = job.result()

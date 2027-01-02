@@ -63,6 +63,15 @@
 "lambs": {"name": "Lamb's Players Theatre", "addr": "1142 Orange Ave, Coronado", "lat": 32.68415, "lng": -117.17918}
 },
 "events": [
+{"venue": "eq", "cat": "nightlife", "title": "Blue Monday", "times": ["2027-01-04T21:00"], "url": "https://www.eqsandiego.com/event/blue-monday-100/2027-01-04/", "note": "Details on the official page."},
+{"venue": "eq", "cat": "nightlife", "title": "SANCTUARY", "times": ["2027-01-05T20:00"], "url": "https://www.eqsandiego.com/event/san-dnb/2027-01-05/", "note": "Details on the official page."},
+{"venue": "eq", "cat": "nightlife", "title": "DRESSCODE", "times": ["2027-01-06T21:00"], "url": "https://www.eqsandiego.com/event/dresscode/2027-01-06/", "note": "Details on the official page."},
+{"venue": "eq", "cat": "nightlife", "title": "The Techno Jungle", "times": ["2027-01-07T21:00"], "url": "https://www.eqsandiego.com/event/the-techno-jungle/2027-01-07/", "note": "Details on the official page."},
+{"venue": "eq", "cat": "nightlife", "title": "Club Sabbat", "times": ["2027-01-09T21:00"], "url": "https://www.eqsandiego.com/event/club-sabbat-30/2027-01-09/", "note": "Details on the official page."},
+{"venue": "quartyard", "cat": "music", "title": "Salsa Under the Stars w/ Manny Cepeda Orchestra Quartet", "times": ["2027-01-08T17:00"], "url": "https://quartyardsd.com/events/", "note": "Details on the official page."},
+{"venue": "quartyard", "cat": "nightlife", "title": "Bingo Loco", "times": ["2027-01-09T17:30"], "url": "https://quartyardsd.com/events/", "note": "Details on the official page."},
+{"venue": "quartyard", "cat": "music", "title": "Jam Down Sunday", "times": ["2027-01-10T17:00"], "url": "https://quartyardsd.com/events/", "note": "Details on the official page."},
+{"venue": "comedystore", "cat": "comedy", "title": "Steve Trevino", "times": ["2027-01-07T19:00", "2027-01-08T19:00", "2027-01-08T21:30", "2027-01-09T19:00", "2027-01-09T21:30", "2027-01-10T19:00", "2027-01-10T21:30"], "url": "https://thecomedystore.com/la-jolla/", "note": "Details on the official page."},
 {"venue": "frontwave", "cat": "sports", "title": "San Diego Sockers vs. St. Louis Ambush", "times": ["2027-01-03T16:35"], "note": "Indoor soccer. Star Wars Night.", "url": "https://www.sdsockers.com/"},
 {"venue": "embarc", "cat": "family", "title": "Holiday Bowl Parade", "times": ["2026-12-28T08:00"], "note": "Giant balloons, floats and marching bands along the bayfront.", "url": "https://www.holidaybowl.com/"},
 {"venue": "snapdragon", "cat": "sports", "title": "Holiday Bowl", "times": ["2026-12-28T14:00"], "note": "College football: the ACC meets the Pac-12.", "url": "https://www.holidaybowl.com/"},
